@@ -1,6 +1,6 @@
-# Fund tracker - automated run 2026-11-28
+# Fund tracker - automated run 2026-11-29
 
-Window: 29 Oct 2026 to 28 Nov 2026
+Window: 30 Oct 2026 to 29 Nov 2026
 
 - **102** funds priced from their own published NAV
 - **0** tracker funds priced from GBP ETF proxies (no NAV series resolved for them)
@@ -11,17 +11,17 @@ Window: 29 Oct 2026 to 28 Nov 2026
 
 | Index | Change |
 |---|---|
-| FTSE 100 | -0.22% |
-| FTSE 250 | -1.46% |
-| S&P 500 | -5.48% |
-| Nasdaq 100 | -9.10% |
-| Euro STOXX 50 | -1.90% |
-| Nikkei 225 | -9.20% |
-| Hang Seng | -1.15% |
-| Gold (USD/oz) | -9.72% |
-| Brent crude | -16.92% |
-| US 10yr yield | -1.06% |
-| GBP/USD | -1.66% |
+| FTSE 100 | -0.29% |
+| FTSE 250 | -0.57% |
+| S&P 500 | -3.73% |
+| Nasdaq 100 | -5.84% |
+| Euro STOXX 50 | -0.69% |
+| Nikkei 225 | -7.23% |
+| Hang Seng | -2.57% |
+| Gold (USD/oz) | -5.91% |
+| Brent crude | -22.78% |
+| US 10yr yield | +0.14% |
+| GBP/USD | -2.09% |
 
 ## Fund NAV figures (1 month)
 
