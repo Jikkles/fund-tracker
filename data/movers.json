@@ -1,99 +1,99 @@
 {
-  "generated": "2026-11-29T15:42:51+00:00",
+  "generated": "2026-11-30T09:03:44+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
-      "asAt": "2026-11-27",
+      "asAt": "2026-11-30",
       "source": "HL market summary (delayed)",
       "universe": "all 100 constituents",
       "top": [
         {
-          "name": "Fresnillo",
-          "symbol": "FRES",
-          "pct": 4.79
+          "name": "Polar Capital Technology Trust plc",
+          "symbol": "PCT",
+          "pct": 3.64
         },
         {
           "name": "Antofagasta plc",
           "symbol": "ANTO",
-          "pct": 4.4
+          "pct": 3.1
         },
         {
-          "name": "Glencore plc",
-          "symbol": "GLEN",
-          "pct": 4.28
+          "name": "Rio Tinto plc",
+          "symbol": "RIO",
+          "pct": 2.84
         }
       ],
       "bottom": [
         {
-          "name": "Kingfisher",
-          "symbol": "KGF",
-          "pct": -1.81
+          "name": "Barratt Redrow Plc",
+          "symbol": "BTRW",
+          "pct": -2.99
         },
         {
-          "name": "Marks & Spencer Group plc",
-          "symbol": "MKS",
-          "pct": -1.71
+          "name": "Autotrader Group Plc",
+          "symbol": "AUTO",
+          "pct": -1.79
         },
         {
-          "name": "Associated British Foods plc",
-          "symbol": "ABF",
-          "pct": -1.51
+          "name": "WPP plc",
+          "symbol": "WPP",
+          "pct": -1.72
         }
       ],
       "breadth": {
-        "up": 70,
-        "down": 28,
-        "flat": 2,
+        "up": 53,
+        "down": 47,
+        "flat": 0,
         "priced": 100,
-        "median": 0.77
+        "median": 0.06
       },
       "built": "100 rows from HL's own summary pages"
     },
     "ftse-250": {
       "label": "FTSE 250",
-      "asAt": "2026-11-27",
+      "asAt": "2026-11-30",
       "source": "HL market summary (delayed)",
       "universe": "all 251 constituents",
       "top": [
         {
-          "name": "Ceres Power Holdings",
-          "symbol": "CWR",
-          "pct": 5.98
+          "name": "Pacific Horizon Investment Trust plc",
+          "symbol": "PHI",
+          "pct": 4.89
+        },
+        {
+          "name": "Templeton Emerging Markets Investment Trust plc",
+          "symbol": "TEM",
+          "pct": 3.97
         },
         {
           "name": "Raspberry Pi Holdings plc",
           "symbol": "RPI",
-          "pct": 5.27
-        },
-        {
-          "name": "Amaroq Ltd",
-          "symbol": "AMRQ",
-          "pct": 5.06
+          "pct": 3.96
         }
       ],
       "bottom": [
         {
-          "name": "ASOS plc",
-          "symbol": "ASC",
-          "pct": -3.18
+          "name": "Vistry Group Plc",
+          "symbol": "VTY",
+          "pct": -58.84
         },
         {
-          "name": "Pets At Home Group PLC",
-          "symbol": "PETS",
-          "pct": -2.86
+          "name": "Baltic Classifieds Group plc",
+          "symbol": "BCG",
+          "pct": -4.3
         },
         {
-          "name": "Moonpig Group Plc",
-          "symbol": "MOON",
-          "pct": -2.56
+          "name": "Taylor Wimpey plc",
+          "symbol": "TW.",
+          "pct": -2.93
         }
       ],
       "breadth": {
-        "up": 192,
-        "down": 52,
-        "flat": 7,
+        "up": 120,
+        "down": 103,
+        "flat": 28,
         "priced": 251,
-        "median": 0.75
+        "median": 0.0
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -243,145 +243,145 @@
     },
     "hang-seng": {
       "label": "Hang Seng",
-      "asAt": "2026-11-27",
+      "asAt": "2026-11-30",
       "source": "Yahoo Finance daily closes",
       "universe": "all 85 constituents",
       "top": [
         {
-          "name": "Semiconductor Manufacturing International Corporation",
-          "symbol": "0981.HK",
-          "pct": 16.39058474867772
+          "name": "Sunny Optical Technology (Group) Company Limited",
+          "symbol": "2382.HK",
+          "pct": 6.8725821594473935
         },
         {
-          "name": "Lenovo Group Limited",
-          "symbol": "0992.HK",
-          "pct": 8.993437994019173
+          "name": "Wharf Real Estate Investment Company Limited",
+          "symbol": "1997.HK",
+          "pct": 6.556370801670799
         },
         {
-          "name": "Longfor Group Holdings Limited",
-          "symbol": "0960.HK",
-          "pct": 8.51063752693985
+          "name": "CSPC Pharmaceutical Group Limited",
+          "symbol": "1093.HK",
+          "pct": 6.285004655022701
         }
       ],
       "bottom": [
         {
-          "name": "China Shenhua Energy Company Limited",
-          "symbol": "1088.HK",
-          "pct": -5.281008647386674
+          "name": "Xiaomi Corporation",
+          "symbol": "1810.HK",
+          "pct": -3.884891918508733
         },
         {
-          "name": "Tingyi (Cayman Islands) Holding Corp.",
-          "symbol": "0322.HK",
-          "pct": -4.501849459520045
+          "name": "Alibaba Health Information Technology Limited",
+          "symbol": "0241.HK",
+          "pct": -3.880075204030796
         },
         {
-          "name": "China Construction Bank Corporation",
-          "symbol": "0939.HK",
-          "pct": -2.876320057114392
+          "name": "China Resources Beer (Holdings) Company Limited",
+          "symbol": "0291.HK",
+          "pct": -1.9792652680701288
         }
       ],
       "breadth": {
-        "up": 60,
-        "down": 24,
-        "flat": 1,
+        "up": 50,
+        "down": 32,
+        "flat": 3,
         "priced": 85,
-        "median": 1.16
+        "median": 0.79
       },
       "built": "5 spark batches"
     },
     "euro-stoxx-50": {
       "label": "Euro STOXX 50",
-      "asAt": "2026-11-27",
+      "asAt": "2026-11-30",
       "source": "Yahoo Finance daily closes",
       "universe": "all 50 constituents",
       "top": [
         {
-          "name": "Banco Santander, S.A.",
-          "symbol": "SAN.MC",
-          "pct": 4.425295645901078
+          "name": "Infineon Technologies AG",
+          "symbol": "IFX.DE",
+          "pct": 3.253614730327053
         },
         {
           "name": "Nokia Oyj",
           "symbol": "NOKIA.HE",
-          "pct": 4.337351093411324
+          "pct": 3.204389765097819
         },
         {
-          "name": "Prosus N.V.",
-          "symbol": "PRX.AS",
-          "pct": 4.294992249312409
+          "name": "Siemens Energy AG",
+          "symbol": "ENR.DE",
+          "pct": 2.836044004667771
         }
       ],
       "bottom": [
         {
-          "name": "Sanofi",
-          "symbol": "SAN.PA",
-          "pct": -1.1939697291445335
+          "name": "Hermès International Société en commandite par actions",
+          "symbol": "RMS.PA",
+          "pct": -1.7919750681729647
         },
         {
-          "name": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
-          "symbol": "MUV2.DE",
-          "pct": -0.6449402094773756
+          "name": "SAP SE",
+          "symbol": "SAP.DE",
+          "pct": -1.0734032457918414
         },
         {
-          "name": "Danone S.A.",
-          "symbol": "BN.PA",
-          "pct": -0.6356579509487915
+          "name": "adidas AG",
+          "symbol": "ADS.DE",
+          "pct": -1.064139222643498
         }
       ],
       "breadth": {
-        "up": 45,
-        "down": 5,
-        "flat": 0,
+        "up": 34,
+        "down": 15,
+        "flat": 1,
         "priced": 50,
-        "median": 0.86
+        "median": 0.3
       },
       "built": "3 spark batches"
     },
     "nikkei-225": {
       "label": "Nikkei 225",
-      "asAt": "2026-11-27",
+      "asAt": "2026-11-30",
       "source": "Yahoo Finance daily closes",
       "universe": "223 of 225 constituents",
       "top": [
         {
-          "name": "Socionext Inc.",
-          "symbol": "6526.T",
-          "pct": 12.563494751100576
+          "name": "Furukawa Electric Co., Ltd.",
+          "symbol": "5801.T",
+          "pct": 11.580680570801318
         },
         {
-          "name": "Mitsui Kinzoku Company, Limited",
-          "symbol": "5706.T",
-          "pct": 11.526339486717694
+          "name": "Fujikura Ltd.",
+          "symbol": "5803.T",
+          "pct": 9.206637872243691
         },
         {
-          "name": "Lasertec Corporation",
-          "symbol": "6920.T",
-          "pct": 9.983633387888707
+          "name": "Taiyo Yuden Co., Ltd.",
+          "symbol": "6976.T",
+          "pct": 8.019222105421235
         }
       ],
       "bottom": [
         {
-          "name": "Recruit Holdings Co., Ltd.",
-          "symbol": "6098.T",
-          "pct": -3.1603363293708324
+          "name": "Sharp Corporation",
+          "symbol": "6753.T",
+          "pct": -4.405286343612335
         },
         {
-          "name": "Kikkoman Corporation",
-          "symbol": "2801.T",
-          "pct": -3.058186738836265
+          "name": "Yamaha Corporation",
+          "symbol": "7951.T",
+          "pct": -4.014336917562724
         },
         {
-          "name": "Kirin Holdings Company, Limited",
-          "symbol": "2503.T",
-          "pct": -1.3282732447817838
+          "name": "Mercari, Inc.",
+          "symbol": "4385.T",
+          "pct": -3.721590909090909
         }
       ],
       "breadth": {
         "up": 159,
-        "down": 63,
-        "flat": 1,
+        "down": 64,
+        "flat": 0,
         "priced": 223,
-        "median": 1.73
+        "median": 1.22
       },
       "built": "12 spark batches"
     }
