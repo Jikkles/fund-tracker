@@ -1,6 +1,6 @@
-# Fund tracker - automated run 2026-12-01
+# Fund tracker - automated run 2026-12-02
 
-Window: 1 Nov 2026 to 1 Dec 2026
+Window: 2 Nov 2026 to 2 Dec 2026
 
 - **102** funds priced from their own published NAV
 - **0** tracker funds priced from GBP ETF proxies (no NAV series resolved for them)
@@ -11,124 +11,124 @@ Window: 1 Nov 2026 to 1 Dec 2026
 
 | Index | Change |
 |---|---|
-| FTSE 100 | -0.10% |
-| FTSE 250 | -2.48% |
-| S&P 500 | -2.61% |
-| Nasdaq 100 | -3.30% |
-| Euro STOXX 50 | -1.08% |
-| Nikkei 225 | -4.32% |
-| Hang Seng | -2.53% |
-| Gold (USD/oz) | -7.31% |
-| Brent crude | -14.82% |
-| US 10yr yield | +0.59% |
-| GBP/USD | -2.31% |
+| FTSE 100 | +0.22% |
+| FTSE 250 | -2.40% |
+| S&P 500 | -1.82% |
+| Nasdaq 100 | -1.67% |
+| Euro STOXX 50 | -0.63% |
+| Nikkei 225 | -2.73% |
+| Hang Seng | -3.86% |
+| Gold (USD/oz) | -9.26% |
+| Brent crude | -11.92% |
+| US 10yr yield | +3.27% |
+| GBP/USD | -2.76% |
 
 ## Fund NAV figures (1 month)
 
 | Fund | Symbol | Change | Priced |
 |---|---|---|---|
-| aegon-ethical-equity | 0P00000RK9.L | +0.04% | 30 Nov 2026 |
-| artemis-corporate-bond | 0P0001IAS1.L | +0.97% | 30 Nov 2026 |
-| artemis-global-income | 0P0000W36K.L | -3.64% | 30 Nov 2026 |
-| artemis-high-income | 0P0001GZXO.L | -0.24% | 30 Nov 2026 |
-| artemis-income | 0P0000KKC3.L | +1.24% | 30 Nov 2026 |
-| artemis-uk-smaller-companies | 0P0000W36H.L | -4.79% | 30 Nov 2026 |
-| artemis-us-select | 0P00013YAO.L | -1.49% | 30 Nov 2026 |
-| artemis-us-smaller-companies | 0P0001HDDZ.L | -3.41% | 30 Nov 2026 |
-| baillie-gifford-american-class-b | 0P00000VC9.L | -1.72% | 30 Nov 2026 |
-| baillie-gifford-european | 0P00000QWM.L | -1.29% | 30 Nov 2026 |
-| baillie-gifford-japanese | 0P00000QWA.L | +0.70% | 30 Nov 2026 |
-| baillie-gifford-managed | 0P00000QWU.L | +0.12% | 30 Nov 2026 |
-| baillie-gifford-monthly-income | 0P0001HCBD.L | +0.20% | 30 Nov 2026 |
-| baillie-gifford-strategic-bond | 0P00000QX1.L | +0.73% | 30 Nov 2026 |
-| barings-europe-select-class-i-gbp | 0P0001KJSZ.L | -0.29% | 30 Nov 2026 |
-| blackrock-continental-european-income | 0P0000T2WM.L | +0.51% | 30 Nov 2026 |
-| blackrock-european-dynamic | 0P0000ZZBQ.L | +0.00% | 30 Nov 2026 |
-| bny-mellon-long-term-global-equity | 0P0000X2GC.L | +0.89% | 30 Nov 2026 |
-| bny-mellon-multi-asset-balanced | 0P0001NR1N.L | -0.50% | 30 Nov 2026 |
-| bny-mellon-multi-asset-global-balanced | 0P0001AN93.L | -0.48% | 30 Nov 2026 |
-| bny-mellon-real-return | 0P000156WB.L | -2.42% | 30 Nov 2026 |
-| bny-mellon-us-equity-income | 0P0001OI9W.L | +0.92% | 30 Nov 2026 |
-| ct-european-select | 0P0000X3IE.L | -0.40% | 30 Nov 2026 |
-| ct-latin-america | 0P00000R15.L | +1.71% | 30 Nov 2026 |
-| fidelity-american-special-situations | 0P0000WUU7.L | +3.47% | 30 Nov 2026 |
-| fidelity-european | 0P000100U2.L | -0.13% | 30 Nov 2026 |
-| fidelity-global-dividend | 0P0000WUT3.L | +3.39% | 30 Nov 2026 |
-| fidelity-global-special-situations | 0P0000WUT6.L | +0.15% | 30 Nov 2026 |
-| fidelity-index-europe-ex-uk | 0P00011RBW.L | +0.19% | 30 Nov 2026 |
-| fidelity-index-us | 0P000125KU.L | -1.06% | 30 Nov 2026 |
-| fidelity-index-world | 0P000125KV.L | -1.03% | 30 Nov 2026 |
-| fidelity-moneybuilder-corporate-bond-class-w | 0P0000YYBR.L | -0.20% | 30 Nov 2026 |
-| fidelity-special-situations | 0P0000WUU1.L | -0.37% | 30 Nov 2026 |
-| first-sentier-global-listed-infrastructure | 0P00009VDK.L | +4.26% | 30 Nov 2026 |
-| fssa-asia-focus | 0P00015W87.L | +2.86% | 30 Nov 2026 |
-| fssa-greater-china-growth | 0P00000EU6.L | +0.69% | 30 Nov 2026 |
-| ftf-clearbridge-uk-mid-cap | 0P00017MZL.L | -3.09% | 30 Nov 2026 |
-| ftf-royce-us-smaller-companies | 0P0001PP1Y.L | +6.64% | 30 Nov 2026 |
-| hsbc-american-index | 0P0000WN7H.L | -1.48% | 30 Nov 2026 |
-| hsbc-ftse-250-index | 0P000159K7.L | -0.88% | 30 Nov 2026 |
-| invesco-global-emerging-markets | 0P0000XBR9.L | +1.26% | 30 Nov 2026 |
-| invesco-tactical-bond-class-z | 0P0000XBQP.L | +0.60% | 30 Nov 2026 |
-| ishares-corporate-bond-index | 0P0001O7DN.L | +0.92% | 30 Nov 2026 |
-| ishares-emerging-markets-equity-index | 0P0001O7DM.L | +1.69% | 30 Nov 2026 |
-| ishares-index-linked-gilt-index | 0P000148T8.L | -1.89% | 30 Nov 2026 |
-| ishares-japan-equity-index | 0P0001O28V.L | -0.55% | 30 Nov 2026 |
-| ishares-pacific-ex-japan-index | 0P0001O7DL.L | -4.71% | 30 Nov 2026 |
-| ishares-real-estate-index | 0P0001QN8J.L | +5.15% | 30 Nov 2026 |
-| janus-henderson-uk-equity-income-growth | 0P00000RI1.L | -0.13% | 30 Nov 2026 |
-| janus-henderson-uk-responsible-income | 0P0001M1PK.L | +1.48% | 30 Nov 2026 |
-| jpm-emerging-markets | 0P000013TQ.L | +0.74% | 30 Nov 2026 |
-| jpm-global-bond-opportunities | 0P00015BKO.L | +0.29% | 30 Nov 2026 |
-| jpmorgan-natural-resources | 0P00009VVV.L | -8.45% | 30 Nov 2026 |
-| jupiter-asian-income | 0P00017EQ8.L | -1.56% | 30 Nov 2026 |
-| jupiter-european | 0P0000U20D.L | +0.43% | 30 Nov 2026 |
-| jupiter-india-class-x | 0P00018LFD.L | +16.06% | 30 Nov 2026 |
-| jupiter-strategic-bond | 0P00015MD1.L | +0.24% | 30 Nov 2026 |
-| lazard-global-equity-franchise | 0P0001BM5B.L | +7.22% | 27 Nov 2026 |
-| lg-active-global-high-yield | 0P00001SDH.L | -0.52% | 30 Nov 2026 |
-| lg-all-stocks-gilt-index | 0P000102LM.L | +0.92% | 30 Nov 2026 |
-| lg-european-index | 0P000102LY.L | +0.16% | 30 Nov 2026 |
-| lg-future-world-esg-developed | 0P0001JZH4.L | -1.19% | 30 Nov 2026 |
-| lg-future-world-esg-emerging-markets | 0P0001NMWZ.L | -0.33% | 30 Nov 2026 |
-| lg-future-world-esg-uk | 0P0001JZH6.L | +0.16% | 30 Nov 2026 |
-| lg-global-inflation-linked-bond-index | 0P000102MS.L | -0.45% | 30 Nov 2026 |
-| lg-global-real-estate-dividend-index | 0P00016MMV.L | +3.95% | 30 Nov 2026 |
-| lg-global-technology-index | 0P0001FVLM.L | -6.49% | 30 Nov 2026 |
-| lg-international-index | 0P000102M4.L | -1.26% | 30 Nov 2026 |
-| lg-strategic-bond | 0P00008Y97.L | +0.44% | 30 Nov 2026 |
-| lg-uk-100-index | 0P000102MC.L | +0.11% | 30 Nov 2026 |
-| lg-uk-index | 0P000102ME.L | -0.02% | 30 Nov 2026 |
-| lg-uk-mid-cap-index | 0P00013WXJ.L | -1.50% | 30 Nov 2026 |
-| lg-us-index | 0P000102MM.L | -1.01% | 30 Nov 2026 |
-| liontrust-sf-corporate-bond | 0P0000Y3XU.L | +1.06% | 30 Nov 2026 |
-| liontrust-uk-growth | 0P0001S8W9.L | -0.92% | 30 Nov 2026 |
-| man-glg-continental-european-growth | 0P000029BY.L | -1.41% | 30 Nov 2026 |
-| man-japan-corealpha | 0P0000810W.L | -0.78% | 30 Nov 2026 |
-| mg-emerging-market-bond | 0P0000VPQE.L | +1.81% | 30 Nov 2026 |
-| ninety-one-diversified-income-class-i | 0P0000G5MB.L | +0.66% | 30 Nov 2026 |
-| ninety-one-global-gold-class-i | 0P00009NF8.L | +0.03% | 30 Nov 2026 |
-| premier-miton-us-opportunities | 0P0000XOCD.L | +6.16% | 30 Nov 2026 |
-| pyrford-global-total-return | 0P000170AF.L | +0.25% | 30 Nov 2026 |
-| rathbone-global-opportunities | 0P0001FE43.L | +0.69% | 30 Nov 2026 |
-| royal-london-corporate-bond | 0P0001THP6.L | +0.82% | 30 Nov 2026 |
-| royal-london-short-term-money-market-class-y | 0P0000Z8P7.L | +0.34% | 30 Nov 2026 |
-| royal-london-sustainable-world | 0P0000XYWQ.L | -0.53% | 30 Nov 2026 |
-| schroder-asian-alpha-plus | 0P0000ZSZK.L | -1.23% | 30 Nov 2026 |
-| schroder-income | 0P0001UNFS.L | +2.04% | 30 Nov 2026 |
-| schroder-managed-balanced | 0P00000VDP.L | -1.94% | 30 Nov 2026 |
-| schroder-us-smaller-companies | 0P0000VGMI.L | +0.94% | 30 Nov 2026 |
-| schroders-asian-discovery-class-z | 0P0000VGH4.L | +2.00% | 30 Nov 2026 |
-| stewart-investors-apac-leaders-sustainability | 0P00000H6Q.L | +2.02% | 30 Nov 2026 |
-| stewart-investors-indian-subcontinent | 0P0000X4NO.L | +16.15% | 30 Nov 2026 |
-| trojan-ethical | 0P0001J9W9.L | +0.69% | 30 Nov 2026 |
-| trojan-fund | 0P0001CBJA.L | +1.12% | 30 Nov 2026 |
-| trojan-global-income | 0P00018VXM.L | +3.19% | 30 Nov 2026 |
-| trowe-global-value | 0P0001P4VC.L | +0.04% | 30 Nov 2026 |
-| vanguard-emerging-markets-bond-investor | 0P0001IU24.L | -0.52% | 27 Nov 2026 |
-| vanguard-global-bond-index | 0P0000KM24.L | +0.77% | 27 Nov 2026 |
-| vanguard-global-corporate-bond-index | 0P0001C5T6.L | +0.43% | 27 Nov 2026 |
-| vanguard-global-small-cap-index | 0P0000N47O.L | -0.77% | 27 Nov 2026 |
-| ws-amati-uk-listed-smaller-companies | 0P0000GBB2.L | -4.72% | 30 Nov 2026 |
+| aegon-ethical-equity | 0P00000RK9.L | -0.15% | 1 Dec 2026 |
+| artemis-corporate-bond | 0P0001IAS1.L | +0.36% | 1 Dec 2026 |
+| artemis-global-income | 0P0000W36K.L | -3.04% | 1 Dec 2026 |
+| artemis-high-income | 0P0001GZXO.L | -0.34% | 1 Dec 2026 |
+| artemis-income | 0P0000KKC3.L | +1.14% | 1 Dec 2026 |
+| artemis-uk-smaller-companies | 0P0000W36H.L | -5.37% | 1 Dec 2026 |
+| artemis-us-select | 0P00013YAO.L | -1.08% | 1 Dec 2026 |
+| artemis-us-smaller-companies | 0P0001HDDZ.L | -2.16% | 1 Dec 2026 |
+| baillie-gifford-american-class-b | 0P00000VC9.L | +1.75% | 1 Dec 2026 |
+| baillie-gifford-european | 0P00000QWM.L | -1.53% | 1 Dec 2026 |
+| baillie-gifford-japanese | 0P00000QWA.L | +2.08% | 1 Dec 2026 |
+| baillie-gifford-managed | 0P00000QWU.L | +0.53% | 1 Dec 2026 |
+| baillie-gifford-monthly-income | 0P0001HCBD.L | +0.46% | 1 Dec 2026 |
+| baillie-gifford-strategic-bond | 0P00000QX1.L | +0.53% | 1 Dec 2026 |
+| barings-europe-select-class-i-gbp | 0P0001KJSZ.L | -0.29% | 1 Dec 2026 |
+| blackrock-continental-european-income | 0P0000T2WM.L | +1.04% | 1 Dec 2026 |
+| blackrock-european-dynamic | 0P0000ZZBQ.L | +0.15% | 1 Dec 2026 |
+| bny-mellon-long-term-global-equity | 0P0000X2GC.L | +2.21% | 1 Dec 2026 |
+| bny-mellon-multi-asset-balanced | 0P0001NR1N.L | +0.46% | 1 Dec 2026 |
+| bny-mellon-multi-asset-global-balanced | 0P0001AN93.L | +0.47% | 1 Dec 2026 |
+| bny-mellon-real-return | 0P000156WB.L | -1.63% | 1 Dec 2026 |
+| bny-mellon-us-equity-income | 0P0001OI9W.L | +0.66% | 1 Dec 2026 |
+| ct-european-select | 0P0000X3IE.L | -0.21% | 1 Dec 2026 |
+| ct-latin-america | 0P00000R15.L | +3.66% | 1 Dec 2026 |
+| fidelity-american-special-situations | 0P0000WUU7.L | +2.81% | 1 Dec 2026 |
+| fidelity-european | 0P000100U2.L | -0.32% | 1 Dec 2026 |
+| fidelity-global-dividend | 0P0000WUT3.L | +2.87% | 1 Dec 2026 |
+| fidelity-global-special-situations | 0P0000WUT6.L | +0.95% | 1 Dec 2026 |
+| fidelity-index-europe-ex-uk | 0P00011RBW.L | +0.16% | 1 Dec 2026 |
+| fidelity-index-us | 0P000125KU.L | +0.02% | 1 Dec 2026 |
+| fidelity-index-world | 0P000125KV.L | +0.07% | 1 Dec 2026 |
+| fidelity-moneybuilder-corporate-bond-class-w | 0P0000YYBR.L | -0.53% | 1 Dec 2026 |
+| fidelity-special-situations | 0P0000WUU1.L | -0.89% | 1 Dec 2026 |
+| first-sentier-global-listed-infrastructure | 0P00009VDK.L | +3.22% | 1 Dec 2026 |
+| fssa-asia-focus | 0P00015W87.L | +2.89% | 1 Dec 2026 |
+| fssa-greater-china-growth | 0P00000EU6.L | +0.55% | 1 Dec 2026 |
+| ftf-clearbridge-uk-mid-cap | 0P00017MZL.L | -4.45% | 1 Dec 2026 |
+| ftf-royce-us-smaller-companies | 0P0001PP1Y.L | +6.21% | 1 Dec 2026 |
+| hsbc-american-index | 0P0000WN7H.L | -0.64% | 1 Dec 2026 |
+| hsbc-ftse-250-index | 0P000159K7.L | -1.71% | 1 Dec 2026 |
+| invesco-global-emerging-markets | 0P0000XBR9.L | +1.31% | 1 Dec 2026 |
+| invesco-tactical-bond-class-z | 0P0000XBQP.L | +0.47% | 1 Dec 2026 |
+| ishares-corporate-bond-index | 0P0001O7DN.L | +0.47% | 1 Dec 2026 |
+| ishares-emerging-markets-equity-index | 0P0001O7DM.L | +1.50% | 1 Dec 2026 |
+| ishares-index-linked-gilt-index | 0P000148T8.L | -2.13% | 1 Dec 2026 |
+| ishares-japan-equity-index | 0P0001O28V.L | +1.23% | 1 Dec 2026 |
+| ishares-pacific-ex-japan-index | 0P0001O7DL.L | -3.69% | 1 Dec 2026 |
+| ishares-real-estate-index | 0P0001QN8J.L | +4.04% | 1 Dec 2026 |
+| janus-henderson-uk-equity-income-growth | 0P00000RI1.L | -0.42% | 1 Dec 2026 |
+| janus-henderson-uk-responsible-income | 0P0001M1PK.L | +1.16% | 1 Dec 2026 |
+| jpm-emerging-markets | 0P000013TQ.L | +1.17% | 1 Dec 2026 |
+| jpm-global-bond-opportunities | 0P00015BKO.L | +0.29% | 1 Dec 2026 |
+| jpmorgan-natural-resources | 0P00009VVV.L | -7.17% | 1 Dec 2026 |
+| jupiter-asian-income | 0P00017EQ8.L | -0.37% | 1 Dec 2026 |
+| jupiter-european | 0P0000U20D.L | +0.35% | 1 Dec 2026 |
+| jupiter-india-class-x | 0P00018LFD.L | +13.90% | 1 Dec 2026 |
+| jupiter-strategic-bond | 0P00015MD1.L | +0.14% | 1 Dec 2026 |
+| lazard-global-equity-franchise | 0P0001BM5B.L | +3.67% | 30 Nov 2026 |
+| lg-active-global-high-yield | 0P00001SDH.L | -0.12% | 1 Dec 2026 |
+| lg-all-stocks-gilt-index | 0P000102LM.L | +0.41% | 1 Dec 2026 |
+| lg-european-index | 0P000102LY.L | +0.21% | 1 Dec 2026 |
+| lg-future-world-esg-developed | 0P0001JZH4.L | -0.17% | 1 Dec 2026 |
+| lg-future-world-esg-emerging-markets | 0P0001NMWZ.L | -0.62% | 1 Dec 2026 |
+| lg-future-world-esg-uk | 0P0001JZH6.L | +0.24% | 1 Dec 2026 |
+| lg-global-inflation-linked-bond-index | 0P000102MS.L | -0.74% | 1 Dec 2026 |
+| lg-global-real-estate-dividend-index | 0P00016MMV.L | +2.53% | 1 Dec 2026 |
+| lg-global-technology-index | 0P0001FVLM.L | -3.93% | 1 Dec 2026 |
+| lg-international-index | 0P000102M4.L | -0.30% | 1 Dec 2026 |
+| lg-strategic-bond | 0P00008Y97.L | +0.37% | 1 Dec 2026 |
+| lg-uk-100-index | 0P000102MC.L | +0.29% | 1 Dec 2026 |
+| lg-uk-index | 0P000102ME.L | +0.05% | 1 Dec 2026 |
+| lg-uk-mid-cap-index | 0P00013WXJ.L | -2.66% | 1 Dec 2026 |
+| lg-us-index | 0P000102MM.L | +0.00% | 1 Dec 2026 |
+| liontrust-sf-corporate-bond | 0P0000Y3XU.L | +0.59% | 1 Dec 2026 |
+| liontrust-uk-growth | 0P0001S8W9.L | -1.46% | 1 Dec 2026 |
+| man-glg-continental-european-growth | 0P000029BY.L | -1.95% | 1 Dec 2026 |
+| man-japan-corealpha | 0P0000810W.L | +1.27% | 1 Dec 2026 |
+| mg-emerging-market-bond | 0P0000VPQE.L | +1.67% | 1 Dec 2026 |
+| ninety-one-diversified-income-class-i | 0P0000G5MB.L | +0.58% | 1 Dec 2026 |
+| ninety-one-global-gold-class-i | 0P00009NF8.L | +3.92% | 1 Dec 2026 |
+| premier-miton-us-opportunities | 0P0000XOCD.L | +5.38% | 1 Dec 2026 |
+| pyrford-global-total-return | 0P000170AF.L | +0.44% | 1 Dec 2026 |
+| rathbone-global-opportunities | 0P0001FE43.L | +1.63% | 1 Dec 2026 |
+| royal-london-corporate-bond | 0P0001THP6.L | +0.55% | 1 Dec 2026 |
+| royal-london-short-term-money-market-class-y | 0P0000Z8P7.L | +0.31% | 1 Dec 2026 |
+| royal-london-sustainable-world | 0P0000XYWQ.L | +0.66% | 1 Dec 2026 |
+| schroder-asian-alpha-plus | 0P0000ZSZK.L | -1.74% | 1 Dec 2026 |
+| schroder-income | 0P0001UNFS.L | +1.05% | 1 Dec 2026 |
+| schroder-managed-balanced | 0P00000VDP.L | -0.98% | 1 Dec 2026 |
+| schroder-us-smaller-companies | 0P0000VGMI.L | +0.49% | 1 Dec 2026 |
+| schroders-asian-discovery-class-z | 0P0000VGH4.L | +3.31% | 1 Dec 2026 |
+| stewart-investors-apac-leaders-sustainability | 0P00000H6Q.L | +2.17% | 1 Dec 2026 |
+| stewart-investors-indian-subcontinent | 0P0000X4NO.L | +14.47% | 1 Dec 2026 |
+| trojan-ethical | 0P0001J9W9.L | +0.95% | 1 Dec 2026 |
+| trojan-fund | 0P0001CBJA.L | +1.31% | 1 Dec 2026 |
+| trojan-global-income | 0P00018VXM.L | +2.75% | 1 Dec 2026 |
+| trowe-global-value | 0P0001P4VC.L | +0.50% | 1 Dec 2026 |
+| vanguard-emerging-markets-bond-investor | 0P0001IU24.L | -0.49% | 30 Nov 2026 |
+| vanguard-global-bond-index | 0P0000KM24.L | +0.56% | 30 Nov 2026 |
+| vanguard-global-corporate-bond-index | 0P0001C5T6.L | +0.29% | 30 Nov 2026 |
+| vanguard-global-small-cap-index | 0P0000N47O.L | +0.64% | 30 Nov 2026 |
+| ws-amati-uk-listed-smaller-companies | 0P0000GBB2.L | -4.72% | 1 Dec 2026 |
 
 ---
 
