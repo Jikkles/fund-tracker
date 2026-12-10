@@ -1,99 +1,99 @@
 {
-  "generated": "2026-12-09T21:23:28+00:00",
+  "generated": "2026-12-10T09:03:23+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
-      "asAt": "2026-12-09",
+      "asAt": "2026-12-10",
       "source": "HL market summary (delayed)",
       "universe": "all 100 constituents",
       "top": [
         {
-          "name": "Melrose Industries plc",
-          "symbol": "MRO",
-          "pct": 21.92
+          "name": "Vodafone Group plc",
+          "symbol": "VOD",
+          "pct": 1.59
         },
         {
-          "name": "St James's Place Plc",
-          "symbol": "STJ",
-          "pct": 5.06
+          "name": "Imperial Brands Group",
+          "symbol": "IMB",
+          "pct": 1.31
         },
         {
           "name": "Weir plc",
           "symbol": "WEIR",
-          "pct": 4.02
+          "pct": 1.18
         }
       ],
       "bottom": [
         {
-          "name": "Haleon plc",
-          "symbol": "HLN",
-          "pct": -2.87
+          "name": "Investec Plc",
+          "symbol": "INVP",
+          "pct": -4.71
         },
         {
-          "name": "Rentokil Initial Plc",
-          "symbol": "RTO",
-          "pct": -2.56
+          "name": "Associated British Foods plc",
+          "symbol": "ABF",
+          "pct": -2.34
         },
         {
-          "name": "Reckitt Benckiser Group Plc",
-          "symbol": "RKT",
-          "pct": -2.25
+          "name": "Experian Plc",
+          "symbol": "EXPN",
+          "pct": -1.96
         }
       ],
       "breadth": {
-        "up": 60,
-        "down": 39,
-        "flat": 1,
+        "up": 32,
+        "down": 65,
+        "flat": 3,
         "priced": 100,
-        "median": 0.64
+        "median": -0.3
       },
       "built": "100 rows from HL's own summary pages"
     },
     "ftse-250": {
       "label": "FTSE 250",
-      "asAt": "2026-12-09",
+      "asAt": "2026-12-10",
       "source": "HL market summary (delayed)",
       "universe": "all 251 constituents",
       "top": [
         {
-          "name": "Integrafin Holdings Plc",
-          "symbol": "IHP",
-          "pct": 8.88
+          "name": "Hunting plc",
+          "symbol": "HTG",
+          "pct": 4.79
         },
         {
-          "name": "Chemring Group plc",
-          "symbol": "CHG",
-          "pct": 5.78
+          "name": "Frasers Group plc",
+          "symbol": "FRAS",
+          "pct": 4.37
         },
         {
-          "name": "Rosebank Industries plc",
-          "symbol": "ROSE",
-          "pct": 5.72
+          "name": "Energean",
+          "symbol": "ENOG",
+          "pct": 2.58
         }
       ],
       "bottom": [
         {
-          "name": "Amaroq Ltd",
-          "symbol": "AMRQ",
-          "pct": -1.69
+          "name": "NCC Group plc",
+          "symbol": "NCC",
+          "pct": -16.35
         },
         {
-          "name": "Worldwide Healthcare Trust plc",
-          "symbol": "WWH",
-          "pct": -1.59
+          "name": "Vistry Group Plc",
+          "symbol": "VTY",
+          "pct": -4.36
         },
         {
-          "name": "Pennon Group",
-          "symbol": "PNN",
-          "pct": -1.34
+          "name": "Baltic Classifieds Group plc",
+          "symbol": "BCG",
+          "pct": -4.14
         }
       ],
       "breadth": {
-        "up": 207,
-        "down": 29,
-        "flat": 15,
+        "up": 68,
+        "down": 149,
+        "flat": 34,
         "priced": 251,
-        "median": 0.82
+        "median": -0.24
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -101,7 +101,7 @@
       "label": "S&P 500",
       "asAt": "2026-12-09",
       "source": "Yahoo Finance daily closes",
-      "universe": "501 of 503 constituents",
+      "universe": "all 503 constituents",
       "top": [
         {
           "name": "Micron Technology, Inc.",
@@ -137,13 +137,13 @@
         }
       ],
       "breadth": {
-        "up": 241,
-        "down": 259,
+        "up": 242,
+        "down": 260,
         "flat": 1,
-        "priced": 501,
+        "priced": 503,
         "median": -0.06
       },
-      "built": "26 spark batches + 2 per-symbol"
+      "built": "26 spark batches"
     },
     "nasdaq-100": {
       "label": "Nasdaq 100",
@@ -243,145 +243,145 @@
     },
     "hang-seng": {
       "label": "Hang Seng",
-      "asAt": "2026-12-08",
+      "asAt": "2026-12-10",
       "source": "Yahoo Finance daily closes",
       "universe": "all 85 constituents",
       "top": [
         {
-          "name": "WuXi Biologics (Cayman) Inc.",
-          "symbol": "2269.HK",
-          "pct": 4.745166576648639
+          "name": "Haidilao International Holding Ltd.",
+          "symbol": "6862.HK",
+          "pct": 5.7294424501324475
         },
         {
-          "name": "Longfor Group Holdings Limited",
-          "symbol": "0960.HK",
-          "pct": 4.5580167261834985
+          "name": "Li Ning Company Limited",
+          "symbol": "2331.HK",
+          "pct": 5.003912003374471
         },
         {
-          "name": "WuXi AppTec Co., Ltd.",
-          "symbol": "2359.HK",
-          "pct": 4.258595850016355
+          "name": "Trip.com Group Limited",
+          "symbol": "9961.HK",
+          "pct": 4.612545952320134
         }
       ],
       "bottom": [
         {
-          "name": "Li Auto Inc.",
-          "symbol": "2015.HK",
-          "pct": -2.9200341951790008
+          "name": "AIA Group Limited",
+          "symbol": "1299.HK",
+          "pct": -3.5667964389429243
         },
         {
-          "name": "China Mengniu Dairy Company Limited",
-          "symbol": "2319.HK",
-          "pct": -2.674723171142326
+          "name": "Orient Overseas (International) Limited",
+          "symbol": "0316.HK",
+          "pct": -3.530166811468459
         },
         {
-          "name": "BYD Company Limited",
-          "symbol": "1211.HK",
-          "pct": -2.5686461352386862
+          "name": "WuXi AppTec Co., Ltd.",
+          "symbol": "2359.HK",
+          "pct": -3.093861557892783
         }
       ],
       "breadth": {
-        "up": 54,
-        "down": 31,
-        "flat": 0,
+        "up": 47,
+        "down": 36,
+        "flat": 2,
         "priced": 85,
-        "median": 0.56
+        "median": 0.31
       },
       "built": "5 spark batches"
     },
     "euro-stoxx-50": {
       "label": "Euro STOXX 50",
-      "asAt": "2026-12-09",
+      "asAt": "2026-12-10",
       "source": "Yahoo Finance daily closes",
       "universe": "all 50 constituents",
       "top": [
         {
-          "name": "Safran SA",
-          "symbol": "SAF.PA",
-          "pct": 3.6286388770807996
+          "name": "Siemens Energy AG",
+          "symbol": "ENR.DE",
+          "pct": 1.1033397067727804
         },
         {
           "name": "Airbus SE",
           "symbol": "AIR.PA",
-          "pct": 2.5002531758644078
+          "pct": 0.6693138938728131
         },
         {
-          "name": "Rheinmetall AG",
-          "symbol": "RHM.DE",
-          "pct": 2.412448195322633
+          "name": "Safran SA",
+          "symbol": "SAF.PA",
+          "pct": 0.5362814533221609
         }
       ],
       "bottom": [
         {
-          "name": "ASML Holding N.V.",
-          "symbol": "ASML.AS",
-          "pct": -1.8806214227309894
+          "name": "SAP SE",
+          "symbol": "SAP.DE",
+          "pct": -2.660179772888697
         },
         {
-          "name": "Iberdrola, S.A.",
-          "symbol": "IBE.MC",
-          "pct": -1.6156507683646772
+          "name": "UniCredit S.p.A.",
+          "symbol": "UCG.MI",
+          "pct": -2.0420810192568557
         },
         {
-          "name": "Koninklijke Ahold Delhaize N.V.",
-          "symbol": "AD.AS",
-          "pct": -1.3377913264971437
+          "name": "Mercedes-Benz Group AG",
+          "symbol": "MBG.DE",
+          "pct": -1.7522424170070203
         }
       ],
       "breadth": {
-        "up": 38,
-        "down": 12,
+        "up": 12,
+        "down": 38,
         "flat": 0,
         "priced": 50,
-        "median": 0.74
+        "median": -0.62
       },
       "built": "3 spark batches"
     },
     "nikkei-225": {
       "label": "Nikkei 225",
-      "asAt": "2026-12-08",
+      "asAt": "2026-12-10",
       "source": "Yahoo Finance daily closes",
       "universe": "223 of 225 constituents",
       "top": [
         {
           "name": "SoftBank Group Corp.",
           "symbol": "9984.T",
-          "pct": 7.5151902782219375
+          "pct": 4.787878787878788
         },
         {
-          "name": "Disco Corporation",
-          "symbol": "6146.T",
-          "pct": 5.5125083019703345
+          "name": "J. Front Retailing Co., Ltd.",
+          "symbol": "3086.T",
+          "pct": 3.9581288845273144
         },
         {
-          "name": "Tokyo Electron Limited",
-          "symbol": "8035.T",
-          "pct": 5.374925014997
+          "name": "Furukawa Electric Co., Ltd.",
+          "symbol": "5801.T",
+          "pct": 3.7643607919824005
         }
       ],
       "bottom": [
         {
-          "name": "Keisei Electric Railway Co., Ltd.",
-          "symbol": "9009.T",
-          "pct": -5.572755417956656
+          "name": "Mazda Motor Corporation",
+          "symbol": "7261.T",
+          "pct": -2.073288331726133
         },
         {
-          "name": "SHIFT Inc.",
-          "symbol": "3697.T",
-          "pct": -3.8808310466483733
+          "name": "Olympus Corporation",
+          "symbol": "7733.T",
+          "pct": -2.044887780548628
         },
         {
-          "name": "Kikkoman Corporation",
-          "symbol": "2801.T",
-          "pct": -3.548112404200965
+          "name": "Sony Group Corporation",
+          "symbol": "6758.T",
+          "pct": -1.9523809523809523
         }
       ],
       "breadth": {
-        "up": 100,
-        "down": 122,
-        "flat": 1,
+        "up": 167,
+        "down": 54,
+        "flat": 2,
         "priced": 223,
-        "median": -0.31
+        "median": 0.61
       },
       "built": "12 spark batches"
     }
