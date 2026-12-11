@@ -1,99 +1,99 @@
 {
-  "generated": "2026-12-10T23:08:59+00:00",
+  "generated": "2026-12-11T09:03:28+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
-      "asAt": "2026-12-10",
+      "asAt": "2026-12-11",
       "source": "HL market summary (delayed)",
       "universe": "all 100 constituents",
       "top": [
         {
-          "name": "Coca-Cola HBC AG",
-          "symbol": "CCH",
-          "pct": 4.23
+          "name": "Vodafone Group plc",
+          "symbol": "VOD",
+          "pct": 2.42
         },
         {
-          "name": "Centrica plc",
-          "symbol": "CNA",
-          "pct": 2.15
+          "name": "Smith & Nephew plc",
+          "symbol": "SN.",
+          "pct": 1.69
         },
         {
-          "name": "Babcock International Group",
-          "symbol": "BAB",
-          "pct": 1.72
+          "name": "Sainsbury (J) plc",
+          "symbol": "SBRY",
+          "pct": 1.39
         }
       ],
       "bottom": [
         {
-          "name": "Investec Plc",
-          "symbol": "INVP",
-          "pct": -5.66
+          "name": "Computacenter plc",
+          "symbol": "CCC",
+          "pct": -5.23
         },
         {
-          "name": "WPP plc",
-          "symbol": "WPP",
-          "pct": -5.1
+          "name": "Ithaca Energy plc",
+          "symbol": "ITH",
+          "pct": -4.62
         },
         {
-          "name": "Experian Plc",
-          "symbol": "EXPN",
-          "pct": -4.73
+          "name": "Standard Chartered plc",
+          "symbol": "STAN",
+          "pct": -4.31
         }
       ],
       "breadth": {
-        "up": 16,
-        "down": 83,
-        "flat": 1,
+        "up": 19,
+        "down": 78,
+        "flat": 3,
         "priced": 100,
-        "median": -1.1
+        "median": -1.15
       },
       "built": "100 rows from HL's own summary pages"
     },
     "ftse-250": {
       "label": "FTSE 250",
-      "asAt": "2026-12-10",
+      "asAt": "2026-12-11",
       "source": "HL market summary (delayed)",
       "universe": "all 251 constituents",
       "top": [
         {
-          "name": "Chemring Group plc",
-          "symbol": "CHG",
-          "pct": 5.55
+          "name": "SDCL Efficiency Income Trust Plc",
+          "symbol": "SEIT",
+          "pct": 5.31
+        },
+        {
+          "name": "NCC Group plc",
+          "symbol": "NCC",
+          "pct": 4.6
         },
         {
           "name": "Frasers Group plc",
           "symbol": "FRAS",
-          "pct": 5.18
-        },
-        {
-          "name": "QinetiQ Group plc",
-          "symbol": "QQ.",
-          "pct": 3.67
+          "pct": 2.87
         }
       ],
       "bottom": [
         {
-          "name": "NCC Group plc",
-          "symbol": "NCC",
-          "pct": -25.03
+          "name": "EnQuest plc",
+          "symbol": "ENQ",
+          "pct": -4.84
         },
         {
-          "name": "GlobalData plc",
-          "symbol": "DATA",
-          "pct": -7.57
+          "name": "Foresight Group Holdings Ltd",
+          "symbol": "FSG",
+          "pct": -4.53
         },
         {
-          "name": "Baltic Classifieds Group plc",
-          "symbol": "BCG",
-          "pct": -5.74
+          "name": "Ceres Power Holdings",
+          "symbol": "CWR",
+          "pct": -4.53
         }
       ],
       "breadth": {
-        "up": 51,
-        "down": 196,
-        "flat": 4,
+        "up": 48,
+        "down": 186,
+        "flat": 17,
         "priced": 251,
-        "median": -0.92
+        "median": -1.07
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -243,145 +243,145 @@
     },
     "hang-seng": {
       "label": "Hang Seng",
-      "asAt": "2026-12-10",
+      "asAt": "2026-12-11",
       "source": "Yahoo Finance daily closes",
       "universe": "all 85 constituents",
       "top": [
         {
-          "name": "Haidilao International Holding Ltd.",
-          "symbol": "6862.HK",
-          "pct": 5.7294424501324475
+          "name": "Geely Automobile Holdings Limited",
+          "symbol": "0175.HK",
+          "pct": 7.478126944145183
         },
         {
-          "name": "Li Ning Company Limited",
-          "symbol": "2331.HK",
-          "pct": 5.003912003374471
+          "name": "Meituan",
+          "symbol": "3690.HK",
+          "pct": 6.125463506832334
         },
         {
-          "name": "Trip.com Group Limited",
-          "symbol": "9961.HK",
-          "pct": 4.612545952320134
+          "name": "Li Auto Inc.",
+          "symbol": "2015.HK",
+          "pct": 4.951926559738987
         }
       ],
       "bottom": [
         {
-          "name": "AIA Group Limited",
-          "symbol": "1299.HK",
-          "pct": -3.5667964389429243
+          "name": "Lenovo Group Limited",
+          "symbol": "0992.HK",
+          "pct": -8.165486834363133
         },
         {
-          "name": "Orient Overseas (International) Limited",
-          "symbol": "0316.HK",
-          "pct": -3.530166811468459
+          "name": "Techtronic Industries Company Limited",
+          "symbol": "0669.HK",
+          "pct": -6.4853474119964725
         },
         {
-          "name": "WuXi AppTec Co., Ltd.",
-          "symbol": "2359.HK",
-          "pct": -3.093861557892783
+          "name": "HSBC Holdings plc",
+          "symbol": "0005.HK",
+          "pct": -3.5183736875010774
         }
       ],
       "breadth": {
-        "up": 47,
-        "down": 36,
+        "up": 37,
+        "down": 46,
         "flat": 2,
         "priced": 85,
-        "median": 0.31
+        "median": -0.22
       },
       "built": "5 spark batches"
     },
     "euro-stoxx-50": {
       "label": "Euro STOXX 50",
-      "asAt": "2026-12-09",
+      "asAt": "2026-12-11",
       "source": "Yahoo Finance daily closes",
       "universe": "all 50 constituents",
       "top": [
         {
-          "name": "Safran SA",
-          "symbol": "SAF.PA",
-          "pct": 3.6286388770807996
+          "name": "Koninklijke Ahold Delhaize N.V.",
+          "symbol": "AD.AS",
+          "pct": 1.634257506133988
         },
         {
-          "name": "Airbus SE",
-          "symbol": "AIR.PA",
-          "pct": 2.5002531758644078
+          "name": "Danone S.A.",
+          "symbol": "BN.PA",
+          "pct": 0.6861561428859027
         },
         {
-          "name": "Rheinmetall AG",
-          "symbol": "RHM.DE",
-          "pct": 2.412448195322633
+          "name": "Prosus N.V.",
+          "symbol": "PRX.AS",
+          "pct": 0.20667289390205193
         }
       ],
       "bottom": [
         {
-          "name": "ASML Holding N.V.",
-          "symbol": "ASML.AS",
-          "pct": -1.8806214227309894
+          "name": "Nokia Oyj",
+          "symbol": "NOKIA.HE",
+          "pct": -4.918931129984841
         },
         {
-          "name": "Iberdrola, S.A.",
-          "symbol": "IBE.MC",
-          "pct": -1.6156507683646772
+          "name": "Infineon Technologies AG",
+          "symbol": "IFX.DE",
+          "pct": -4.26581783693661
         },
         {
-          "name": "Koninklijke Ahold Delhaize N.V.",
-          "symbol": "AD.AS",
-          "pct": -1.3377913264971437
+          "name": "Siemens Energy AG",
+          "symbol": "ENR.DE",
+          "pct": -4.068931405082027
         }
       ],
       "breadth": {
-        "up": 38,
-        "down": 12,
-        "flat": 0,
+        "up": 5,
+        "down": 43,
+        "flat": 2,
         "priced": 50,
-        "median": 0.74
+        "median": -2.1
       },
       "built": "3 spark batches"
     },
     "nikkei-225": {
       "label": "Nikkei 225",
-      "asAt": "2026-12-10",
+      "asAt": "2026-12-11",
       "source": "Yahoo Finance daily closes",
       "universe": "223 of 225 constituents",
       "top": [
         {
-          "name": "SoftBank Group Corp.",
-          "symbol": "9984.T",
-          "pct": 4.787878787878788
+          "name": "Aeon Co., Ltd.",
+          "symbol": "8267.T",
+          "pct": 2.7827648114901256
         },
         {
-          "name": "J. Front Retailing Co., Ltd.",
-          "symbol": "3086.T",
-          "pct": 3.9581288845273144
+          "name": "ANA Holdings Inc.",
+          "symbol": "9202.T",
+          "pct": 1.7664670658682633
         },
         {
-          "name": "Furukawa Electric Co., Ltd.",
-          "symbol": "5801.T",
-          "pct": 3.7643607919824005
+          "name": "KDDI Corporation",
+          "symbol": "9433.T",
+          "pct": 1.2920353982300885
         }
       ],
       "bottom": [
         {
-          "name": "Mazda Motor Corporation",
-          "symbol": "7261.T",
-          "pct": -2.073288331726133
+          "name": "Resonac Holdings Corporation",
+          "symbol": "4004.T",
+          "pct": -9.866573033707866
         },
         {
-          "name": "Olympus Corporation",
-          "symbol": "7733.T",
-          "pct": -2.044887780548628
+          "name": "Recruit Holdings Co., Ltd.",
+          "symbol": "6098.T",
+          "pct": -9.229466553767992
         },
         {
-          "name": "Sony Group Corporation",
-          "symbol": "6758.T",
-          "pct": -1.9523809523809523
+          "name": "SHIFT Inc.",
+          "symbol": "3697.T",
+          "pct": -8.675078864353312
         }
       ],
       "breadth": {
-        "up": 167,
-        "down": 54,
-        "flat": 2,
+        "up": 18,
+        "down": 205,
+        "flat": 0,
         "priced": 223,
-        "median": 0.61
+        "median": -2.55
       },
       "built": "12 spark batches"
     }
