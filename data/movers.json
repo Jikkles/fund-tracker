@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:44:52+00:00",
+  "generated": "2026-12-12T09:03:25+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -291,49 +291,49 @@
     },
     "euro-stoxx-50": {
       "label": "Euro STOXX 50",
-      "asAt": "2026-12-10",
+      "asAt": "2026-12-11",
       "source": "Yahoo Finance daily closes",
       "universe": "all 50 constituents",
       "top": [
         {
-          "name": "Rheinmetall AG",
-          "symbol": "RHM.DE",
-          "pct": 3.0901754266083916
+          "name": "Bayerische Motoren Werke Aktiengesellschaft",
+          "symbol": "BMW.DE",
+          "pct": 2.8305299887007873
         },
         {
-          "name": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
-          "symbol": "MUV2.DE",
-          "pct": 0.3760704627403846
+          "name": "Safran SA",
+          "symbol": "SAF.PA",
+          "pct": 2.617466929426442
         },
         {
-          "name": "Koninklijke Ahold Delhaize N.V.",
-          "symbol": "AD.AS",
-          "pct": 0.25423770821618946
+          "name": "ASML Holding N.V.",
+          "symbol": "ASML.AS",
+          "pct": 2.514772053006329
         }
       ],
       "bottom": [
         {
-          "name": "SAP SE",
-          "symbol": "SAP.DE",
-          "pct": -3.4261438129409254
+          "name": "TotalEnergies SE",
+          "symbol": "TTE.PA",
+          "pct": -4.563118393919132
         },
         {
-          "name": "L'Air Liquide S.A.",
-          "symbol": "AI.PA",
-          "pct": -3.28566095360944
+          "name": "Eni S.p.A.",
+          "symbol": "ENI.MI",
+          "pct": -4.378814211806605
         },
         {
-          "name": "Adyen N.V.",
-          "symbol": "ADYEN.AS",
-          "pct": -3.1164886914638585
+          "name": "Banco Santander, S.A.",
+          "symbol": "SAN.MC",
+          "pct": -1.9715656809953142
         }
       ],
       "breadth": {
-        "up": 4,
-        "down": 46,
+        "up": 17,
+        "down": 33,
         "flat": 0,
         "priced": 50,
-        "median": -1.65
+        "median": -0.9
       },
       "built": "3 spark batches"
     },

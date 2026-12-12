@@ -1,6 +1,6 @@
-# Fund tracker - automated run 2026-12-11
+# Fund tracker - automated run 2026-12-12
 
-Window: 11 Nov 2026 to 11 Dec 2026
+Window: 12 Nov 2026 to 12 Dec 2026
 
 - **102** funds priced from their own published NAV
 - **0** tracker funds priced from GBP ETF proxies (no NAV series resolved for them)
@@ -11,17 +11,17 @@ Window: 11 Nov 2026 to 11 Dec 2026
 
 | Index | Change |
 |---|---|
-| FTSE 100 | -0.41% |
-| FTSE 250 | -2.71% |
-| S&P 500 | -7.26% |
-| Nasdaq 100 | -7.27% |
-| Euro STOXX 50 | -4.26% |
-| Nikkei 225 | -2.34% |
-| Hang Seng | -7.78% |
-| Gold (USD/oz) | -6.18% |
-| Brent crude | -10.80% |
-| US 10yr yield | -2.30% |
-| GBP/USD | -3.23% |
+| FTSE 100 | -0.66% |
+| FTSE 250 | -2.67% |
+| S&P 500 | -6.93% |
+| Nasdaq 100 | -6.99% |
+| Euro STOXX 50 | -5.06% |
+| Nikkei 225 | -5.35% |
+| Hang Seng | -7.42% |
+| Gold (USD/oz) | -3.64% |
+| Brent crude | -11.53% |
+| US 10yr yield | -4.31% |
+| GBP/USD | -2.78% |
 
 ## Fund NAV figures (1 month)
 
@@ -88,18 +88,18 @@ Window: 11 Nov 2026 to 11 Dec 2026
 | lg-active-global-high-yield | 0P00001SDH.L | -0.92% | 11 Dec 2026 |
 | lg-all-stocks-gilt-index | 0P000102LM.L | +0.71% | 11 Dec 2026 |
 | lg-european-index | 0P000102LY.L | -3.80% | 11 Dec 2026 |
-| lg-future-world-esg-developed | 0P0001JZH4.L | -0.60% | 10 Dec 2026 |
+| lg-future-world-esg-developed | 0P0001JZH4.L | -3.84% | 11 Dec 2026 |
 | lg-future-world-esg-emerging-markets | 0P0001NMWZ.L | -3.22% | 11 Dec 2026 |
 | lg-future-world-esg-uk | 0P0001JZH6.L | -1.06% | 11 Dec 2026 |
-| lg-global-inflation-linked-bond-index | 0P000102MS.L | -0.11% | 10 Dec 2026 |
-| lg-global-real-estate-dividend-index | 0P00016MMV.L | +0.97% | 10 Dec 2026 |
+| lg-global-inflation-linked-bond-index | 0P000102MS.L | +0.81% | 11 Dec 2026 |
+| lg-global-real-estate-dividend-index | 0P00016MMV.L | +0.78% | 11 Dec 2026 |
 | lg-global-technology-index | 0P0001FVLM.L | -7.54% | 11 Dec 2026 |
-| lg-international-index | 0P000102M4.L | +0.11% | 10 Dec 2026 |
-| lg-strategic-bond | 0P00008Y97.L | -0.36% | 10 Dec 2026 |
+| lg-international-index | 0P000102M4.L | -3.39% | 11 Dec 2026 |
+| lg-strategic-bond | 0P00008Y97.L | -0.73% | 11 Dec 2026 |
 | lg-uk-100-index | 0P000102MC.L | -0.09% | 11 Dec 2026 |
 | lg-uk-index | 0P000102ME.L | -0.37% | 11 Dec 2026 |
 | lg-uk-mid-cap-index | 0P00013WXJ.L | -2.46% | 11 Dec 2026 |
-| lg-us-index | 0P000102MM.L | +0.06% | 10 Dec 2026 |
+| lg-us-index | 0P000102MM.L | -3.07% | 11 Dec 2026 |
 | liontrust-sf-corporate-bond | 0P0000Y3XU.L | +0.63% | 11 Dec 2026 |
 | liontrust-uk-growth | 0P0001S8W9.L | +1.56% | 11 Dec 2026 |
 | man-glg-continental-european-growth | 0P000029BY.L | -2.90% | 11 Dec 2026 |
