@@ -21,7 +21,7 @@ Window: 12 Nov 2026 to 12 Dec 2026
 | Gold (USD/oz) | -3.64% |
 | Brent crude | -11.53% |
 | US 10yr yield | -4.31% |
-| GBP/USD | -2.78% |
+| GBP/USD | -2.70% |
 
 ## Fund NAV figures (1 month)
 
