@@ -11,17 +11,17 @@ Window: 16 Nov 2026 to 16 Dec 2026
 
 | Index | Change |
 |---|---|
-| FTSE 100 | -1.14% |
-| FTSE 250 | -1.96% |
-| S&P 500 | -7.05% |
-| Nasdaq 100 | -5.40% |
-| Euro STOXX 50 | -4.30% |
-| Nikkei 225 | -4.03% |
-| Hang Seng | -8.32% |
-| Gold (USD/oz) | -4.11% |
-| Brent crude | -11.09% |
-| US 10yr yield | -5.51% |
-| GBP/USD | -2.98% |
+| FTSE 100 | -3.54% |
+| FTSE 250 | -3.07% |
+| S&P 500 | -6.50% |
+| Nasdaq 100 | -4.40% |
+| Euro STOXX 50 | -6.30% |
+| Nikkei 225 | -2.45% |
+| Hang Seng | -6.85% |
+| Gold (USD/oz) | -5.42% |
+| Brent crude | -8.69% |
+| US 10yr yield | -4.53% |
+| GBP/USD | -3.59% |
 
 ## Fund NAV figures (1 month)
 
