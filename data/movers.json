@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T09:08:31+00:00",
+  "generated": "2026-12-17T13:29:10+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -8,44 +8,44 @@
       "universe": "all 100 constituents",
       "top": [
         {
-          "name": "Computacenter plc",
-          "symbol": "CCC",
-          "pct": 4.49
-        },
-        {
           "name": "Polar Capital Technology Trust plc",
           "symbol": "PCT",
-          "pct": 4.29
+          "pct": 5.02
         },
         {
-          "name": "Lion Finance Group Plc",
-          "symbol": "BGEO",
-          "pct": 3.04
+          "name": "Computacenter plc",
+          "symbol": "CCC",
+          "pct": 4.97
+        },
+        {
+          "name": "Investec Plc",
+          "symbol": "INVP",
+          "pct": 4.22
         }
       ],
       "bottom": [
         {
           "name": "Bunzl plc",
           "symbol": "BNZL",
-          "pct": -3.14
+          "pct": -2.12
+        },
+        {
+          "name": "Games Workshop Group",
+          "symbol": "GAW",
+          "pct": -1.66
         },
         {
           "name": "Diageo plc",
           "symbol": "DGE",
-          "pct": -1.92
-        },
-        {
-          "name": "Pearson plc",
-          "symbol": "PSON",
-          "pct": -1.86
+          "pct": -1.61
         }
       ],
       "breadth": {
-        "up": 59,
-        "down": 41,
-        "flat": 0,
+        "up": 72,
+        "down": 27,
+        "flat": 1,
         "priced": 100,
-        "median": 0.4
+        "median": 0.98
       },
       "built": "100 rows from HL's own summary pages"
     },
@@ -56,44 +56,44 @@
       "universe": "all 251 constituents",
       "top": [
         {
-          "name": "Meridian Mining Plc",
-          "symbol": "MNO",
-          "pct": 4.86
+          "name": "Oxford Nanopore Technologies plc",
+          "symbol": "ONT",
+          "pct": 11.53
         },
         {
-          "name": "Watches Of Switzerland Group plc",
-          "symbol": "WOSG",
-          "pct": 4.45
+          "name": "Raspberry Pi Holdings plc",
+          "symbol": "RPI",
+          "pct": 7.14
         },
         {
           "name": "Ceres Power Holdings",
           "symbol": "CWR",
-          "pct": 4.2
+          "pct": 5.37
         }
       ],
       "bottom": [
         {
-          "name": "Trainline plc",
-          "symbol": "TRN",
-          "pct": -16.6
-        },
-        {
           "name": "SDCL Efficiency Income Trust Plc",
           "symbol": "SEIT",
-          "pct": -16.35
+          "pct": -27.0
+        },
+        {
+          "name": "Trainline plc",
+          "symbol": "TRN",
+          "pct": -17.08
         },
         {
           "name": "Currys plc",
           "symbol": "CURY",
-          "pct": -14.67
+          "pct": -12.67
         }
       ],
       "breadth": {
-        "up": 175,
-        "down": 49,
-        "flat": 27,
+        "up": 203,
+        "down": 36,
+        "flat": 12,
         "priced": 251,
-        "median": 0.55
+        "median": 0.99
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -296,44 +296,44 @@
       "universe": "all 50 constituents",
       "top": [
         {
-          "name": "Nokia Oyj",
-          "symbol": "NOKIA.HE",
-          "pct": 5.777400227291034
+          "name": "Infineon Technologies AG",
+          "symbol": "IFX.DE",
+          "pct": 5.897324621630389
         },
         {
           "name": "Siemens Energy AG",
           "symbol": "ENR.DE",
-          "pct": 4.781904703564751
+          "pct": 5.799670839086706
         },
         {
-          "name": "Infineon Technologies AG",
-          "symbol": "IFX.DE",
-          "pct": 4.6581093299529215
+          "name": "Nokia Oyj",
+          "symbol": "NOKIA.HE",
+          "pct": 5.182670432658498
         }
       ],
       "bottom": [
         {
+          "name": "Deutsche Börse AG",
+          "symbol": "DB1.DE",
+          "pct": -2.5961558024088545
+        },
+        {
+          "name": "Bayer Aktiengesellschaft",
+          "symbol": "BAYN.DE",
+          "pct": -2.143117100880034
+        },
+        {
           "name": "Anheuser-Busch InBev SA/NV",
           "symbol": "ABI.BR",
-          "pct": -1.755884232423197
-        },
-        {
-          "name": "Sanofi",
-          "symbol": "SAN.PA",
-          "pct": -1.3834786316753878
-        },
-        {
-          "name": "Koninklijke Ahold Delhaize N.V.",
-          "symbol": "AD.AS",
-          "pct": -1.0140862263424295
+          "pct": -1.897485011567791
         }
       ],
       "breadth": {
-        "up": 36,
-        "down": 14,
+        "up": 33,
+        "down": 17,
         "flat": 0,
         "priced": 50,
-        "median": 0.42
+        "median": 0.83
       },
       "built": "3 spark batches"
     },
