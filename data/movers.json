@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T09:08:57+00:00",
+  "generated": "2026-12-18T13:01:38+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -8,44 +8,44 @@
       "universe": "all 100 constituents",
       "top": [
         {
-          "name": "Centrica plc",
-          "symbol": "CNA",
-          "pct": 1.79
+          "name": "Shell plc",
+          "symbol": "SHEL",
+          "pct": 1.9
         },
         {
-          "name": "Glencore plc",
-          "symbol": "GLEN",
+          "name": "Tritax Big Box REIT plc",
+          "symbol": "BBOX",
+          "pct": 1.71
+        },
+        {
+          "name": "WPP plc",
+          "symbol": "WPP",
           "pct": 1.55
-        },
-        {
-          "name": "Computacenter plc",
-          "symbol": "CCC",
-          "pct": 1.35
         }
       ],
       "bottom": [
         {
+          "name": "Babcock International Group",
+          "symbol": "BAB",
+          "pct": -2.48
+        },
+        {
           "name": "Pearson plc",
           "symbol": "PSON",
-          "pct": -2.41
+          "pct": -2.44
         },
         {
-          "name": "BAE Systems plc",
-          "symbol": "BA.",
-          "pct": -1.13
-        },
-        {
-          "name": "Experian Plc",
-          "symbol": "EXPN",
-          "pct": -0.78
+          "name": "Fresnillo",
+          "symbol": "FRES",
+          "pct": -1.98
         }
       ],
       "breadth": {
-        "up": 60,
-        "down": 34,
-        "flat": 6,
+        "up": 68,
+        "down": 30,
+        "flat": 2,
         "priced": 100,
-        "median": 0.15
+        "median": 0.22
       },
       "built": "100 rows from HL's own summary pages"
     },
@@ -56,44 +56,44 @@
       "universe": "all 251 constituents",
       "top": [
         {
-          "name": "PPHE Hotel Group Ltd",
-          "symbol": "PPH",
-          "pct": 3.45
+          "name": "SDCL Efficiency Income Trust Plc",
+          "symbol": "SEIT",
+          "pct": 4.26
         },
         {
-          "name": "Oxford Biomedica plc",
-          "symbol": "OXB",
-          "pct": 2.5
+          "name": "Raspberry Pi Holdings plc",
+          "symbol": "RPI",
+          "pct": 3.39
         },
         {
-          "name": "GlobalData plc",
-          "symbol": "DATA",
-          "pct": 2.24
+          "name": "Man Group plc",
+          "symbol": "EMG",
+          "pct": 2.66
         }
       ],
       "bottom": [
         {
+          "name": "Vistry Group Plc",
+          "symbol": "VTY",
+          "pct": -4.09
+        },
+        {
           "name": "Baltic Classifieds Group plc",
           "symbol": "BCG",
-          "pct": -4.25
+          "pct": -2.67
         },
         {
-          "name": "Shawbrook Group Plc",
-          "symbol": "SHAW",
-          "pct": -3.33
-        },
-        {
-          "name": "GCP Infrastructure Investments Ltd",
-          "symbol": "GCP",
-          "pct": -2.25
+          "name": "Hochschild Mining Plc",
+          "symbol": "HOC",
+          "pct": -2.56
         }
       ],
       "breadth": {
-        "up": 140,
-        "down": 63,
-        "flat": 48,
+        "up": 155,
+        "down": 82,
+        "flat": 14,
         "priced": 251,
-        "median": 0.16
+        "median": 0.25
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -296,44 +296,44 @@
       "universe": "all 50 constituents",
       "top": [
         {
-          "name": "Bayer Aktiengesellschaft",
-          "symbol": "BAYN.DE",
-          "pct": 1.3663251118014097
+          "name": "DHL AG",
+          "symbol": "DHL.DE",
+          "pct": 1.81818268361308
         },
         {
           "name": "adidas AG",
           "symbol": "ADS.DE",
-          "pct": 1.3307926515297805
+          "pct": 1.7110246489390741
         },
         {
-          "name": "DHL AG",
-          "symbol": "DHL.DE",
-          "pct": 1.1408257072251728
+          "name": "Eni S.p.A.",
+          "symbol": "ENI.MI",
+          "pct": 1.5732748237716798
         }
       ],
       "bottom": [
         {
           "name": "EssilorLuxottica Société anonyme",
           "symbol": "EL.PA",
-          "pct": -0.9099542839611221
+          "pct": -1.9454069562456278
         },
         {
-          "name": "Nokia Oyj",
-          "symbol": "NOKIA.HE",
-          "pct": -0.818377414334218
+          "name": "Enel SpA",
+          "symbol": "ENEL.MI",
+          "pct": -1.8716872322474214
         },
         {
-          "name": "Ferrari N.V.",
-          "symbol": "RACE.MI",
-          "pct": -0.7293226508793321
+          "name": "Rheinmetall AG",
+          "symbol": "RHM.DE",
+          "pct": -1.1558460214698318
         }
       ],
       "breadth": {
-        "up": 36,
-        "down": 14,
+        "up": 42,
+        "down": 8,
         "flat": 0,
         "priced": 50,
-        "median": 0.26
+        "median": 0.68
       },
       "built": "3 spark batches"
     },
