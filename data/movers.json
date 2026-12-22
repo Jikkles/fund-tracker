@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T09:08:53+00:00",
+  "generated": "2026-12-22T14:22:21+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -8,44 +8,44 @@
       "universe": "all 100 constituents",
       "top": [
         {
-          "name": "Airtel Mobile Commerce NV",
-          "symbol": "AMC",
-          "pct": 2.23
-        },
-        {
-          "name": "Tritax Big Box REIT plc",
-          "symbol": "BBOX",
-          "pct": 2.14
-        },
-        {
           "name": "BT Group plc",
           "symbol": "BT.A",
-          "pct": 1.74
+          "pct": 2.66
+        },
+        {
+          "name": "Ithaca Energy plc",
+          "symbol": "ITH",
+          "pct": 2.15
+        },
+        {
+          "name": "Shell plc",
+          "symbol": "SHEL",
+          "pct": 2.12
         }
       ],
       "bottom": [
         {
           "name": "Reckitt Benckiser Group Plc",
           "symbol": "RKT",
-          "pct": -8.02
+          "pct": -8.71
         },
         {
           "name": "Anglo American Plc",
           "symbol": "AAL",
-          "pct": -1.71
+          "pct": -4.34
         },
         {
-          "name": "Halma plc",
-          "symbol": "HLMA",
-          "pct": -1.55
+          "name": "Antofagasta plc",
+          "symbol": "ANTO",
+          "pct": -1.89
         }
       ],
       "breadth": {
-        "up": 84,
-        "down": 14,
-        "flat": 2,
+        "up": 65,
+        "down": 34,
+        "flat": 1,
         "priced": 100,
-        "median": 0.67
+        "median": 0.27
       },
       "built": "100 rows from HL's own summary pages"
     },
@@ -56,44 +56,44 @@
       "universe": "all 251 constituents",
       "top": [
         {
+          "name": "Oxford Biomedica plc",
+          "symbol": "OXB",
+          "pct": 6.39
+        },
+        {
+          "name": "THG plc",
+          "symbol": "THG",
+          "pct": 3.7
+        },
+        {
           "name": "Eurowag Group Plc",
           "symbol": "EWG",
           "pct": 3.33
-        },
-        {
-          "name": "The Beauty Tech Group plc",
-          "symbol": "TBTG",
-          "pct": 2.47
-        },
-        {
-          "name": "TBC Bank Group Plc",
-          "symbol": "TBCG",
-          "pct": 1.92
         }
       ],
       "bottom": [
         {
-          "name": "Seraphim Space Investment Trust plc",
-          "symbol": "SSIC",
-          "pct": -3.38
+          "name": "Dr Martens plc",
+          "symbol": "DOCS",
+          "pct": -3.63
         },
         {
-          "name": "Schiehallion Fund Limited",
-          "symbol": "MNTN",
-          "pct": -2.86
+          "name": "Meridian Mining Plc",
+          "symbol": "MNO",
+          "pct": -3.61
         },
         {
-          "name": "Raspberry Pi Holdings plc",
-          "symbol": "RPI",
-          "pct": -2.79
+          "name": "Fidelity Emerging Markets Limited",
+          "symbol": "FEML",
+          "pct": -3.36
         }
       ],
       "breadth": {
-        "up": 169,
-        "down": 59,
-        "flat": 23,
+        "up": 96,
+        "down": 131,
+        "flat": 24,
         "priced": 251,
-        "median": 0.46
+        "median": -0.12
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -298,42 +298,42 @@
         {
           "name": "Bayer Aktiengesellschaft",
           "symbol": "BAYN.DE",
-          "pct": 2.8205145761263384
+          "pct": 2.087918015027113
         },
         {
           "name": "Mercedes-Benz Group AG",
           "symbol": "MBG.DE",
-          "pct": 2.549940543271442
+          "pct": 2.0636167942143357
         },
         {
-          "name": "Bayerische Motoren Werke Aktiengesellschaft",
-          "symbol": "BMW.DE",
-          "pct": 2.066669464111328
+          "name": "Eni S.p.A.",
+          "symbol": "ENI.MI",
+          "pct": 1.8227031697701508
         }
       ],
       "bottom": [
         {
           "name": "ASML Holding N.V.",
           "symbol": "ASML.AS",
-          "pct": -2.9025764147985704
-        },
-        {
-          "name": "Infineon Technologies AG",
-          "symbol": "IFX.DE",
-          "pct": -2.5604935396438955
+          "pct": -3.2422417174955287
         },
         {
           "name": "Nokia Oyj",
           "symbol": "NOKIA.HE",
-          "pct": -1.8485244430156331
+          "pct": -2.464697216972661
+        },
+        {
+          "name": "Infineon Technologies AG",
+          "symbol": "IFX.DE",
+          "pct": -2.148809587649558
         }
       ],
       "breadth": {
-        "up": 47,
-        "down": 3,
+        "up": 40,
+        "down": 10,
         "flat": 0,
         "priced": 50,
-        "median": 1.2
+        "median": 0.8
       },
       "built": "3 spark batches"
     },
