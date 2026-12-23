@@ -1,99 +1,99 @@
 {
-  "generated": "2026-12-22T14:22:21+00:00",
+  "generated": "2026-12-23T09:08:46+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
-      "asAt": "2026-12-22",
+      "asAt": "2026-12-23",
       "source": "HL market summary (delayed)",
       "universe": "all 100 constituents",
       "top": [
         {
-          "name": "BT Group plc",
-          "symbol": "BT.A",
-          "pct": 2.66
+          "name": "Anglo American Plc",
+          "symbol": "AAL",
+          "pct": 2.34
         },
         {
-          "name": "Ithaca Energy plc",
-          "symbol": "ITH",
-          "pct": 2.15
+          "name": "Lion Finance Group Plc",
+          "symbol": "BGEO",
+          "pct": 2.22
         },
         {
-          "name": "Shell plc",
-          "symbol": "SHEL",
-          "pct": 2.12
+          "name": "Metlen Energy & Metals Plc",
+          "symbol": "MTLN",
+          "pct": 2.21
         }
       ],
       "bottom": [
         {
+          "name": "Ithaca Energy plc",
+          "symbol": "ITH",
+          "pct": -1.87
+        },
+        {
           "name": "Reckitt Benckiser Group Plc",
           "symbol": "RKT",
-          "pct": -8.71
+          "pct": -1.01
         },
         {
-          "name": "Anglo American Plc",
-          "symbol": "AAL",
-          "pct": -4.34
-        },
-        {
-          "name": "Antofagasta plc",
-          "symbol": "ANTO",
-          "pct": -1.89
+          "name": "BP Plc",
+          "symbol": "BP.",
+          "pct": -0.83
         }
       ],
       "breadth": {
-        "up": 65,
-        "down": 34,
-        "flat": 1,
+        "up": 82,
+        "down": 15,
+        "flat": 3,
         "priced": 100,
-        "median": 0.27
+        "median": 0.55
       },
       "built": "100 rows from HL's own summary pages"
     },
     "ftse-250": {
       "label": "FTSE 250",
-      "asAt": "2026-12-22",
+      "asAt": "2026-12-23",
       "source": "HL market summary (delayed)",
       "universe": "all 251 constituents",
       "top": [
         {
-          "name": "Oxford Biomedica plc",
-          "symbol": "OXB",
-          "pct": 6.39
-        },
-        {
-          "name": "THG plc",
-          "symbol": "THG",
-          "pct": 3.7
-        },
-        {
           "name": "Eurowag Group Plc",
           "symbol": "EWG",
-          "pct": 3.33
-        }
-      ],
-      "bottom": [
+          "pct": 3.39
+        },
         {
-          "name": "Dr Martens plc",
-          "symbol": "DOCS",
-          "pct": -3.63
+          "name": "ME Group International plc",
+          "symbol": "MEGP",
+          "pct": 2.99
         },
         {
           "name": "Meridian Mining Plc",
           "symbol": "MNO",
-          "pct": -3.61
+          "pct": 2.81
+        }
+      ],
+      "bottom": [
+        {
+          "name": "Baltic Classifieds Group plc",
+          "symbol": "BCG",
+          "pct": -4.27
         },
         {
-          "name": "Fidelity Emerging Markets Limited",
-          "symbol": "FEML",
-          "pct": -3.36
+          "name": "GlobalData plc",
+          "symbol": "DATA",
+          "pct": -3.19
+        },
+        {
+          "name": "EnQuest plc",
+          "symbol": "ENQ",
+          "pct": -2.38
         }
       ],
       "breadth": {
-        "up": 96,
-        "down": 131,
-        "flat": 24,
+        "up": 175,
+        "down": 58,
+        "flat": 18,
         "priced": 251,
-        "median": -0.12
+        "median": 0.31
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -137,11 +137,11 @@
         }
       ],
       "breadth": {
-        "up": 305,
-        "down": 197,
+        "up": 304,
+        "down": 198,
         "flat": 1,
         "priced": 503,
-        "median": 0.27
+        "median": 0.26
       },
       "built": "26 spark batches"
     },
@@ -243,145 +243,145 @@
     },
     "hang-seng": {
       "label": "Hang Seng",
-      "asAt": "2026-12-22",
+      "asAt": "2026-12-23",
       "source": "Yahoo Finance daily closes",
       "universe": "all 85 constituents",
       "top": [
         {
-          "name": "Orient Overseas (International) Limited",
-          "symbol": "0316.HK",
-          "pct": 4.1374429480749635
+          "name": "NetEase, Inc.",
+          "symbol": "9999.HK",
+          "pct": 5.137399293355791
         },
         {
-          "name": "Haidilao International Holding Ltd.",
-          "symbol": "6862.HK",
-          "pct": 3.4860595896369797
+          "name": "Tencent Holdings Limited",
+          "symbol": "0700.HK",
+          "pct": 4.64306434028144
         },
         {
-          "name": "Budweiser Brewing Company APAC Limited",
-          "symbol": "1876.HK",
-          "pct": 3.3698447856872047
+          "name": "Xinyi Glass Holdings Limited",
+          "symbol": "0868.HK",
+          "pct": 1.9346228571115922
         }
       ],
       "bottom": [
         {
+          "name": "Sunny Optical Technology (Group) Company Limited",
+          "symbol": "2382.HK",
+          "pct": -3.90567661823847
+        },
+        {
           "name": "Semiconductor Manufacturing International Corporation",
           "symbol": "0981.HK",
-          "pct": -6.588047292317349
+          "pct": -3.178056439087113
         },
         {
-          "name": "Zhongsheng Group Holdings Limited",
-          "symbol": "0881.HK",
-          "pct": -6.31229427981549
-        },
-        {
-          "name": "Kuaishou Technology",
-          "symbol": "1024.HK",
-          "pct": -5.091817028261558
+          "name": "BYD Electronic (International) Company Limited",
+          "symbol": "0285.HK",
+          "pct": -2.7522947111890335
         }
       ],
       "breadth": {
-        "up": 59,
-        "down": 25,
+        "up": 73,
+        "down": 11,
         "flat": 1,
         "priced": 85,
-        "median": 1.0
+        "median": 0.98
       },
       "built": "5 spark batches"
     },
     "euro-stoxx-50": {
       "label": "Euro STOXX 50",
-      "asAt": "2026-12-22",
+      "asAt": "2026-12-23",
       "source": "Yahoo Finance daily closes",
       "universe": "all 50 constituents",
       "top": [
         {
-          "name": "Bayer Aktiengesellschaft",
-          "symbol": "BAYN.DE",
-          "pct": 2.087918015027113
+          "name": "Deutsche Bank Aktiengesellschaft",
+          "symbol": "DBK.DE",
+          "pct": 2.3425816241611104
         },
         {
-          "name": "Mercedes-Benz Group AG",
-          "symbol": "MBG.DE",
-          "pct": 2.0636167942143357
+          "name": "Prosus N.V.",
+          "symbol": "PRX.AS",
+          "pct": 2.215002913410204
         },
         {
-          "name": "Eni S.p.A.",
-          "symbol": "ENI.MI",
-          "pct": 1.8227031697701508
+          "name": "UniCredit S.p.A.",
+          "symbol": "UCG.MI",
+          "pct": 1.8148002103797325
         }
       ],
       "bottom": [
         {
-          "name": "ASML Holding N.V.",
-          "symbol": "ASML.AS",
-          "pct": -3.2422417174955287
+          "name": "Eni S.p.A.",
+          "symbol": "ENI.MI",
+          "pct": -0.5911147725430446
         },
         {
-          "name": "Nokia Oyj",
-          "symbol": "NOKIA.HE",
-          "pct": -2.464697216972661
+          "name": "TotalEnergies SE",
+          "symbol": "TTE.PA",
+          "pct": -0.45667969299696504
         },
         {
-          "name": "Infineon Technologies AG",
-          "symbol": "IFX.DE",
-          "pct": -2.148809587649558
+          "name": "Ferrari N.V.",
+          "symbol": "RACE.MI",
+          "pct": -0.09117116673099021
         }
       ],
       "breadth": {
-        "up": 40,
-        "down": 10,
+        "up": 45,
+        "down": 5,
         "flat": 0,
         "priced": 50,
-        "median": 0.8
+        "median": 0.79
       },
       "built": "3 spark batches"
     },
     "nikkei-225": {
       "label": "Nikkei 225",
-      "asAt": "2026-12-22",
+      "asAt": "2026-12-23",
       "source": "Yahoo Finance daily closes",
       "universe": "223 of 225 constituents",
       "top": [
         {
-          "name": "FUJIFILM Holdings Corporation",
-          "symbol": "4901.T",
-          "pct": 5.259222333000997
+          "name": "Terumo Corporation",
+          "symbol": "4543.T",
+          "pct": 2.7851458885941645
         },
         {
-          "name": "Mitsubishi Estate Co., Ltd.",
-          "symbol": "8802.T",
-          "pct": 4.794188861985472
+          "name": "JGC Holdings Corporation",
+          "symbol": "1963.T",
+          "pct": 2.5618374558303887
         },
         {
-          "name": "Honda Motor Co., Ltd.",
-          "symbol": "7267.T",
-          "pct": 4.626623376623376
+          "name": "Mazda Motor Corporation",
+          "symbol": "7261.T",
+          "pct": 2.067307692307692
         }
       ],
       "bottom": [
         {
-          "name": "Resonac Holdings Corporation",
-          "symbol": "4004.T",
-          "pct": -3.977272727272727
-        },
-        {
-          "name": "SCREEN Holdings Co., Ltd.",
-          "symbol": "7735.T",
-          "pct": -3.676085818942962
-        },
-        {
           "name": "Advantest Corporation",
           "symbol": "6857.T",
-          "pct": -3.6363636363636362
+          "pct": -5.989267786048122
+        },
+        {
+          "name": "Lasertec Corporation",
+          "symbol": "6920.T",
+          "pct": -3.4394904458598727
+        },
+        {
+          "name": "Socionext Inc.",
+          "symbol": "6526.T",
+          "pct": -3.3762886597938144
         }
       ],
       "breadth": {
-        "up": 136,
-        "down": 83,
-        "flat": 4,
+        "up": 77,
+        "down": 144,
+        "flat": 2,
         "priced": 223,
-        "median": 0.51
+        "median": -0.29
       },
       "built": "12 spark batches"
     }
