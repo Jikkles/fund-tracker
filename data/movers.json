@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T09:08:46+00:00",
+  "generated": "2026-12-23T14:03:27+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -8,31 +8,31 @@
       "universe": "all 100 constituents",
       "top": [
         {
+          "name": "Imperial Brands Group",
+          "symbol": "IMB",
+          "pct": 7.06
+        },
+        {
           "name": "Anglo American Plc",
           "symbol": "AAL",
-          "pct": 2.34
+          "pct": 3.05
         },
         {
           "name": "Lion Finance Group Plc",
           "symbol": "BGEO",
-          "pct": 2.22
-        },
-        {
-          "name": "Metlen Energy & Metals Plc",
-          "symbol": "MTLN",
-          "pct": 2.21
+          "pct": 2.07
         }
       ],
       "bottom": [
         {
           "name": "Ithaca Energy plc",
           "symbol": "ITH",
-          "pct": -1.87
+          "pct": -0.89
         },
         {
-          "name": "Reckitt Benckiser Group Plc",
-          "symbol": "RKT",
-          "pct": -1.01
+          "name": "Metlen Energy & Metals Plc",
+          "symbol": "MTLN",
+          "pct": -0.84
         },
         {
           "name": "BP Plc",
@@ -41,11 +41,11 @@
         }
       ],
       "breadth": {
-        "up": 82,
-        "down": 15,
-        "flat": 3,
+        "up": 90,
+        "down": 6,
+        "flat": 4,
         "priced": 100,
-        "median": 0.55
+        "median": 0.96
       },
       "built": "100 rows from HL's own summary pages"
     },
@@ -56,44 +56,44 @@
       "universe": "all 251 constituents",
       "top": [
         {
+          "name": "Seraphim Space Investment Trust plc",
+          "symbol": "SSIT",
+          "pct": 5.32
+        },
+        {
           "name": "Eurowag Group Plc",
           "symbol": "EWG",
-          "pct": 3.39
+          "pct": 3.9
         },
         {
           "name": "ME Group International plc",
           "symbol": "MEGP",
-          "pct": 2.99
-        },
-        {
-          "name": "Meridian Mining Plc",
-          "symbol": "MNO",
-          "pct": 2.81
+          "pct": 2.8
         }
       ],
       "bottom": [
         {
-          "name": "Baltic Classifieds Group plc",
-          "symbol": "BCG",
-          "pct": -4.27
+          "name": "EnQuest plc",
+          "symbol": "ENQ",
+          "pct": -3.48
+        },
+        {
+          "name": "Oxford Biomedica plc",
+          "symbol": "OXB",
+          "pct": -3.02
         },
         {
           "name": "GlobalData plc",
           "symbol": "DATA",
-          "pct": -3.19
-        },
-        {
-          "name": "EnQuest plc",
-          "symbol": "ENQ",
-          "pct": -2.38
+          "pct": -2.86
         }
       ],
       "breadth": {
-        "up": 175,
-        "down": 58,
-        "flat": 18,
+        "up": 195,
+        "down": 43,
+        "flat": 13,
         "priced": 251,
-        "median": 0.31
+        "median": 0.67
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -296,44 +296,44 @@
       "universe": "all 50 constituents",
       "top": [
         {
+          "name": "Siemens Energy AG",
+          "symbol": "ENR.DE",
+          "pct": 2.336101111384908
+        },
+        {
+          "name": "BNP Paribas SA",
+          "symbol": "BNP.PA",
+          "pct": 2.1066107053257297
+        },
+        {
           "name": "Deutsche Bank Aktiengesellschaft",
           "symbol": "DBK.DE",
-          "pct": 2.3425816241611104
-        },
-        {
-          "name": "Prosus N.V.",
-          "symbol": "PRX.AS",
-          "pct": 2.215002913410204
-        },
-        {
-          "name": "UniCredit S.p.A.",
-          "symbol": "UCG.MI",
-          "pct": 1.8148002103797325
+          "pct": 2.0103055769683795
         }
       ],
       "bottom": [
         {
           "name": "Eni S.p.A.",
           "symbol": "ENI.MI",
-          "pct": -0.5911147725430446
+          "pct": -0.5707349901269635
         },
         {
           "name": "TotalEnergies SE",
           "symbol": "TTE.PA",
-          "pct": -0.45667969299696504
+          "pct": -0.27908310997457897
         },
         {
-          "name": "Ferrari N.V.",
-          "symbol": "RACE.MI",
-          "pct": -0.09117116673099021
+          "name": "EssilorLuxottica Société anonyme",
+          "symbol": "EL.PA",
+          "pct": -0.2536422981768698
         }
       ],
       "breadth": {
-        "up": 45,
-        "down": 5,
+        "up": 47,
+        "down": 3,
         "flat": 0,
         "priced": 50,
-        "median": 0.79
+        "median": 1.07
       },
       "built": "3 spark batches"
     },
