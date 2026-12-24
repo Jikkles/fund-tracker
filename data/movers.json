@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T09:08:35+00:00",
+  "generated": "2026-12-24T14:06:37+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -10,42 +10,42 @@
         {
           "name": "Imperial Brands Group",
           "symbol": "IMB",
-          "pct": 4.76
-        },
-        {
-          "name": "Endeavour Mining plc",
-          "symbol": "EDV",
-          "pct": 1.89
+          "pct": 4.87
         },
         {
           "name": "Barratt Redrow Plc",
           "symbol": "BTRW",
-          "pct": 1.85
+          "pct": 2.55
+        },
+        {
+          "name": "Airtel Mobile Commerce NV",
+          "symbol": "AMC",
+          "pct": 1.78
         }
       ],
       "bottom": [
         {
-          "name": "BT Group plc",
-          "symbol": "BT.A",
-          "pct": -1.25
-        },
-        {
           "name": "British American Tobacco plc",
           "symbol": "BATS",
-          "pct": -0.74
+          "pct": -0.99
+        },
+        {
+          "name": "BT Group plc",
+          "symbol": "BT.A",
+          "pct": -0.89
         },
         {
           "name": "Experian Plc",
           "symbol": "EXPN",
-          "pct": -0.64
+          "pct": -0.86
         }
       ],
       "breadth": {
-        "up": 79,
-        "down": 17,
-        "flat": 4,
+        "up": 75,
+        "down": 22,
+        "flat": 3,
         "priced": 100,
-        "median": 0.34
+        "median": 0.38
       },
       "built": "100 rows from HL's own summary pages"
     },
@@ -56,44 +56,44 @@
       "universe": "all 251 constituents",
       "top": [
         {
-          "name": "Pan African Resources plc",
-          "symbol": "PAF",
-          "pct": 4.76
-        },
-        {
-          "name": "Ruffer Investment Co Ltd",
-          "symbol": "RICA",
-          "pct": 4.44
+          "name": "AEP Plantations Plc",
+          "symbol": "AEP",
+          "pct": 4.24
         },
         {
           "name": "CMC Markets Plc",
           "symbol": "CMCX",
-          "pct": 4.23
+          "pct": 3.29
+        },
+        {
+          "name": "Pan African Resources plc",
+          "symbol": "PAF",
+          "pct": 3.19
         }
       ],
       "bottom": [
         {
-          "name": "Baltic Classifieds Group plc",
-          "symbol": "BCG",
-          "pct": -4.76
+          "name": "Serica Energy Plc",
+          "symbol": "SER",
+          "pct": -2.54
         },
         {
-          "name": "Target Healthcare REIT plc",
-          "symbol": "THRL",
-          "pct": -2.91
+          "name": "PPHE Hotel Group Ltd",
+          "symbol": "PPH",
+          "pct": -2.25
         },
         {
-          "name": "Halfords",
-          "symbol": "HFD",
-          "pct": -2.39
+          "name": "Energean",
+          "symbol": "ENOG",
+          "pct": -2.13
         }
       ],
       "breadth": {
-        "up": 144,
-        "down": 43,
-        "flat": 64,
+        "up": 163,
+        "down": 64,
+        "flat": 24,
         "priced": 251,
-        "median": 0.19
+        "median": 0.28
       },
       "built": "251 rows from HL's own summary pages"
     },
@@ -313,27 +313,27 @@
       ],
       "bottom": [
         {
+          "name": "Anheuser-Busch InBev SA/NV",
+          "symbol": "ABI.BR",
+          "pct": -0.39592586886848913
+        },
+        {
           "name": "Eni S.p.A.",
           "symbol": "ENI.MI",
           "pct": -0.24460404244375442
         },
         {
-          "name": "Anheuser-Busch InBev SA/NV",
-          "symbol": "ABI.BR",
-          "pct": -0.19796293443424456
-        },
-        {
-          "name": "Vinci SA",
-          "symbol": "DG.PA",
-          "pct": -0.12914466113501086
+          "name": "TotalEnergies SE",
+          "symbol": "TTE.PA",
+          "pct": -0.17714714894455053
         }
       ],
       "breadth": {
-        "up": 41,
-        "down": 5,
-        "flat": 4,
+        "up": 45,
+        "down": 4,
+        "flat": 1,
         "priced": 50,
-        "median": 0.64
+        "median": 0.69
       },
       "built": "3 spark batches"
     },
