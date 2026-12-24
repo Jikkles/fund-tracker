@@ -1,6 +1,6 @@
 {
   "s-p-500": {
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-24",
     "label": "S&P 500",
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
     "nominal": 503,
@@ -56,10 +56,6 @@
       {
         "symbol": "ALB",
         "name": "Albemarle Corporation"
-      },
-      {
-        "symbol": "ARE",
-        "name": "Alexandria Real Estate Equities"
       },
       {
         "symbol": "ALGN",
@@ -392,6 +388,10 @@
       {
         "symbol": "CHTR",
         "name": "Charter Communications"
+      },
+      {
+        "symbol": "LNG",
+        "name": "Cheniere Energy"
       },
       {
         "symbol": "CVX",
@@ -1286,10 +1286,6 @@
         "name": "Morgan Stanley"
       },
       {
-        "symbol": "MOS",
-        "name": "Mosaic Company (The)"
-      },
-      {
         "symbol": "MSI",
         "name": "Motorola Solutions"
       },
@@ -1580,6 +1576,10 @@
       {
         "symbol": "ROK",
         "name": "Rockwell Automation"
+      },
+      {
+        "symbol": "ROIV",
+        "name": "Roivant Sciences"
       },
       {
         "symbol": "ROL",
@@ -2020,7 +2020,7 @@
     ]
   },
   "nasdaq-100": {
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-24",
     "label": "Nasdaq 100",
     "source": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies",
     "nominal": null,
@@ -2036,10 +2036,6 @@
       {
         "symbol": "ABNB",
         "name": "Airbnb"
-      },
-      {
-        "symbol": "ALNY",
-        "name": "Alnylam Pharmaceuticals"
       },
       {
         "symbol": "GOOGL",
@@ -2064,6 +2060,10 @@
       {
         "symbol": "ADI",
         "name": "Analog Devices"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic"
       },
       {
         "symbol": "AAPL",
@@ -2142,10 +2142,6 @@
         "name": "Copart"
       },
       {
-        "symbol": "CRWV",
-        "name": "CoreWeave"
-      },
-      {
         "symbol": "COST",
         "name": "Costco"
       },
@@ -2160,10 +2156,6 @@
       {
         "symbol": "DDOG",
         "name": "Datadog"
-      },
-      {
-        "symbol": "DXCM",
-        "name": "DexCom"
       },
       {
         "symbol": "FANG",
@@ -2194,8 +2186,16 @@
         "name": "GE HealthCare"
       },
       {
+        "symbol": "GM",
+        "name": "General Motors"
+      },
+      {
         "symbol": "GILD",
         "name": "Gilead Sciences"
+      },
+      {
+        "symbol": "HLT",
+        "name": "Hilton Worldwide"
       },
       {
         "symbol": "HONA",
@@ -2226,6 +2226,10 @@
         "name": "Keurig Dr Pepper"
       },
       {
+        "symbol": "KMB",
+        "name": "Kimberly-Clark"
+      },
+      {
         "symbol": "KLAC",
         "name": "KLA Corporation"
       },
@@ -2250,16 +2254,16 @@
         "name": "Marvell Technology"
       },
       {
+        "symbol": "MDLN",
+        "name": "Medline Inc."
+      },
+      {
         "symbol": "MELI",
         "name": "Mercado Libre"
       },
       {
         "symbol": "META",
         "name": "Meta Platforms"
-      },
-      {
-        "symbol": "MCHP",
-        "name": "Microchip Technology"
       },
       {
         "symbol": "MU",
@@ -2308,10 +2312,6 @@
       {
         "symbol": "ORLY",
         "name": "O'Reilly Automotive"
-      },
-      {
-        "symbol": "ODFL",
-        "name": "Old Dominion Freight Line"
       },
       {
         "symbol": "PCAR",
@@ -2432,7 +2432,7 @@
     ]
   },
   "dow-jones": {
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-24",
     "label": "Dow Jones",
     "source": "https://en.wikipedia.org/wiki/List_of_Dow_Jones_Industrial_Average_companies",
     "nominal": 30,
@@ -2560,7 +2560,7 @@
     ]
   },
   "hang-seng": {
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-24",
     "label": "Hang Seng",
     "source": "https://en.wikipedia.org/wiki/Hang_Seng_Index",
     "nominal": null,
@@ -2908,7 +2908,7 @@
     ]
   },
   "euro-stoxx-50": {
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-24",
     "label": "Euro STOXX 50",
     "source": "https://en.wikipedia.org/wiki/EURO_STOXX_50",
     "nominal": 50,
@@ -3116,7 +3116,7 @@
     ]
   },
   "nikkei-225": {
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-24",
     "label": "Nikkei 225",
     "source": "https://en.wikipedia.org/wiki/Nikkei_225",
     "nominal": 225,
