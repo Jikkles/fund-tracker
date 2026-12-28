@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T13:39:53+00:00",
+  "generated": "2026-12-28T09:08:34+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -243,145 +243,145 @@
     },
     "hang-seng": {
       "label": "Hang Seng",
-      "asAt": "2026-12-24",
+      "asAt": "2026-12-28",
       "source": "Yahoo Finance daily closes",
       "universe": "all 85 constituents",
       "top": [
         {
-          "name": "Lenovo Group Limited",
-          "symbol": "0992.HK",
-          "pct": 4.415006622562565
-        },
-        {
-          "name": "WuXi Biologics (Cayman) Inc.",
-          "symbol": "2269.HK",
-          "pct": 3.849944500487061
+          "name": "ENN Energy Holdings Limited",
+          "symbol": "2688.HK",
+          "pct": 2.1632297381054584
         },
         {
           "name": "China Unicom (Hong Kong) Limited",
           "symbol": "0762.HK",
-          "pct": 3.7525344669613254
-        }
-      ],
-      "bottom": [
-        {
-          "name": "China Hongqiao Group Limited",
-          "symbol": "1378.HK",
-          "pct": -2.5185955581156705
+          "pct": 1.2707734140572533
         },
         {
           "name": "CNOOC Limited",
           "symbol": "0883.HK",
-          "pct": -1.0879409652239151
-        },
+          "pct": 1.1915684350055646
+        }
+      ],
+      "bottom": [
         {
           "name": "Semiconductor Manufacturing International Corporation",
           "symbol": "0981.HK",
-          "pct": -0.9892055558390469
+          "pct": -5.585828867694972
+        },
+        {
+          "name": "Xiaomi Corporation",
+          "symbol": "1810.HK",
+          "pct": -5.075332332063507
+        },
+        {
+          "name": "CSPC Pharmaceutical Group Limited",
+          "symbol": "1093.HK",
+          "pct": -4.9160709442198876
         }
       ],
       "breadth": {
-        "up": 60,
-        "down": 22,
-        "flat": 3,
+        "up": 20,
+        "down": 60,
+        "flat": 5,
         "priced": 85,
-        "median": 0.28
+        "median": -0.62
       },
       "built": "5 spark batches"
     },
     "euro-stoxx-50": {
       "label": "Euro STOXX 50",
-      "asAt": "2026-12-24",
+      "asAt": "2026-12-28",
       "source": "Yahoo Finance daily closes",
       "universe": "all 50 constituents",
       "top": [
         {
           "name": "Rheinmetall AG",
           "symbol": "RHM.DE",
-          "pct": 3.555274848362908
+          "pct": 2.802382259272283
         },
         {
-          "name": "Siemens Energy AG",
-          "symbol": "ENR.DE",
-          "pct": 3.1198187527187264
-        },
-        {
-          "name": "Bayerische Motoren Werke Aktiengesellschaft",
-          "symbol": "BMW.DE",
-          "pct": 2.283852436057614
-        }
-      ],
-      "bottom": [
-        {
-          "name": "Anheuser-Busch InBev SA/NV",
-          "symbol": "ABI.BR",
-          "pct": -0.39592586886848913
+          "name": "adidas AG",
+          "symbol": "ADS.DE",
+          "pct": 1.0451966005686983
         },
         {
           "name": "Eni S.p.A.",
           "symbol": "ENI.MI",
-          "pct": -0.24460404244375442
+          "pct": 1.00122944874661
+        }
+      ],
+      "bottom": [
+        {
+          "name": "ASML Holding N.V.",
+          "symbol": "ASML.AS",
+          "pct": -1.3838730130940993
         },
         {
-          "name": "TotalEnergies SE",
-          "symbol": "TTE.PA",
-          "pct": -0.17714714894455053
+          "name": "Bayerische Motoren Werke Aktiengesellschaft",
+          "symbol": "BMW.DE",
+          "pct": -1.0845299791092091
+        },
+        {
+          "name": "Nokia Oyj",
+          "symbol": "NOKIA.HE",
+          "pct": -1.0844259723221445
         }
       ],
       "breadth": {
-        "up": 45,
-        "down": 4,
+        "up": 32,
+        "down": 17,
         "flat": 1,
         "priced": 50,
-        "median": 0.69
+        "median": 0.16
       },
       "built": "3 spark batches"
     },
     "nikkei-225": {
       "label": "Nikkei 225",
-      "asAt": "2026-12-25",
+      "asAt": "2026-12-28",
       "source": "Yahoo Finance daily closes",
       "universe": "223 of 225 constituents",
       "top": [
         {
-          "name": "SHIFT Inc.",
-          "symbol": "3697.T",
-          "pct": 3.1514219830899313
+          "name": "Nichirei Corporation",
+          "symbol": "2871.T",
+          "pct": 13.907572141462357
         },
         {
-          "name": "Nomura Research Institute, Ltd.",
-          "symbol": "4307.T",
-          "pct": 2.981651376146789
+          "name": "Nikon Corporation",
+          "symbol": "7731.T",
+          "pct": 5.0231124807395995
         },
         {
-          "name": "Sojitz Corporation",
-          "symbol": "2768.T",
-          "pct": 2.940603700097371
+          "name": "The Japan Steel Works, Ltd.",
+          "symbol": "5631.T",
+          "pct": 3.2097399003873823
         }
       ],
       "bottom": [
         {
-          "name": "MINEBEA MITSUMI Inc.",
-          "symbol": "6479.T",
-          "pct": -4.649330181245075
+          "name": "J. Front Retailing Co., Ltd.",
+          "symbol": "3086.T",
+          "pct": -6.513809275664409
         },
         {
-          "name": "YASKAWA Electric Corporation",
-          "symbol": "6506.T",
-          "pct": -3.677604051970931
+          "name": "Nissan Motor Co., Ltd.",
+          "symbol": "7201.T",
+          "pct": -5.901164701846612
         },
         {
-          "name": "SMC Corporation",
-          "symbol": "6273.T",
-          "pct": -3.3109551418980776
+          "name": "Mitsubishi Motors Corporation",
+          "symbol": "7211.T",
+          "pct": -4.303799399846716
         }
       ],
       "breadth": {
-        "up": 87,
-        "down": 133,
-        "flat": 3,
+        "up": 127,
+        "down": 90,
+        "flat": 6,
         "priced": 223,
-        "median": -0.2
+        "median": 0.14
       },
       "built": "12 spark batches"
     }
