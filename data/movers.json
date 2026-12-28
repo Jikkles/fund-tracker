@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T09:08:34+00:00",
+  "generated": "2026-12-28T16:58:21+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -99,193 +99,193 @@
     },
     "s-p-500": {
       "label": "S&P 500",
-      "asAt": "2026-12-24",
+      "asAt": "2026-12-28",
       "source": "Yahoo Finance daily closes",
       "universe": "all 503 constituents",
       "top": [
         {
-          "name": "Generac Holdings Inc.",
-          "symbol": "GNRC",
-          "pct": 6.40991837577941
+          "name": "Dollar Tree, Inc.",
+          "symbol": "DLTR",
+          "pct": 4.025529857341558
         },
         {
-          "name": "Tapestry, Inc.",
-          "symbol": "TPR",
-          "pct": 5.791783037822741
+          "name": "The Hershey Company",
+          "symbol": "HSY",
+          "pct": 3.2906030784261042
         },
         {
-          "name": "Las Vegas Sands Corp.",
-          "symbol": "LVS",
-          "pct": 3.9761475781926285
+          "name": "Target Corporation",
+          "symbol": "TGT",
+          "pct": 2.462804346190099
         }
       ],
       "bottom": [
         {
-          "name": "Teradyne, Inc.",
-          "symbol": "TER",
-          "pct": -2.6679594074017157
+          "name": "Moderna, Inc.",
+          "symbol": "MRNA",
+          "pct": -7.996533652758599
         },
         {
-          "name": "Ciena Corporation",
-          "symbol": "CIEN",
-          "pct": -2.5621396071843434
+          "name": "Dell Technologies Inc.",
+          "symbol": "DELL",
+          "pct": -4.130261385031372
         },
         {
-          "name": "Marvell Technology, Inc.",
-          "symbol": "MRVL",
-          "pct": -2.412201468303802
+          "name": "Coinbase Global, Inc.",
+          "symbol": "COIN",
+          "pct": -4.045416648040704
         }
       ],
       "breadth": {
-        "up": 443,
-        "down": 60,
+        "up": 268,
+        "down": 235,
         "flat": 0,
         "priced": 503,
-        "median": 0.86
+        "median": 0.05
       },
       "built": "26 spark batches"
     },
     "nasdaq-100": {
       "label": "Nasdaq 100",
-      "asAt": "2026-12-24",
+      "asAt": "2026-12-28",
       "source": "Yahoo Finance daily closes",
       "universe": "all 101 constituents",
       "top": [
         {
-          "name": "Strategy Inc",
-          "symbol": "MSTR",
-          "pct": 7.311515534315721
+          "name": "ASML Holding N.V.",
+          "symbol": "ASML",
+          "pct": 3.0010244703513704
         },
         {
-          "name": "Axon Enterprise, Inc.",
-          "symbol": "AXON",
-          "pct": 3.9157423136633778
+          "name": "Lam Research Corporation",
+          "symbol": "LRCX",
+          "pct": 1.9491707204082827
         },
         {
-          "name": "Anthropic, PBC",
-          "symbol": "ANT",
-          "pct": 2.707474521285566
+          "name": "Teradyne, Inc.",
+          "symbol": "TER",
+          "pct": 1.674602714049262
         }
       ],
       "bottom": [
         {
-          "name": "Teradyne, Inc.",
-          "symbol": "TER",
-          "pct": -2.6679594074017157
+          "name": "Moderna, Inc.",
+          "symbol": "MRNA",
+          "pct": -7.996533652758599
         },
         {
-          "name": "Marvell Technology, Inc.",
-          "symbol": "MRVL",
-          "pct": -2.412201468303802
+          "name": "Strategy Inc",
+          "symbol": "MSTR",
+          "pct": -4.597879398840772
         },
         {
-          "name": "Astera Labs, Inc.",
-          "symbol": "ALAB",
-          "pct": -2.3210822949529595
+          "name": "Rocket Lab Corporation",
+          "symbol": "RKLB",
+          "pct": -4.16371107601163
         }
       ],
       "breadth": {
-        "up": 75,
-        "down": 26,
+        "up": 39,
+        "down": 62,
         "flat": 0,
         "priced": 101,
-        "median": 0.82
+        "median": -0.2
       },
       "built": "6 spark batches"
     },
     "dow-jones": {
       "label": "Dow Jones",
-      "asAt": "2026-12-24",
+      "asAt": "2026-12-28",
       "source": "Yahoo Finance daily closes",
       "universe": "all 30 constituents",
       "top": [
         {
-          "name": "Salesforce, Inc.",
-          "symbol": "CRM",
-          "pct": 1.866056606137823
+          "name": "Chevron Corporation",
+          "symbol": "CVX",
+          "pct": 1.1395601193609395
         },
         {
-          "name": "Cisco Systems, Inc.",
-          "symbol": "CSCO",
-          "pct": 1.6324658245717611
+          "name": "The Coca-Cola Company",
+          "symbol": "KO",
+          "pct": 1.0152033955063702
         },
         {
-          "name": "International Business Machines Corporation",
-          "symbol": "IBM",
-          "pct": 1.588836196935145
+          "name": "UnitedHealth Group Incorporated",
+          "symbol": "UNH",
+          "pct": 0.9290723065809695
         }
       ],
       "bottom": [
         {
-          "name": "The Home Depot, Inc.",
-          "symbol": "HD",
-          "pct": 0.29872068538532986
+          "name": "Alphabet Inc.",
+          "symbol": "GOOGL",
+          "pct": -1.4048650380414822
         },
         {
-          "name": "Amazon.com, Inc.",
-          "symbol": "AMZN",
-          "pct": 0.35499972748172565
+          "name": "The Boeing Company",
+          "symbol": "BA",
+          "pct": -0.9246701940035273
         },
         {
-          "name": "Caterpillar Inc.",
-          "symbol": "CAT",
-          "pct": 0.405867118643221
+          "name": "NVIDIA Corporation",
+          "symbol": "NVDA",
+          "pct": -0.7967319101910054
         }
       ],
       "breadth": {
-        "up": 30,
-        "down": 0,
+        "up": 12,
+        "down": 18,
         "flat": 0,
         "priced": 30,
-        "median": 0.79
+        "median": -0.16
       },
       "built": "2 spark batches"
     },
     "hang-seng": {
       "label": "Hang Seng",
-      "asAt": "2026-12-28",
+      "asAt": "2026-12-24",
       "source": "Yahoo Finance daily closes",
       "universe": "all 85 constituents",
       "top": [
         {
-          "name": "ENN Energy Holdings Limited",
-          "symbol": "2688.HK",
-          "pct": 2.1632297381054584
+          "name": "Lenovo Group Limited",
+          "symbol": "0992.HK",
+          "pct": 4.415006622562565
+        },
+        {
+          "name": "WuXi Biologics (Cayman) Inc.",
+          "symbol": "2269.HK",
+          "pct": 3.849944500487061
         },
         {
           "name": "China Unicom (Hong Kong) Limited",
           "symbol": "0762.HK",
-          "pct": 1.2707734140572533
-        },
-        {
-          "name": "CNOOC Limited",
-          "symbol": "0883.HK",
-          "pct": 1.1915684350055646
+          "pct": 3.7525344669613254
         }
       ],
       "bottom": [
         {
+          "name": "China Hongqiao Group Limited",
+          "symbol": "1378.HK",
+          "pct": -2.5185955581156705
+        },
+        {
+          "name": "CNOOC Limited",
+          "symbol": "0883.HK",
+          "pct": -1.0879409652239151
+        },
+        {
           "name": "Semiconductor Manufacturing International Corporation",
           "symbol": "0981.HK",
-          "pct": -5.585828867694972
-        },
-        {
-          "name": "Xiaomi Corporation",
-          "symbol": "1810.HK",
-          "pct": -5.075332332063507
-        },
-        {
-          "name": "CSPC Pharmaceutical Group Limited",
-          "symbol": "1093.HK",
-          "pct": -4.9160709442198876
+          "pct": -0.9892055558390469
         }
       ],
       "breadth": {
-        "up": 20,
-        "down": 60,
-        "flat": 5,
+        "up": 60,
+        "down": 22,
+        "flat": 3,
         "priced": 85,
-        "median": -0.62
+        "median": 0.28
       },
       "built": "5 spark batches"
     },
@@ -298,90 +298,90 @@
         {
           "name": "Rheinmetall AG",
           "symbol": "RHM.DE",
-          "pct": 2.802382259272283
+          "pct": 3.1905845180691976
+        },
+        {
+          "name": "ASML Holding N.V.",
+          "symbol": "ASML.AS",
+          "pct": 2.0600684200331987
         },
         {
           "name": "adidas AG",
           "symbol": "ADS.DE",
-          "pct": 1.0451966005686983
-        },
-        {
-          "name": "Eni S.p.A.",
-          "symbol": "ENI.MI",
-          "pct": 1.00122944874661
+          "pct": 1.444823972764022
         }
       ],
       "bottom": [
         {
-          "name": "ASML Holding N.V.",
-          "symbol": "ASML.AS",
-          "pct": -1.3838730130940993
+          "name": "Prosus N.V.",
+          "symbol": "PRX.AS",
+          "pct": -1.2128269439451018
         },
         {
           "name": "Bayerische Motoren Werke Aktiengesellschaft",
           "symbol": "BMW.DE",
-          "pct": -1.0845299791092091
+          "pct": -1.212124604438105
         },
         {
-          "name": "Nokia Oyj",
-          "symbol": "NOKIA.HE",
-          "pct": -1.0844259723221445
+          "name": "Mercedes-Benz Group AG",
+          "symbol": "MBG.DE",
+          "pct": -0.8798353063380363
         }
       ],
       "breadth": {
-        "up": 32,
-        "down": 17,
-        "flat": 1,
+        "up": 35,
+        "down": 13,
+        "flat": 2,
         "priced": 50,
-        "median": 0.16
+        "median": 0.35
       },
       "built": "3 spark batches"
     },
     "nikkei-225": {
       "label": "Nikkei 225",
-      "asAt": "2026-12-28",
+      "asAt": "2026-12-25",
       "source": "Yahoo Finance daily closes",
       "universe": "223 of 225 constituents",
       "top": [
         {
-          "name": "Nichirei Corporation",
-          "symbol": "2871.T",
-          "pct": 13.907572141462357
+          "name": "SHIFT Inc.",
+          "symbol": "3697.T",
+          "pct": 3.1514219830899313
         },
         {
-          "name": "Nikon Corporation",
-          "symbol": "7731.T",
-          "pct": 5.0231124807395995
+          "name": "Nomura Research Institute, Ltd.",
+          "symbol": "4307.T",
+          "pct": 2.981651376146789
         },
         {
-          "name": "The Japan Steel Works, Ltd.",
-          "symbol": "5631.T",
-          "pct": 3.2097399003873823
+          "name": "Sojitz Corporation",
+          "symbol": "2768.T",
+          "pct": 2.940603700097371
         }
       ],
       "bottom": [
         {
-          "name": "J. Front Retailing Co., Ltd.",
-          "symbol": "3086.T",
-          "pct": -6.513809275664409
+          "name": "MINEBEA MITSUMI Inc.",
+          "symbol": "6479.T",
+          "pct": -4.649330181245075
         },
         {
-          "name": "Nissan Motor Co., Ltd.",
-          "symbol": "7201.T",
-          "pct": -5.901164701846612
+          "name": "YASKAWA Electric Corporation",
+          "symbol": "6506.T",
+          "pct": -3.677604051970931
         },
         {
-          "name": "Mitsubishi Motors Corporation",
-          "symbol": "7211.T",
-          "pct": -4.303799399846716
+          "name": "SMC Corporation",
+          "symbol": "6273.T",
+          "pct": -3.3109551418980776
         }
       ],
       "breadth": {
-        "up": 127,
-        "down": 90,
-        "flat": 6,
+        "up": 87,
+        "down": 133,
+        "flat": 3,
         "priced": 223,
-        "median": 0.14
+        "median": -0.2
       },
       "built": "12 spark batches"
     }
