@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "The whole desk — full factsheet depth.",
-    "asAt": "28 Dec 2026 (automated deterministic run); 102 of 103 funds priced from their own NAV",
-    "built": "28 Dec 2026 (automated daily run)",
+    "asAt": "29 Dec 2026 (automated deterministic run); 102 of 103 funds priced from their own NAV",
+    "built": "29 Dec 2026 (automated daily run)",
     "listTotal": 103,
     "sources": "Yahoo Finance (fund NAVs) · HL · FE/Trustnet · Morningstar · Fidelity · Artemis · Janus Henderson · BofA/InvestmentNews · Columbia Threadneedle · AJ Bell · interactive investor · House of Commons Library · FundsLibrary · company filings",
     "caveats": [
@@ -12,14 +12,14 @@
       "Portfolio breakdowns (holdings, sectors, countries) are point-in-time from each fund's last published factsheet and are older than its price data. Every fund's holdings note carries its own as-at date.",
       "Wealth Shortlist status is read from HL's own Wealth Shortlist data, not inferred from factsheet prose. A fund marked Ex-Shortlist was dropped by HL and is still tracked here; funds with neither badge cover asset classes the Shortlist does not include. Membership is HL's view, not a rating by this desk.",
       "102 of 103 funds carry a 1-month figure computed from the fund's own published NAV series (priced 23 Dec 2026 to 24 Dec 2026), refreshed every run. 0 use a same-index GBP ETF proxy and 1 carries no fund-level figure at all - each figure is labelled with the basis it used.",
-      "103 of 103 funds carry a cumulative table of trailing 1/3/5yr figures with a sector comparator, which the daily run does NOT refresh - the weekly factsheet run re-reads them from Fidelity, where the share class and date can be proved. Read from their own period labels, the 103 that state a date run 10 Dec 2026 to 24 Dec 2026, up to 18 days old. The fund's own totals over those windows are computed from its NAV series every run and carry the NAV chip; it is the comparators beside them that age between weekly reads, and on any fund the weekly read refuses. Fidelity's comparator is the Morningstar category average, not the IA sector; older tables use other bases (Trustnet/FE, HL rolling 12-month) — do not compare across funds without adjusting.",
+      "103 of 103 funds carry a cumulative table of trailing 1/3/5yr figures with a sector comparator, which the daily run does NOT refresh - the weekly factsheet run re-reads them from Fidelity, where the share class and date can be proved. Read from their own period labels, the 103 that state a date run 10 Dec 2026 to 24 Dec 2026, up to 19 days old. The fund's own totals over those windows are computed from its NAV series every run and carry the NAV chip; it is the comparators beside them that age between weekly reads, and on any fund the weekly read refuses. Fidelity's comparator is the Morningstar category average, not the IA sector; older tables use other bases (Trustnet/FE, HL rolling 12-month) — do not compare across funds without adjusting.",
       "103 funds carry discrete annual returns, kept to a fixed year-end (24 Dec, 30 Sep) rather than to the run date: every one carries the most recent year that has closed on its own basis. A completed year is history and does not go out of date on the calendar, so these are not aged in days.",
       "1 fund's 1/3/5yr figures are chained from HL's own discrete annual returns for the class HL deals, because no free source publishes a trailing table or a price series for that class. The arithmetic is exact to HL's rounding; there is no sector comparator beside them."
     ],
     "schemaVersion": "1.3",
     "schemaNotes": "v1.3 (26 Aug 2026): the whole `intro` block is removed. Only intro.marketPulse was ever rendered, and it was hand-written monthly commentary that no automated run refreshed - it had frozen at 30 Jun 2026 while the rest of the page moved on. The index chart at the top of the page now carries live market context instead. The other intro fields (summary, catalystTitle, catalystChips, catalystNote, setups) had no renderer at all. v1.2 (3 Jul 2026): adds intro.marketPulse {asAt, rows[{label, dot, html}]} — regional monthly commentary now lives in the JSON and is overwritten each monthly update cycle; the shell renders it (dot tokens: blue/forest/amber/oxblood/ink). v1.1 (2 Jul 2026): per-fund isin/isinNote/isinSource, performance.perfAsAt (ISO) + perfAsAtSource, perfBasis (HL/FID/FE/DRV), links.fidelity/links.trustnet.",
-    "navRefreshed": "2026-12-28",
-    "shortlistNote": "69 of 103 funds are on HL's Wealth Shortlist as at 28 Dec 2026, read from HL's own Wealth Shortlist data. The rest are carried deliberately: funds HL has dropped but the desk still tracks, and funds covering asset classes the Shortlist does not include at all."
+    "navRefreshed": "2026-12-29",
+    "shortlistNote": "69 of 103 funds are on HL's Wealth Shortlist as at 29 Dec 2026, read from HL's own Wealth Shortlist data. The rest are carried deliberately: funds HL has dropped but the desk still tracks, and funds covering asset classes the Shortlist does not include at all."
   },
   "categories": [
     {
@@ -356,7 +356,7 @@
           "date": "~late Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "A volatile few months: Samsung posted record Q2 results (operating profit up 19-fold on AI demand) but shares then fell 30-40% from 2026 highs during the late-July crash, dropping 13.4% in a single session on 28 Jul on the CXMT/DUV lithography shock, before recovering strongly with the KOSPI's ~23% rebound off its 30 Jul low. Watch: HBM/DRAM contract pricing, the HBM4 ramp and Nvidia qualification, foundry order book, and Chinese memory competition. Samsung typically posts preliminary results in the first week of the month following quarter-end, with full results ~3 weeks later.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-25"
         }
@@ -369,7 +369,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.01%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000W36K.L",
@@ -658,7 +658,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         }
@@ -671,7 +671,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.76%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000WUT3.L",
@@ -959,7 +959,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+3.76%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001BM5B.L",
@@ -1041,7 +1041,7 @@
         "nav1yr": "+19.85%",
         "nav3yr": "+68.22%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1148,
+        "navPoints": 1149,
         "navYtd": "+18.88%",
         "navVol": "13.5%",
         "navVolYears": 3,
@@ -1227,7 +1227,7 @@
           "date": "~late Feb 2027 (estimated)",
           "tracking": "over",
           "detail": "Q1 2026 beat (~$109.9bn, +22%; Google Cloud first quarter above $20bn, backlog ~$460bn) and the Q2 print was well received — Alphabet's late-July report was credited with helping set the tone for the whole AI complex. Watch: Cloud re-acceleration, data-centre spending efficiency, and whether AI model launch timing affects competitive momentum. Date NOT confirmed for 2026.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-25"
         }
@@ -1241,7 +1241,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.47%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001P4VC.L",
@@ -1529,7 +1529,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "The reporting sequence that matters for AI-exposed funds: NVIDIA Q2 FY27 TODAY (26 Aug, confirmed), then TSMC Q3 on 15 Oct (confirmed), ASML within days of TSMC, then the US mega-cap cluster (Microsoft, Apple, Amazon, Alphabet, Meta) in the last week of October (estimated, not confirmed), with Samsung/SK Hynix Q3 late Oct and NVIDIA Q3 FY27 ~late Nov. The through-line all season is AI capex discipline — whether hyperscaler spending keeps translating into supplier revenue, and whether investors keep tolerating rising capex.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting patterns (cluster)",
           "dateISO": "2027-01-15"
         }
@@ -1542,7 +1542,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+7.60%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000WUT6.L",
@@ -1829,7 +1829,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         }
@@ -1842,7 +1842,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+7.98%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000X2GC.L",
@@ -2130,7 +2130,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Same sequence as above: NVIDIA Q2 FY27 TODAY (26 Aug, confirmed), TSMC Q3 15 Oct (confirmed), ASML within days, US mega-caps last week of October (estimated), Samsung/SK Hynix Q3 late Oct, NVIDIA Q3 FY27 ~late Nov. For a broad world tracker the aggregate AI-capex message matters more than any single print.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting patterns (cluster)",
           "dateISO": "2027-01-15"
         }
@@ -2143,7 +2143,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+6.04%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000125KV.L",
@@ -2235,7 +2235,7 @@
         "nav3yr": "+57.64%",
         "nav5yr": "+68.54%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "nav1w": "+2.99%",
         "nav1m": "+4.63%",
         "navYtd": "+14.13%",
@@ -2430,7 +2430,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.63%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000102M4.L",
@@ -2524,7 +2524,7 @@
         "nav3yr": "+54.69%",
         "nav5yr": "+62.00%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "navYtd": "+12.20%",
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
@@ -2717,7 +2717,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+3.58%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001JZH4.L",
@@ -3007,7 +3007,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.71%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000N47O.L",
@@ -3295,7 +3295,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+2.90%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, FTSE 250 +2.63%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, FTSE 250 +3.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000WUU1.L",
@@ -3559,7 +3559,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.32%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +2.63%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +3.30%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00017MZL.L",
@@ -3620,14 +3620,14 @@
         ],
         "nav1yr": "+19.58%",
         "navAsAt": "2026-12-24",
-        "navPoints": 747,
+        "navPoints": 748,
         "nav1w": "+3.15%",
         "nav1m": "+5.22%",
         "navYtd": "+19.07%",
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
-        "navVol": "12.0%",
+        "navVol": "11.9%",
         "navVolYears": 1,
         "navYears": [
           {
@@ -3769,7 +3769,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.22%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, FTSE 250 +2.63%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, FTSE 250 +3.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001S8W9.L",
@@ -4050,7 +4050,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.07%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000KKC3.L",
@@ -4142,7 +4142,7 @@
         "nav3yr": "+42.13%",
         "nav5yr": "+51.59%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1441,
+        "navPoints": 1442,
         "navYtd": "+15.93%",
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
@@ -4323,7 +4323,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.80%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001M1PK.L",
@@ -4601,7 +4601,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+3.91%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000RI1.L",
@@ -4865,7 +4865,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+3.57%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +2.63%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +3.30%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000W36H.L",
@@ -4960,7 +4960,7 @@
         "nav3yr": "+53.89%",
         "nav5yr": "+65.85%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "navYtd": "+13.73%",
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
@@ -5154,7 +5154,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.27%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, FTSE 250 +2.63%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, FTSE 250 +3.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000102ME.L",
@@ -5438,7 +5438,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.38%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +2.63%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +3.30%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000159K7.L",
@@ -5501,7 +5501,7 @@
         "nav3yr": "+40.39%",
         "nav5yr": "+40.15%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "nav1w": "+3.56%",
         "nav1m": "+4.86%",
         "navYtd": "+9.82%",
@@ -5726,7 +5726,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.86%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, FTSE 250 +2.63%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, FTSE 250 +3.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001JZH6.L",
@@ -5821,7 +5821,7 @@
         "nav3yr": "+59.07%",
         "nav5yr": "+70.84%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "nav1w": "+3.22%",
         "nav1m": "+4.42%",
         "navYtd": "+13.51%",
@@ -6019,7 +6019,7 @@
           "date": "~late Feb 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Reports TODAY after the US close (press release ~1:20pm PT, call 2:00pm PT — NVIDIA IR confirmed). Guided ~$91.0bn ±2%; consensus ~$91.85-92.2bn revenue, ~$2.08-2.13 EPS across ~40 analysts, i.e. the Street sits only ~0.9% above the guide midpoint — little room for a blowout. NVIDIA has beaten its own guidance 13 straight quarters but the beat margin has shrunk from 22.8% (Q2 FY24) to 4.6% last quarter. Watch: Q3 FY27 guide, Blackwell Ultra execution, gross margin (~75%), Rubin commentary and any change to the China relationship. Shares fell seven straight sessions into the print before rebounding 2% on 25 Aug. NEXT after this: Q3 FY27 ~late Nov 2026 (estimated from NVIDIA's late-Feb/May/Aug/Nov pattern).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-25"
         },
@@ -6030,7 +6030,7 @@
           "date": "~early Feb 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Apple has been the Mag 7 laggard on AI capex — largely absent from the data-centre buildout race, which has explained part of its relative underperformance. Watch: iPhone cycle, Services margin, and any shift in AI strategy/capex posture. Date NOT confirmed for 2026.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-05"
         },
@@ -6041,7 +6041,7 @@
           "date": "~late Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q3 FY26 (29 Apr) beat: revenue $82.9bn, +18% (+15% cc), operating income $38.4bn. Azure growth and the ~$190bn FY26 capex guide remain the two swing factors — the market has been rewarding Azure growth and punishing capex escalation. Watch: Azure growth rate, capex trajectory into FY27, and AI monetisation commentary. Mega-cap Q3 reporting has historically clustered in the last week of October; date NOT confirmed for 2026.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-25"
         },
@@ -6052,7 +6052,7 @@
           "date": "~late Feb 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Watch: AWS growth and margin (the dominant driver), retail margin, and capex. AWS is one of the four hyperscaler capex lines that feed NVIDIA's demand visibility — the lead time between hyperscaler capex commitments and accelerated-compute supplier revenue has historically run one to two quarters. Date NOT confirmed for 2026.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-25"
         },
@@ -6063,7 +6063,7 @@
           "date": "~late Feb 2027 (estimated)",
           "tracking": "over",
           "detail": "Q1 2026 beat (~$109.9bn, +22%; Google Cloud first quarter above $20bn, backlog ~$460bn) and the Q2 print was well received — Alphabet's late-July report was credited with helping set the tone for the whole AI complex. Watch: Cloud re-acceleration, data-centre spending efficiency, and whether AI model launch timing affects competitive momentum. Date NOT confirmed for 2026.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-25"
         },
@@ -6074,7 +6074,7 @@
           "date": "~late Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Watch: ad revenue growth, Reality Labs losses, and — the market's main focus across the Mag 7 this year — AI capex discipline. Investor tolerance for rising capex without visible revenue translation has been narrowing through 2026. Date NOT confirmed for 2026.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-25"
         }
@@ -6087,7 +6087,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.42%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000102MM.L",
@@ -6167,7 +6167,7 @@
         "nav1yr": "+19.52%",
         "nav3yr": "+53.99%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1227,
+        "navPoints": 1228,
         "navYtd": "+19.22%",
         "navVol": "13.3%",
         "navVolYears": 3,
@@ -6343,7 +6343,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.90%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001OI9W.L",
@@ -6438,7 +6438,7 @@
         "nav3yr": "+53.47%",
         "nav5yr": "+27.94%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1890,
+        "navPoints": 1891,
         "nav1w": "+1.16%",
         "nav1m": "+4.12%",
         "navYtd": "+12.18%",
@@ -6619,7 +6619,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.12%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001HDDZ.L",
@@ -6886,7 +6886,7 @@
           "date": "~late Feb 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Reports TODAY after the US close (press release ~1:20pm PT, call 2:00pm PT — NVIDIA IR confirmed). Guided ~$91.0bn ±2%; consensus ~$91.85-92.2bn revenue, ~$2.08-2.13 EPS across ~40 analysts, i.e. the Street sits only ~0.9% above the guide midpoint — little room for a blowout. NVIDIA has beaten its own guidance 13 straight quarters but the beat margin has shrunk from 22.8% (Q2 FY24) to 4.6% last quarter. Watch: Q3 FY27 guide, Blackwell Ultra execution, gross margin (~75%), Rubin commentary and any change to the China relationship. Shares fell seven straight sessions into the print before rebounding 2% on 25 Aug. NEXT after this: Q3 FY27 ~late Nov 2026 (estimated from NVIDIA's late-Feb/May/Aug/Nov pattern).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-25"
         }
@@ -6899,7 +6899,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+7.24%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00013YAO.L",
@@ -7188,7 +7188,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+0.92%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001GZXO.L",
@@ -7204,7 +7204,7 @@
           "date": "Thu 4 Feb 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Bank Rate is 4.00% after the MPC held in July, with Governor Bailey saying the disinflation process remained on track despite external risks. Rate-hike pricing has swung violently this year on oil: markets priced up to four hikes at one point in the spring, then pared back, then moved toward two hikes in July as the Iran conflict spiked crude. The 5 Nov meeting carries a full Monetary Policy Report and press conference. Watch: UK CPI (headline was expected at a four-month high in the August print), wage growth (~4.1% y/y) and unemployment (4.9%).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "BoE published calendar",
           "dateISO": "2027-02-04"
         },
@@ -7215,7 +7215,7 @@
           "date": "Wed 27 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Kevin Warsh is Fed Chair and delivers his first Jackson Hole speech as chair on Friday 28 Aug — a potentially market-moving event for duration. Direction of travel this year has been toward HIKES, not cuts: September hike odds sat around 35-40% before easing on soft July retail sales, payrolls and PPI. Separately, the Treasury announced a plan to roughly double planned bond repurchases to tame long-dated yields, after the 30-year tested multi-decade highs — an unusual intervention that shaped a tumultuous week for Treasuries in mid-August.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "Fed published calendar",
           "dateISO": "2027-01-27"
         },
@@ -7226,7 +7226,7 @@
           "date": "Wed 20 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly inflation print the MPC is reacting to, and the scheduled event with the clearest read-through to a sterling bond book. ONS publishes each release on a dated schedule and marks that date confirmed or provisional; both come through here from the ONS release calendar unchanged. No forecast or consensus figure is shown — the desk does not publish a number it cannot source, and a market expectation is not a published statistic.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-20"
         },
@@ -7237,7 +7237,7 @@
           "date": "Tue 19 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Employment, unemployment and average earnings, released monthly. It sits alongside the inflation print as the MPC's other standing scheduled input, and wage growth in particular is what the Committee has repeatedly pointed at when explaining the pace of cuts. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-19"
         },
@@ -7248,7 +7248,7 @@
           "date": "Fri 15 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly GDP estimate. It moves the growth side of the rate debate rather than the inflation side, which makes it the softer of the three for a bond book but the one that matters most when the argument is about how much room the MPC has. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-15"
         }
@@ -7337,7 +7337,7 @@
         "nav3yr": "+12.52%",
         "nav5yr": "+5.28%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1802,
+        "navPoints": 1803,
         "nav1w": "+0.01%",
         "nav1m": "+1.39%",
         "navYtd": "+1.98%",
@@ -7502,7 +7502,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+1.39%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001IAS1.L",
@@ -7516,7 +7516,7 @@
           "date": "Thu 4 Feb 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Bank Rate is 4.00% after the MPC held in July, with Governor Bailey saying the disinflation process remained on track despite external risks. Rate-hike pricing has swung violently this year on oil: markets priced up to four hikes at one point in the spring, then pared back, then moved toward two hikes in July as the Iran conflict spiked crude. The 5 Nov meeting carries a full Monetary Policy Report and press conference. Watch: UK CPI (headline was expected at a four-month high in the August print), wage growth (~4.1% y/y) and unemployment (4.9%).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "BoE published calendar",
           "dateISO": "2027-02-04"
         },
@@ -7527,7 +7527,7 @@
           "date": "Wed 27 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Kevin Warsh is Fed Chair and delivers his first Jackson Hole speech as chair on Friday 28 Aug — a potentially market-moving event for duration. Direction of travel this year has been toward HIKES, not cuts: September hike odds sat around 35-40% before easing on soft July retail sales, payrolls and PPI. Separately, the Treasury announced a plan to roughly double planned bond repurchases to tame long-dated yields, after the 30-year tested multi-decade highs — an unusual intervention that shaped a tumultuous week for Treasuries in mid-August.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "Fed published calendar",
           "dateISO": "2027-01-27"
         },
@@ -7538,7 +7538,7 @@
           "date": "Wed 20 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly inflation print the MPC is reacting to, and the scheduled event with the clearest read-through to a sterling bond book. ONS publishes each release on a dated schedule and marks that date confirmed or provisional; both come through here from the ONS release calendar unchanged. No forecast or consensus figure is shown — the desk does not publish a number it cannot source, and a market expectation is not a published statistic.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-20"
         },
@@ -7549,7 +7549,7 @@
           "date": "Tue 19 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Employment, unemployment and average earnings, released monthly. It sits alongside the inflation print as the MPC's other standing scheduled input, and wage growth in particular is what the Committee has repeatedly pointed at when explaining the pace of cuts. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-19"
         },
@@ -7560,7 +7560,7 @@
           "date": "Fri 15 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly GDP estimate. It moves the growth side of the rate debate rather than the inflation side, which makes it the softer of the three for a bond book but the one that matters most when the argument is about how much room the MPC has. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-15"
         }
@@ -7651,7 +7651,7 @@
         "nav3yr": "+10.90%",
         "nav5yr": "+1.65%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2255,
+        "navPoints": 2256,
         "nav1w": "+0.09%",
         "nav1m": "+2.35%",
         "navYtd": "+1.09%",
@@ -7836,7 +7836,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+2.35%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00015MD1.L",
@@ -7850,7 +7850,7 @@
           "date": "Thu 4 Feb 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Bank Rate is 4.00% after the MPC held in July, with Governor Bailey saying the disinflation process remained on track despite external risks. Rate-hike pricing has swung violently this year on oil: markets priced up to four hikes at one point in the spring, then pared back, then moved toward two hikes in July as the Iran conflict spiked crude. The 5 Nov meeting carries a full Monetary Policy Report and press conference. Watch: UK CPI (headline was expected at a four-month high in the August print), wage growth (~4.1% y/y) and unemployment (4.9%).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "BoE published calendar",
           "dateISO": "2027-02-04"
         },
@@ -7861,7 +7861,7 @@
           "date": "Wed 27 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Kevin Warsh is Fed Chair and delivers his first Jackson Hole speech as chair on Friday 28 Aug — a potentially market-moving event for duration. Direction of travel this year has been toward HIKES, not cuts: September hike odds sat around 35-40% before easing on soft July retail sales, payrolls and PPI. Separately, the Treasury announced a plan to roughly double planned bond repurchases to tame long-dated yields, after the 30-year tested multi-decade highs — an unusual intervention that shaped a tumultuous week for Treasuries in mid-August.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "Fed published calendar",
           "dateISO": "2027-01-27"
         },
@@ -7872,7 +7872,7 @@
           "date": "Wed 20 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly inflation print the MPC is reacting to, and the scheduled event with the clearest read-through to a sterling bond book. ONS publishes each release on a dated schedule and marks that date confirmed or provisional; both come through here from the ONS release calendar unchanged. No forecast or consensus figure is shown — the desk does not publish a number it cannot source, and a market expectation is not a published statistic.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-20"
         },
@@ -7883,7 +7883,7 @@
           "date": "Tue 19 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Employment, unemployment and average earnings, released monthly. It sits alongside the inflation print as the MPC's other standing scheduled input, and wage growth in particular is what the Committee has repeatedly pointed at when explaining the pace of cuts. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-19"
         },
@@ -7894,7 +7894,7 @@
           "date": "Fri 15 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly GDP estimate. It moves the growth side of the rate debate rather than the inflation side, which makes it the softer of the three for a bond book but the one that matters most when the argument is about how much room the MPC has. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-15"
         }
@@ -7987,7 +7987,7 @@
         "nav3yr": "+17.95%",
         "nav5yr": "+19.81%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "navYtd": "-0.07%",
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
@@ -8166,7 +8166,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "-0.07%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00008Y97.L",
@@ -8180,7 +8180,7 @@
           "date": "Thu 4 Feb 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Bank Rate is 4.00% after the MPC held in July, with Governor Bailey saying the disinflation process remained on track despite external risks. Rate-hike pricing has swung violently this year on oil: markets priced up to four hikes at one point in the spring, then pared back, then moved toward two hikes in July as the Iran conflict spiked crude. The 5 Nov meeting carries a full Monetary Policy Report and press conference. Watch: UK CPI (headline was expected at a four-month high in the August print), wage growth (~4.1% y/y) and unemployment (4.9%).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "BoE published calendar",
           "dateISO": "2027-02-04"
         },
@@ -8191,7 +8191,7 @@
           "date": "Wed 27 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Kevin Warsh is Fed Chair and delivers his first Jackson Hole speech as chair on Friday 28 Aug — a potentially market-moving event for duration. Direction of travel this year has been toward HIKES, not cuts: September hike odds sat around 35-40% before easing on soft July retail sales, payrolls and PPI. Separately, the Treasury announced a plan to roughly double planned bond repurchases to tame long-dated yields, after the 30-year tested multi-decade highs — an unusual intervention that shaped a tumultuous week for Treasuries in mid-August.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "Fed published calendar",
           "dateISO": "2027-01-27"
         },
@@ -8202,7 +8202,7 @@
           "date": "Wed 20 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly inflation print the MPC is reacting to, and the scheduled event with the clearest read-through to a sterling bond book. ONS publishes each release on a dated schedule and marks that date confirmed or provisional; both come through here from the ONS release calendar unchanged. No forecast or consensus figure is shown — the desk does not publish a number it cannot source, and a market expectation is not a published statistic.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-20"
         },
@@ -8213,7 +8213,7 @@
           "date": "Tue 19 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Employment, unemployment and average earnings, released monthly. It sits alongside the inflation print as the MPC's other standing scheduled input, and wage growth in particular is what the Committee has repeatedly pointed at when explaining the pace of cuts. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-19"
         },
@@ -8224,7 +8224,7 @@
           "date": "Fri 15 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly GDP estimate. It moves the growth side of the rate debate rather than the inflation side, which makes it the softer of the three for a bond book but the one that matters most when the argument is about how much room the MPC has. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-15"
         }
@@ -8488,7 +8488,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+0.95%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000QX1.L",
@@ -8502,7 +8502,7 @@
           "date": "Thu 4 Feb 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Bank Rate is 4.00% after the MPC held in July, with Governor Bailey saying the disinflation process remained on track despite external risks. Rate-hike pricing has swung violently this year on oil: markets priced up to four hikes at one point in the spring, then pared back, then moved toward two hikes in July as the Iran conflict spiked crude. The 5 Nov meeting carries a full Monetary Policy Report and press conference. Watch: UK CPI (headline was expected at a four-month high in the August print), wage growth (~4.1% y/y) and unemployment (4.9%).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "BoE published calendar",
           "dateISO": "2027-02-04"
         },
@@ -8513,7 +8513,7 @@
           "date": "Wed 27 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Kevin Warsh is Fed Chair and delivers his first Jackson Hole speech as chair on Friday 28 Aug — a potentially market-moving event for duration. Direction of travel this year has been toward HIKES, not cuts: September hike odds sat around 35-40% before easing on soft July retail sales, payrolls and PPI. Separately, the Treasury announced a plan to roughly double planned bond repurchases to tame long-dated yields, after the 30-year tested multi-decade highs — an unusual intervention that shaped a tumultuous week for Treasuries in mid-August.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "Fed published calendar",
           "dateISO": "2027-01-27"
         },
@@ -8524,7 +8524,7 @@
           "date": "Wed 20 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly inflation print the MPC is reacting to, and the scheduled event with the clearest read-through to a sterling bond book. ONS publishes each release on a dated schedule and marks that date confirmed or provisional; both come through here from the ONS release calendar unchanged. No forecast or consensus figure is shown — the desk does not publish a number it cannot source, and a market expectation is not a published statistic.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-20"
         },
@@ -8535,7 +8535,7 @@
           "date": "Tue 19 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Employment, unemployment and average earnings, released monthly. It sits alongside the inflation print as the MPC's other standing scheduled input, and wage growth in particular is what the Committee has repeatedly pointed at when explaining the pace of cuts. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-19"
         },
@@ -8546,7 +8546,7 @@
           "date": "Fri 15 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly GDP estimate. It moves the growth side of the rate debate rather than the inflation side, which makes it the softer of the three for a bond book but the one that matters most when the argument is about how much room the MPC has. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-15"
         }
@@ -8637,7 +8637,7 @@
         "nav3yr": "+16.82%",
         "nav5yr": "+10.90%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "nav1w": "+0.64%",
         "nav1m": "+0.52%",
         "navYtd": "+0.35%",
@@ -8805,7 +8805,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+0.52%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00001SDH.L",
@@ -8819,7 +8819,7 @@
           "date": "Wed 27 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Kevin Warsh is Fed Chair and delivers his first Jackson Hole speech as chair on Friday 28 Aug — a potentially market-moving event for duration. Direction of travel this year has been toward HIKES, not cuts: September hike odds sat around 35-40% before easing on soft July retail sales, payrolls and PPI. Separately, the Treasury announced a plan to roughly double planned bond repurchases to tame long-dated yields, after the 30-year tested multi-decade highs — an unusual intervention that shaped a tumultuous week for Treasuries in mid-August.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "Fed published calendar",
           "dateISO": "2027-01-27"
         },
@@ -8830,7 +8830,7 @@
           "date": "Thu 4 Feb 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Bank Rate is 4.00% after the MPC held in July, with Governor Bailey saying the disinflation process remained on track despite external risks. Rate-hike pricing has swung violently this year on oil: markets priced up to four hikes at one point in the spring, then pared back, then moved toward two hikes in July as the Iran conflict spiked crude. The 5 Nov meeting carries a full Monetary Policy Report and press conference. Watch: UK CPI (headline was expected at a four-month high in the August print), wage growth (~4.1% y/y) and unemployment (4.9%).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "BoE published calendar",
           "dateISO": "2027-02-04"
         },
@@ -8841,7 +8841,7 @@
           "date": "Wed 20 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly inflation print the MPC is reacting to, and the scheduled event with the clearest read-through to a sterling bond book. ONS publishes each release on a dated schedule and marks that date confirmed or provisional; both come through here from the ONS release calendar unchanged. No forecast or consensus figure is shown — the desk does not publish a number it cannot source, and a market expectation is not a published statistic.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-20"
         },
@@ -8852,7 +8852,7 @@
           "date": "Tue 19 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Employment, unemployment and average earnings, released monthly. It sits alongside the inflation print as the MPC's other standing scheduled input, and wage growth in particular is what the Committee has repeatedly pointed at when explaining the pace of cuts. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-19"
         },
@@ -8863,7 +8863,7 @@
           "date": "Fri 15 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly GDP estimate. It moves the growth side of the rate debate rather than the inflation side, which makes it the softer of the three for a bond book but the one that matters most when the argument is about how much room the MPC has. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-15"
         }
@@ -9123,7 +9123,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+0.16%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001C5T6.L",
@@ -9137,7 +9137,7 @@
           "date": "Wed 27 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Kevin Warsh is Fed Chair and delivers his first Jackson Hole speech as chair on Friday 28 Aug — a potentially market-moving event for duration. Direction of travel this year has been toward HIKES, not cuts: September hike odds sat around 35-40% before easing on soft July retail sales, payrolls and PPI. Separately, the Treasury announced a plan to roughly double planned bond repurchases to tame long-dated yields, after the 30-year tested multi-decade highs — an unusual intervention that shaped a tumultuous week for Treasuries in mid-August.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "Fed published calendar",
           "dateISO": "2027-01-27"
         },
@@ -9148,7 +9148,7 @@
           "date": "Thu 4 Feb 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Bank Rate is 4.00% after the MPC held in July, with Governor Bailey saying the disinflation process remained on track despite external risks. Rate-hike pricing has swung violently this year on oil: markets priced up to four hikes at one point in the spring, then pared back, then moved toward two hikes in July as the Iran conflict spiked crude. The 5 Nov meeting carries a full Monetary Policy Report and press conference. Watch: UK CPI (headline was expected at a four-month high in the August print), wage growth (~4.1% y/y) and unemployment (4.9%).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "BoE published calendar",
           "dateISO": "2027-02-04"
         },
@@ -9159,7 +9159,7 @@
           "date": "Wed 20 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly inflation print the MPC is reacting to, and the scheduled event with the clearest read-through to a sterling bond book. ONS publishes each release on a dated schedule and marks that date confirmed or provisional; both come through here from the ONS release calendar unchanged. No forecast or consensus figure is shown — the desk does not publish a number it cannot source, and a market expectation is not a published statistic.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-20"
         },
@@ -9170,7 +9170,7 @@
           "date": "Tue 19 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "Employment, unemployment and average earnings, released monthly. It sits alongside the inflation print as the MPC's other standing scheduled input, and wage growth in particular is what the Committee has repeatedly pointed at when explaining the pace of cuts. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-19"
         },
@@ -9181,7 +9181,7 @@
           "date": "Fri 15 Jan 2027 (confirmed)",
           "tracking": "tbd",
           "detail": "The monthly GDP estimate. It moves the growth side of the rate debate rather than the inflation side, which makes it the softer of the three for a bond book but the one that matters most when the argument is about how much room the MPC has. Date and confirmed/provisional status from the ONS release calendar.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "ONS release calendar",
           "dateISO": "2027-01-15"
         }
@@ -9269,7 +9269,7 @@
         "nav3yr": "+35.73%",
         "nav5yr": "+41.54%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1293,
+        "navPoints": 1294,
         "navYtd": "+8.52%",
         "navVol": "9.2%",
         "navVolYears": 5,
@@ -9458,7 +9458,7 @@
           "date": "~late Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q3 FY26 (29 Apr) beat: revenue $82.9bn, +18% (+15% cc), operating income $38.4bn. Azure growth and the ~$190bn FY26 capex guide remain the two swing factors — the market has been rewarding Azure growth and punishing capex escalation. Watch: Azure growth rate, capex trajectory into FY27, and AI monetisation commentary. Mega-cap Q3 reporting has historically clustered in the last week of October; date NOT confirmed for 2026.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-25"
         },
@@ -9469,7 +9469,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         }
@@ -9482,7 +9482,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.46%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, US 10yr yield +2.17%, Gold (USD/oz) -1.68%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, US 10yr yield +2.30%, Gold (USD/oz) -1.03%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001NR1N.L",
@@ -9576,7 +9576,7 @@
         "nav3yr": "+35.53%",
         "nav5yr": "+40.51%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2414,
+        "navPoints": 2415,
         "nav1w": "+2.95%",
         "nav1m": "+5.50%",
         "navYtd": "+8.54%",
@@ -9771,7 +9771,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.50%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, US 10yr yield +2.17%, Gold (USD/oz) -1.68%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, US 10yr yield +2.30%, Gold (USD/oz) -1.03%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001AN93.L",
@@ -9864,7 +9864,7 @@
         "nav3yr": "+16.97%",
         "nav5yr": "+14.86%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2101,
+        "navPoints": 2102,
         "nav1w": "+1.80%",
         "nav1m": "+2.42%",
         "navYtd": "+5.91%",
@@ -10060,7 +10060,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+2.42%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, US 10yr yield +2.17%, Gold (USD/oz) -1.68%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, US 10yr yield +2.30%, Gold (USD/oz) -1.03%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001HCBD.L",
@@ -10153,7 +10153,7 @@
         "nav3yr": "+21.22%",
         "nav5yr": "+29.75%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2464,
+        "navPoints": 2465,
         "navYtd": "+7.36%",
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
@@ -10350,7 +10350,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+2.69%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, Gold (USD/oz) -1.68%, US 10yr yield +2.17%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, Gold (USD/oz) -1.03%, US 10yr yield +2.30%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000170AF.L",
@@ -10445,7 +10445,7 @@
         "nav3yr": "+41.35%",
         "nav5yr": "+51.29%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "navYtd": "+8.35%",
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
@@ -10640,7 +10640,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Q1 2026 (15 Apr): €8.8bn net sales, €2.8bn net income, gross margin 53.0%. FY2026 guidance €36-40bn net sales at 51-53% gross margin. Watch: bookings/backlog (the key ASML metric), EUV vs DUV mix, and — newly material this cycle — the competitive read from reports that China's CXMT has developed domestic DUV lithography, which triggered the late-July Asian chip crash. Exact Q3 date not confirmed; verify on ASML IR before relying on it.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         }
@@ -10653,7 +10653,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.08%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000102LY.L",
@@ -10942,7 +10942,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Q1 2026 (15 Apr): €8.8bn net sales, €2.8bn net income, gross margin 53.0%. FY2026 guidance €36-40bn net sales at 51-53% gross margin. Watch: bookings/backlog (the key ASML metric), EUV vs DUV mix, and — newly material this cycle — the competitive read from reports that China's CXMT has developed domestic DUV lithography, which triggered the late-July Asian chip crash. Exact Q3 date not confirmed; verify on ASML IR before relying on it.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         }
@@ -10955,7 +10955,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+3.49%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000100U2.L",
@@ -11244,7 +11244,7 @@
           "date": "~early Feb 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Watch: GLP-1 volume and pricing dynamics, US competitive position versus Eli Lilly, oral formulation progress and manufacturing capacity. Date NOT confirmed — previously logged as 'not yet verified' and still not pinned to a specific date; verify on Novo Nordisk IR.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-05"
         }
@@ -11257,7 +11257,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+4.13%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000029BY.L",
@@ -11507,7 +11507,7 @@
           "date": "~late Feb 2027 (estimated); oil price exposure is continuous rather than event-driven",
           "tracking": "tbd",
           "detail": "Oil has been the dominant swing factor and has moved violently this year: Brent spiked toward $117/bbl in March on Strait of Hormuz disruption, ran up ~25% in July as supply disruptions spread from Hormuz to the Red Sea, then fell back to ~$88.58 on 25 Aug (-3.9% in a session) as the US shifted from military action to an economic-sanctions strategy against Iran. Brent remains roughly 45% higher than at the start of the year. Watch: Hormuz shipping status, OPEC+ policy, and gas/LNG pricing.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-25"
         }
@@ -11519,9 +11519,9 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "not yet verified",
-        "note": "No fund-level figure available (actively managed - no free source publishes fund-level returns). For context, over 28 Nov 2026 to 28 Dec 2026: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%. This is market context for the fund's universe, NOT this fund's return - an active manager can diverge sharply from its index in either direction.",
+        "note": "No fund-level figure available (actively managed - no free source publishes fund-level returns). For context, over 29 Nov 2026 to 29 Dec 2026: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%. This is market context for the fund's universe, NOT this fund's return - an active manager can diverge sharply from its index in either direction.",
         "confidence": "not verified - market context only",
-        "asAt": "28 Dec 2026"
+        "asAt": "29 Dec 2026"
       },
       "navSymbol": "0P0006DX15.L",
       "navName": "Polar Cptl Eurp Ex UK Inc I GBP Acc",
@@ -11610,7 +11610,7 @@
         "nav1w": "+3.61%",
         "nav1m": "+4.70%",
         "navAsAt": "2026-12-24",
-        "navPoints": 137,
+        "navPoints": 138,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -11776,7 +11776,7 @@
       "countriesNote": "Country breakdown not yet verified — confirm via HL or BlackRock factsheet.",
       "oneMonth": {
         "value": "+4.70%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. series restarts 2026-06-15 - Yahoo has no prices from 2019-12-16 to then Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. series restarts 2026-06-15 - Yahoo has no prices from 2019-12-16 to then Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000T2WM.L",
@@ -11870,7 +11870,7 @@
         "nav1m": "+6.81%",
         "nav1yr": "+16.52%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1994,
+        "navPoints": 1995,
         "navYtd": "+14.46%",
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
@@ -12066,7 +12066,7 @@
           "date": "~late Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "The single most volatile large-cap of this cycle: SK Hynix fell ~15% in a session three separate times in July, overtook Samsung on market cap for the first time in June 2026, completed a ~$26.5bn Nasdaq ADR listing (which triggered heavy post-listing profit-taking), then led the KOSPI's rebound with a 7%+ single-session gain in mid-August. Korea Investment & Securities cut its 2026/2027 operating profit estimates by 9%/11% on HBM average-selling-price concerns. Watch: HBM revenue share, DRAM contract pricing, and 'peak-out' commentary on the memory cycle.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-25"
         },
@@ -12077,7 +12077,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         },
@@ -12088,7 +12088,7 @@
           "date": "~late Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "A volatile few months: Samsung posted record Q2 results (operating profit up 19-fold on AI demand) but shares then fell 30-40% from 2026 highs during the late-July crash, dropping 13.4% in a single session on 28 Jul on the CXMT/DUV lithography shock, before recovering strongly with the KOSPI's ~23% rebound off its 30 Jul low. Watch: HBM/DRAM contract pricing, the HBM4 ramp and Nvidia qualification, foundry order book, and Chinese memory competition. Samsung typically posts preliminary results in the first week of the month following quarter-end, with full results ~3 weeks later.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-25"
         }
@@ -12101,7 +12101,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+6.81%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. earlier prices rescaled from pence to pounds at 2024-12-17 (a x100 change of quoting unit, not a return) Market context: Hang Seng -0.90%, S&P 500 +0.84%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. earlier prices rescaled from pence to pounds at 2024-12-17 (a x100 change of quoting unit, not a return) Market context: Hang Seng -1.77%, S&P 500 +1.01%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000013TQ.L",
@@ -12391,7 +12391,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         }
@@ -12405,7 +12405,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+6.63%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, S&P 500 +0.84%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, S&P 500 +1.01%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000XBR9.L",
@@ -12498,7 +12498,7 @@
         "nav3yr": "+75.05%",
         "nav5yr": "+98.99%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2246,
+        "navPoints": 2247,
         "nav1w": "+1.57%",
         "nav1m": "+5.87%",
         "navYtd": "+28.68%",
@@ -12695,7 +12695,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+5.87%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00017EQ8.L",
@@ -12983,7 +12983,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         },
@@ -12994,7 +12994,7 @@
           "date": "~mid Mar 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Watch: gaming revenue (domestic and international), advertising recovery, fintech/business services growth, and AI infrastructure spend. Date NOT confirmed — Tencent typically reports Q3 in the middle of November.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-03-15"
         }
@@ -13008,7 +13008,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+6.17%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000ZSZK.L",
@@ -13298,7 +13298,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         },
@@ -13309,7 +13309,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Watch: net interest margin, deposit growth, asset quality and credit costs. Indian equities have lagged other Asian markets through recent cycles. Date NOT confirmed — HDFC Bank typically reports around the middle of the month following quarter-end.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         }
@@ -13323,7 +13323,7 @@
       "asAt": "29 Nov 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+6.52%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000H6Q.L",
@@ -13597,7 +13597,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         },
@@ -13608,7 +13608,7 @@
           "date": "~mid Mar 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Watch: gaming revenue (domestic and international), advertising recovery, fintech/business services growth, and AI infrastructure spend. Date NOT confirmed — Tencent typically reports Q3 in the middle of November.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-03-15"
         }
@@ -13621,7 +13621,7 @@
       "asAt": "29 Nov 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+6.51%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000EU6.L",
@@ -13878,7 +13878,7 @@
           "date": "~mid Feb 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Watch: Vision Fund marks, the Arm stake, and AI-related investment commitments. SoftBank fell 4.43% in the 28 Jul Asian chip rout, so it carries meaningful beta to the AI hardware trade. Date NOT confirmed.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-15"
         }
@@ -13891,7 +13891,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+7.34%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000QWA.L",
@@ -13989,7 +13989,7 @@
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
-        "navVol": "18.3%",
+        "navVol": "18.2%",
         "navVolYears": 5,
         "navYears": [
           {
@@ -14151,7 +14151,7 @@
           "date": "~mid Feb 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Japanese financials benefit from the BoJ's normalisation path and a steeper yield curve. Watch: net interest income, fee income and any commentary on domestic rate expectations. Date NOT confirmed.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-02-15"
         }
@@ -14164,7 +14164,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+8.25%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000810W.L",
@@ -14250,7 +14250,7 @@
         "nav1yr": "+32.51%",
         "nav3yr": "+82.40%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1071,
+        "navPoints": 1072,
         "nav1w": "+1.11%",
         "nav1m": "+6.33%",
         "navYtd": "+30.17%",
@@ -14438,7 +14438,7 @@
           "date": "~mid Jan 2027 (estimated)",
           "tracking": "over",
           "detail": "Q2 2026 (16 Jul) beat: revenue $40.2bn above guidance, gross margin 67.7%. Raised 2026 revenue growth outlook to slightly above 40% and lifted capex guidance to $18.75-20bn. Q3 guided $44.6-45.8bn revenue with gross margin 65-67%, reflecting temporary 2nm ramp costs. Watch: whether the 2nm ramp compresses margin as guided, capex trajectory (CEO Wei has said the next three years' capex will significantly exceed the last three), and any read-through on memory oversupply from Chinese competition (CXMT).",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-15"
         },
@@ -14449,7 +14449,7 @@
           "date": "~late Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "The single most volatile large-cap of this cycle: SK Hynix fell ~15% in a session three separate times in July, overtook Samsung on market cap for the first time in June 2026, completed a ~$26.5bn Nasdaq ADR listing (which triggered heavy post-listing profit-taking), then led the KOSPI's rebound with a 7%+ single-session gain in mid-August. Korea Investment & Securities cut its 2026/2027 operating profit estimates by 9%/11% on HBM average-selling-price concerns. Watch: HBM revenue share, DRAM contract pricing, and 'peak-out' commentary on the memory cycle.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-25"
         }
@@ -14463,7 +14463,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+6.33%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001O7DL.L",
@@ -14550,7 +14550,7 @@
         "nav1yr": "+18.06%",
         "nav3yr": "+52.80%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1052,
+        "navPoints": 1053,
         "navYtd": "+17.75%",
         "navVol": "18.3%",
         "navVolYears": 3,
@@ -14718,7 +14718,7 @@
           "date": "~late Jan 2027 (estimated)",
           "tracking": "tbd",
           "detail": "Semiconductor test equipment — high beta to the AI/memory capex cycle. Fell over 10% in the 28 Jul rout. Watch: order intake and guidance, which lead the broader memory cycle. Date NOT confirmed.",
-          "refreshedAt": "28 Dec 2026",
+          "refreshedAt": "29 Dec 2026",
           "dateSource": "historical reporting pattern",
           "dateISO": "2027-01-25"
         }
@@ -14731,7 +14731,7 @@
       "asAt": "27 Dec 2026 (factsheet refreshed from HL)",
       "oneMonth": {
         "value": "+7.64%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001O28V.L",
@@ -14809,7 +14809,7 @@
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
-        "navVol": "20.4%",
+        "navVol": "20.5%",
         "navVolYears": 5,
         "navYears": [
           {
@@ -14898,7 +14898,7 @@
       "navName": "FTF Royce US Smaller Companies W Acc",
       "oneMonth": {
         "value": "+1.39%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001PP1Y.L",
@@ -15039,7 +15039,7 @@
         "nav1w": "+1.12%",
         "nav1m": "+5.12%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2090,
+        "navPoints": 2091,
         "nav1yr": "+21.59%",
         "nav3yr": "+36.60%",
         "nav5yr": "+32.30%",
@@ -15161,7 +15161,7 @@
       "navName": "Schroder US Smaller Comp Z Acc",
       "oneMonth": {
         "value": "+5.12%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000VGMI.L",
@@ -15427,7 +15427,7 @@
       "navName": "Fidelity Index US P Acc",
       "oneMonth": {
         "value": "+5.93%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000125KU.L",
@@ -15716,7 +15716,7 @@
       "navName": "Fidelity American Special Sits W Acc",
       "oneMonth": {
         "value": "+3.44%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000WUU7.L",
@@ -16005,7 +16005,7 @@
       "navName": "Premier Miton US Opportunities B Acc",
       "oneMonth": {
         "value": "+4.80%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000XOCD.L",
@@ -16273,7 +16273,7 @@
       "navName": "HSBC American Index C Acc",
       "oneMonth": {
         "value": "+6.61%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000WN7H.L",
@@ -16558,7 +16558,7 @@
       "navName": "CT European Select Z Acc GBP",
       "oneMonth": {
         "value": "+3.41%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000X3IE.L",
@@ -16728,7 +16728,7 @@
         "nav3yr": "+27.33%",
         "nav5yr": "+24.11%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2255,
+        "navPoints": 2256,
         "discrete": [
           {
             "year": "30/09/25 to 30/09/26",
@@ -16847,7 +16847,7 @@
       "navName": "Jupiter European I Acc",
       "oneMonth": {
         "value": "+3.96%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000U20D.L",
@@ -17014,7 +17014,7 @@
         "nav1w": "+3.20%",
         "nav1m": "+3.89%",
         "navAsAt": "2026-12-24",
-        "navPoints": 137,
+        "navPoints": 138,
         "discrete": [
           {
             "year": "30/09/25 to 30/09/26",
@@ -17102,7 +17102,7 @@
       "navName": "BlackRock European Dynamic FD Acc",
       "oneMonth": {
         "value": "+3.89%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. series restarts 2026-06-15 - Yahoo has no prices from 2019-12-13 to then Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. series restarts 2026-06-15 - Yahoo has no prices from 2019-12-13 to then Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000ZZBQ.L",
@@ -17393,7 +17393,7 @@
       "navName": "Fidelity Index Europe ex UK P Acc",
       "oneMonth": {
         "value": "+4.22%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00011RBW.L",
@@ -17682,7 +17682,7 @@
       "navName": "Baillie Gifford European B Acc",
       "oneMonth": {
         "value": "+3.22%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000QWM.L",
@@ -17851,7 +17851,7 @@
         "nav1yr": "+1.94%",
         "nav3yr": "+10.00%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1074,
+        "navPoints": 1075,
         "navYtd": "+1.67%",
         "navVol": "4.1%",
         "navVolYears": 3,
@@ -17957,7 +17957,7 @@
       "navName": "iShares Corporate Bond Index (UK) S Acc",
       "oneMonth": {
         "value": "+1.41%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001O7DN.L",
@@ -18097,7 +18097,7 @@
         "nav1m": "+1.58%",
         "nav1yr": "+1.48%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "discrete": [
           {
             "year": "30/09/25 to 30/09/26",
@@ -18220,7 +18220,7 @@
       "navNote": "earlier prices rescaled from pence to pounds at 2024-12-17 (a x100 change of quoting unit, not a return)",
       "oneMonth": {
         "value": "+1.58%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. earlier prices rescaled from pence to pounds at 2024-12-17 (a x100 change of quoting unit, not a return) Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. earlier prices rescaled from pence to pounds at 2024-12-17 (a x100 change of quoting unit, not a return) Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000102LM.L",
@@ -18322,7 +18322,7 @@
         "nav1m": "+1.64%",
         "nav1yr": "+2.20%",
         "navAsAt": "2026-12-24",
-        "navPoints": 473,
+        "navPoints": 474,
         "navYtd": "+1.92%",
         "navVol": "5.2%",
         "navVolYears": 1,
@@ -18391,7 +18391,7 @@
       "navName": "Royal London Corporate Bond Z Acc",
       "oneMonth": {
         "value": "+1.64%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001THP6.L",
@@ -18661,7 +18661,7 @@
       "navName": "Baillie Gifford Managed B Acc",
       "oneMonth": {
         "value": "+5.66%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, US 10yr yield +2.17%, Gold (USD/oz) -1.68%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, US 10yr yield +2.30%, Gold (USD/oz) -1.03%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000QWU.L",
@@ -18950,7 +18950,7 @@
       "navName": "BNY Mellon Real Return U Acc",
       "oneMonth": {
         "value": "+3.28%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, Gold (USD/oz) -1.68%, US 10yr yield +2.17%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, Gold (USD/oz) -1.03%, US 10yr yield +2.30%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000156WB.L",
@@ -19240,7 +19240,7 @@
       "navName": "Schroder Managed Balanced Instl Acc",
       "oneMonth": {
         "value": "+4.68%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, US 10yr yield +2.17%, Gold (USD/oz) -1.68%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, US 10yr yield +2.30%, Gold (USD/oz) -1.03%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000VDP.L",
@@ -19411,7 +19411,7 @@
         "nav3yr": "+22.62%",
         "nav5yr": "+21.41%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2287,
+        "navPoints": 2288,
         "discrete": [
           {
             "year": "30/09/25 to 30/09/26",
@@ -19530,7 +19530,7 @@
       "navName": "Trojan Fund X Accumulation",
       "oneMonth": {
         "value": "+1.97%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, Gold (USD/oz) -1.68%, US 10yr yield +2.17%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, Gold (USD/oz) -1.03%, US 10yr yield +2.30%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001CBJA.L",
@@ -19698,7 +19698,7 @@
         "nav1m": "+2.05%",
         "nav1yr": "+3.61%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1721,
+        "navPoints": 1722,
         "discrete": [
           {
             "year": "30/09/25 to 30/09/26",
@@ -19820,7 +19820,7 @@
       "navNote": "earlier prices rescaled from pence to pounds at 2024-12-17 (a x100 change of quoting unit, not a return)",
       "oneMonth": {
         "value": "+2.05%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. earlier prices rescaled from pence to pounds at 2024-12-17 (a x100 change of quoting unit, not a return) Market context: FTSE 100 +2.27%, S&P 500 +0.84%, Gold (USD/oz) -1.68%, US 10yr yield +2.17%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. earlier prices rescaled from pence to pounds at 2024-12-17 (a x100 change of quoting unit, not a return) Market context: FTSE 100 +2.42%, S&P 500 +1.01%, Gold (USD/oz) -1.03%, US 10yr yield +2.30%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001J9W9.L",
@@ -20105,7 +20105,7 @@
       "navName": "Royal London Sustainable World C Acc",
       "oneMonth": {
         "value": "+7.88%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, US 10yr yield +2.17%, Gold (USD/oz) -1.68%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, US 10yr yield +2.30%, Gold (USD/oz) -1.03%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000XYWQ.L",
@@ -20419,7 +20419,7 @@
         "nav3yr": "+50.67%",
         "navYtd": "+9.04%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1181,
+        "navPoints": 1182,
         "navVol": "17.9%",
         "navVolYears": 3,
         "navYears": [
@@ -20489,7 +20489,7 @@
       "navSource": "Pinned by hand. Yahoo returns this line for ISIN GB00BL6C2119, itself derived from HL SEDOL BL6C211. Checked GBP, accumulation, ~250 daily points over 1 year and no redenomination jump. The automatic resolver refused it only because Yahoo abbreviates the name below the match floor.",
       "oneMonth": {
         "value": "+6.28%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, S&P 500 +0.84%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, S&P 500 +1.01%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001NMWZ.L",
@@ -20739,7 +20739,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+1.75%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000Y3XU.L",
@@ -21006,7 +21006,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+3.61%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +2.63%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +3.30%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000GBB2.L",
@@ -21266,7 +21266,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+19.61%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, Nasdaq 100 +2.80%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, Nasdaq 100 +3.17%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000VC9.L",
@@ -21489,7 +21489,7 @@
         "nav5yr": "+9.21%",
         "navYtd": "+7.60%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1549,
+        "navPoints": 1550,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -21549,7 +21549,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+7.52%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.26%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Euro STOXX 50 +3.42%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001KJSZ.L",
@@ -21809,7 +21809,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+1.33%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000YYBR.L",
@@ -22091,7 +22091,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+6.58%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00015W87.L",
@@ -22357,7 +22357,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+1.32%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000XBQP.L",
@@ -22554,7 +22554,7 @@
         "nav3yr": "+41.73%",
         "navYtd": "+5.01%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1062,
+        "navPoints": 1063,
         "navVol": "14.4%",
         "navVolYears": 3,
         "navYears": [
@@ -22629,7 +22629,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+4.45%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, S&P 500 +0.84%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, S&P 500 +1.01%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001O7DM.L",
@@ -22853,7 +22853,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+0.88%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00015BKO.L",
@@ -23076,7 +23076,7 @@
         "nav5yr": "+69.32%",
         "navYtd": "-2.98%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2189,
+        "navPoints": 2190,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -23136,7 +23136,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+0.73%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00018LFD.L",
@@ -23399,7 +23399,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+6.77%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, FTSE 250 +2.63%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, FTSE 250 +3.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000RK9.L",
@@ -23622,7 +23622,7 @@
         "nav5yr": "+23.58%",
         "navYtd": "+14.80%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -23682,7 +23682,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+4.14%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +2.63%, FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 250 +3.30%, FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00013WXJ.L",
@@ -23897,7 +23897,7 @@
         "nav5yr": "+75.30%",
         "navYtd": "+13.69%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1528,
+        "navPoints": 1529,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -23957,7 +23957,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+5.41%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, FTSE 250 +2.63%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, FTSE 250 +3.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000102MC.L",
@@ -24180,7 +24180,7 @@
         "nav5yr": "+21.77%",
         "navYtd": "+4.35%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1997,
+        "navPoints": 1998,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -24240,7 +24240,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+8.24%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001FE43.L",
@@ -24525,7 +24525,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+7.82%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000VGH4.L",
@@ -24685,7 +24685,7 @@
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
-        "navVol": "15.8%",
+        "navVol": "15.7%",
         "navVolYears": 5,
         "navYears": [
           {
@@ -24744,7 +24744,7 @@
       "navSource": "Pinned by hand. Yahoo returns this line for ISIN GB00B1FXTG93, itself derived from HL SEDOL B1FXTG9. Checked GBP, accumulation, ~250 daily points over 1 year and no redenomination jump. The automatic resolver refused it only because Yahoo abbreviates the name below the match floor.",
       "oneMonth": {
         "value": "+2.68%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -0.90%, Nikkei 225 +0.29%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Hang Seng -1.77%, Nikkei 225 +1.14%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000X4NO.L",
@@ -25026,7 +25026,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+4.56%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +0.84%, FTSE 100 +2.27%, Euro STOXX 50 +3.26%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: S&P 500 +1.01%, FTSE 100 +2.42%, Euro STOXX 50 +3.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00018VXM.L",
@@ -25218,7 +25218,7 @@
         "nav5yr": "-1.88%",
         "navYtd": "+0.15%",
         "navAsAt": "2026-12-24",
-        "navPoints": 2524,
+        "navPoints": 2523,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -25281,7 +25281,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+0.18%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000KM24.L",
@@ -25476,7 +25476,7 @@
         "nav1yr": "+13.28%",
         "navYtd": "+12.22%",
         "navAsAt": "2026-12-24",
-        "navPoints": 462,
+        "navPoints": 463,
         "navVol": "13.7%",
         "navVolYears": 1,
         "perfConfirmed": "2026-12-27",
@@ -25508,7 +25508,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+3.18%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001UNFS.L",
@@ -25791,7 +25791,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+0.88%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, S&P 500 +0.84%, Gold (USD/oz) -1.68%, US 10yr yield +2.17%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, S&P 500 +1.01%, Gold (USD/oz) -1.03%, US 10yr yield +2.30%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000G5MB.L",
@@ -25999,7 +25999,7 @@
         "nav5yr": "+4.64%",
         "navYtd": "+12.61%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1528,
+        "navPoints": 1529,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -26061,7 +26061,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+5.29%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00016MMV.L",
@@ -26248,7 +26248,7 @@
         "nav3yr": "+18.21%",
         "navYtd": "+14.17%",
         "navAsAt": "2026-12-24",
-        "navPoints": 961,
+        "navPoints": 962,
         "navVol": "12.6%",
         "navVolYears": 3,
         "navYears": [
@@ -26309,7 +26309,7 @@
       "navSource": "Pinned by hand. Yahoo returns this line for ISIN GB00BN091933, itself derived from HL SEDOL BN09193. Checked GBP, accumulation, ~250 daily points over 1 year and no redenomination jump. The automatic resolver refused it only because Yahoo abbreviates the name below the match floor.",
       "oneMonth": {
         "value": "+6.57%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001QN8J.L",
@@ -26590,7 +26590,7 @@
       "navSource": "Pinned by hand. Yahoo returns this line for ISIN GB00B24HJL45, itself derived from HL SEDOL B24HJL4. Checked GBP, accumulation, ~250 daily points over 1 year and no redenomination jump. The automatic resolver refused it only because Yahoo abbreviates the name below the match floor.",
       "oneMonth": {
         "value": "+4.81%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.27%, US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: FTSE 100 +2.42%, US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00009VDK.L",
@@ -26786,11 +26786,11 @@
         "nav5yr": "+108.42%",
         "navYtd": "+14.20%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1527,
+        "navPoints": 1528,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
-        "navVol": "23.5%",
+        "navVol": "23.6%",
         "navVolYears": 5,
         "navYears": [
           {
@@ -26846,7 +26846,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+4.29%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nasdaq 100 +2.80%, Gold (USD/oz) -1.68%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nasdaq 100 +3.17%, Gold (USD/oz) -1.03%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001FVLM.L",
@@ -27098,7 +27098,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+13.03%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nasdaq 100 +2.80%, Gold (USD/oz) -1.68%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nasdaq 100 +3.17%, Gold (USD/oz) -1.03%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00009NF8.L",
@@ -27370,7 +27370,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+6.83%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nasdaq 100 +2.80%, Gold (USD/oz) -1.68%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nasdaq 100 +3.17%, Gold (USD/oz) -1.03%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00009VVV.L",
@@ -27650,7 +27650,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+7.70%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nasdaq 100 +2.80%, Gold (USD/oz) -1.68%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: Nasdaq 100 +3.17%, Gold (USD/oz) -1.03%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P00000R15.L",
@@ -27840,7 +27840,7 @@
         "nav3yr": "-10.51%",
         "navYtd": "+1.68%",
         "navAsAt": "2026-12-23",
-        "navPoints": 1065,
+        "navPoints": 1066,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -27892,7 +27892,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+3.21%",
-        "note": "Total return over the 31 days to 23 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 23 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "23 Dec 2026",
         "basis": "nav:0P000148T8.L",
@@ -28147,7 +28147,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+0.38%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000Z8P7.L",
@@ -28341,7 +28341,7 @@
         "nav5yr": "-0.89%",
         "navYtd": "+0.33%",
         "navAsAt": "2026-12-24",
-        "navPoints": 1529,
+        "navPoints": 1530,
         "discreteAsAt": "2026-09-30",
         "discreteMissingYears": 0,
         "discreteBasis": "30 Sep",
@@ -28403,7 +28403,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+0.22%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P000102MS.L",
@@ -28661,7 +28661,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+3.06%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, Brent crude -8.40%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, Brent crude -7.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0000VPQE.L",
@@ -28914,7 +28914,7 @@
       "navMatch": "stored",
       "oneMonth": {
         "value": "+0.37%",
-        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.17%, GBP/USD -2.54%.",
+        "note": "Total return over the 31 days to 24 Dec 2026, computed from this fund's own published NAV series - not a proxy and not an estimate. Market context: US 10yr yield +2.30%, GBP/USD -2.25%.",
         "confidence": "computed from the fund's own published NAV",
         "asAt": "24 Dec 2026",
         "basis": "nav:0P0001IU24.L",
@@ -28945,8 +28945,8 @@
     }
   ],
   "auditLog": {
-    "runDate": "28 Dec 2026",
-    "summary": "28 Dec 2026 automated run (deterministic, no LLM). Priced 102 funds from their own published NAV series and 0 tracker funds from GBP ETF proxies; 1 funds marked 'not yet verified' with market context attached - no fund-level figure was estimated for them. Refreshed 69 catalyst entries (5 confirmed dates, 0 provisional, 19 pattern estimates). 1yr/3yr/5yr figures are computed from each fund's own published NAV series where one could be resolved; discrete arrays and ISINs are untouched and continue to age.",
+    "runDate": "29 Dec 2026",
+    "summary": "29 Dec 2026 automated run (deterministic, no LLM). Priced 102 funds from their own published NAV series and 0 tracker funds from GBP ETF proxies; 1 funds marked 'not yet verified' with market context attached - no fund-level figure was estimated for them. Refreshed 69 catalyst entries (5 confirmed dates, 0 provisional, 19 pattern estimates). 1yr/3yr/5yr figures are computed from each fund's own published NAV series where one could be resolved; discrete arrays and ISINs are untouched and continue to age.",
     "findings": [
       {
         "fundId": "ALL",
