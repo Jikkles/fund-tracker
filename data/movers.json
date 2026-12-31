@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T09:08:25+00:00",
+  "generated": "2026-12-31T14:44:28+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -10,42 +10,42 @@
         {
           "name": "Antofagasta plc",
           "symbol": "ANTO",
-          "pct": 7.1
+          "pct": 6.24
         },
         {
           "name": "Glencore plc",
           "symbol": "GLEN",
-          "pct": 6.36
+          "pct": 5.42
         },
         {
           "name": "Anglo American Plc",
           "symbol": "AAL",
-          "pct": 4.37
+          "pct": 4.81
         }
       ],
       "bottom": [
         {
-          "name": "Burberry Group plc",
-          "symbol": "BRBY",
-          "pct": -1.34
+          "name": "Land Securities Group plc",
+          "symbol": "LAND",
+          "pct": -1.71
         },
         {
-          "name": "Autotrader Group Plc",
-          "symbol": "AUTO",
-          "pct": -1.27
+          "name": "British Land Co plc",
+          "symbol": "BLND",
+          "pct": -1.53
         },
         {
-          "name": "BT Group plc",
-          "symbol": "BT.A",
-          "pct": -1.23
+          "name": "International Consolidated Airlines Group SA",
+          "symbol": "IAG",
+          "pct": -1.42
         }
       ],
       "breadth": {
-        "up": 21,
-        "down": 78,
-        "flat": 1,
+        "up": 25,
+        "down": 71,
+        "flat": 4,
         "priced": 100,
-        "median": -0.33
+        "median": -0.22
       },
       "built": "100 rows from HL's own summary pages"
     },
@@ -58,186 +58,186 @@
         {
           "name": "Atalaya Mining Copper SA",
           "symbol": "ATYM",
-          "pct": 6.07
-        },
-        {
-          "name": "Meridian Mining Plc",
-          "symbol": "MNO",
-          "pct": 3.98
+          "pct": 6.74
         },
         {
           "name": "Seraphim Space Investment Trust plc",
           "symbol": "SSIC",
-          "pct": 3.72
+          "pct": 5.85
+        },
+        {
+          "name": "Meridian Mining Plc",
+          "symbol": "MNO",
+          "pct": 4.73
         }
       ],
       "bottom": [
         {
+          "name": "Princes Group plc",
+          "symbol": "PRN",
+          "pct": -4.01
+        },
+        {
           "name": "Big Yellow Group",
           "symbol": "BYG",
-          "pct": -3.5
+          "pct": -3.02
         },
         {
-          "name": "Wizz Air Holdings plc",
-          "symbol": "WIZZ",
-          "pct": -1.42
-        },
-        {
-          "name": "Watches Of Switzerland Group plc",
-          "symbol": "WOSG",
-          "pct": -1.2
+          "name": "Derwent London plc",
+          "symbol": "DLN",
+          "pct": -1.81
         }
       ],
       "breadth": {
-        "up": 91,
-        "down": 143,
+        "up": 111,
+        "down": 123,
         "flat": 17,
         "priced": 251,
-        "median": -0.17
+        "median": 0.0
       },
       "built": "251 rows from HL's own summary pages"
     },
     "s-p-500": {
       "label": "S&P 500",
-      "asAt": "2026-12-30",
+      "asAt": "2026-12-31",
       "source": "Yahoo Finance daily closes",
       "universe": "all 503 constituents",
       "top": [
         {
-          "name": "Okta, Inc.",
-          "symbol": "OKTA",
-          "pct": 4.762887856394974
+          "name": "Freeport-McMoRan Inc.",
+          "symbol": "FCX",
+          "pct": 13.771736073876575
         },
         {
-          "name": "Gen Digital Inc.",
-          "symbol": "GEN",
-          "pct": 4.590455131242518
+          "name": "Coinbase Global, Inc.",
+          "symbol": "COIN",
+          "pct": 3.692389691469912
         },
         {
-          "name": "Abbott Laboratories",
-          "symbol": "ABT",
-          "pct": 4.169002565453364
+          "name": "C.H. Robinson Worldwide, Inc.",
+          "symbol": "CHRW",
+          "pct": 2.702522338093092
         }
       ],
       "bottom": [
         {
-          "name": "Skydance Corporation",
-          "symbol": "SKYD",
-          "pct": -6.336407504581591
+          "name": "United Airlines Holdings, Inc.",
+          "symbol": "UAL",
+          "pct": -4.247776691499325
         },
         {
-          "name": "Lennar Corporation",
-          "symbol": "LEN",
-          "pct": -4.2028753498714435
+          "name": "Norwegian Cruise Line Holdings Ltd.",
+          "symbol": "NCLH",
+          "pct": -3.8119059104989623
         },
         {
-          "name": "Rocket Companies, Inc.",
-          "symbol": "RKT",
-          "pct": -4.007888302558121
+          "name": "Carnival Corporation Ltd.",
+          "symbol": "CCL",
+          "pct": -3.5395293120307576
         }
       ],
       "breadth": {
-        "up": 68,
-        "down": 435,
-        "flat": 0,
+        "up": 59,
+        "down": 442,
+        "flat": 2,
         "priced": 503,
-        "median": -1.04
+        "median": -0.63
       },
       "built": "26 spark batches"
     },
     "nasdaq-100": {
       "label": "Nasdaq 100",
-      "asAt": "2026-12-30",
+      "asAt": "2026-12-31",
       "source": "Yahoo Finance daily closes",
       "universe": "all 101 constituents",
       "top": [
         {
-          "name": "Datadog, Inc.",
-          "symbol": "DDOG",
-          "pct": 3.7940983439315836
+          "name": "Strategy Inc",
+          "symbol": "MSTR",
+          "pct": 6.552393603433301
         },
         {
-          "name": "Moderna, Inc.",
-          "symbol": "MRNA",
-          "pct": 3.537850550921315
+          "name": "Datadog, Inc.",
+          "symbol": "DDOG",
+          "pct": 2.2080622242616856
         },
         {
           "name": "CrowdStrike Holdings, Inc.",
           "symbol": "CRWD",
-          "pct": 3.4089617505605267
+          "pct": 1.153981646610042
         }
       ],
       "bottom": [
         {
-          "name": "Nebius Group N.V.",
-          "symbol": "NBIS",
-          "pct": -3.193945387570057
+          "name": "Anthropic, PBC",
+          "symbol": "ANT",
+          "pct": -4.3750353189690925
         },
         {
-          "name": "Lam Research Corporation",
-          "symbol": "LRCX",
-          "pct": -2.968769918647298
+          "name": "Medline Inc.",
+          "symbol": "MDLN",
+          "pct": -3.916256680653264
         },
         {
-          "name": "Constellation Energy Corporation",
-          "symbol": "CEG",
-          "pct": -2.808269451316244
+          "name": "AppLovin Corporation",
+          "symbol": "APP",
+          "pct": -2.455871733724308
         }
       ],
       "breadth": {
-        "up": 18,
+        "up": 17,
         "down": 83,
-        "flat": 0,
+        "flat": 1,
         "priced": 101,
-        "median": -1.08
+        "median": -0.66
       },
       "built": "6 spark batches"
     },
     "dow-jones": {
       "label": "Dow Jones",
-      "asAt": "2026-12-30",
+      "asAt": "2026-12-31",
       "source": "Yahoo Finance daily closes",
       "universe": "all 30 constituents",
       "top": [
         {
-          "name": "Cisco Systems, Inc.",
-          "symbol": "CSCO",
-          "pct": 1.80067283402926
+          "name": "Chevron Corporation",
+          "symbol": "CVX",
+          "pct": 0.2815344018686289
         },
         {
-          "name": "International Business Machines Corporation",
-          "symbol": "IBM",
-          "pct": 0.379595281429747
+          "name": "UnitedHealth Group Incorporated",
+          "symbol": "UNH",
+          "pct": 0.18025890781473536
         },
         {
-          "name": "Microsoft Corporation",
-          "symbol": "MSFT",
-          "pct": 0.07145701811462501
+          "name": "Amgen Inc.",
+          "symbol": "AMGN",
+          "pct": 0.008453980017630742
         }
       ],
       "bottom": [
         {
-          "name": "NIKE, Inc.",
-          "symbol": "NKE",
-          "pct": -2.8426002402506056
+          "name": "The Home Depot, Inc.",
+          "symbol": "HD",
+          "pct": -2.0000586858433946
         },
         {
-          "name": "NVIDIA Corporation",
-          "symbol": "NVDA",
-          "pct": -2.4552154924136778
+          "name": "Honeywell International Inc.",
+          "symbol": "HON",
+          "pct": -1.458604360960611
         },
         {
-          "name": "Salesforce, Inc.",
-          "symbol": "CRM",
-          "pct": -2.1370506631066406
+          "name": "The Sherwin-Williams Company",
+          "symbol": "SHW",
+          "pct": -1.4530986686784262
         }
       ],
       "breadth": {
-        "up": 3,
-        "down": 27,
+        "up": 4,
+        "down": 26,
         "flat": 0,
         "priced": 30,
-        "median": -0.94
+        "median": -0.68
       },
       "built": "2 spark batches"
     },
@@ -306,34 +306,34 @@
           "pct": 1.2114290192207338
         },
         {
-          "name": "adidas AG",
-          "symbol": "ADS.DE",
-          "pct": 0.822422268481448
+          "name": "argenx SE",
+          "symbol": "ARGX.BR",
+          "pct": 0.8268259072117593
         }
       ],
       "bottom": [
         {
           "name": "Compagnie de Saint-Gobain S.A.",
           "symbol": "SGO.PA",
-          "pct": -1.3387920333275314
+          "pct": -1.1475360285664555
+        },
+        {
+          "name": "Vinci SA",
+          "symbol": "DG.PA",
+          "pct": -1.0725010444185892
         },
         {
           "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
           "symbol": "MC.PA",
-          "pct": -1.2811867835468644
-        },
-        {
-          "name": "EssilorLuxottica Société anonyme",
-          "symbol": "EL.PA",
-          "pct": -1.2686330970067994
+          "pct": -0.8900843676247472
         }
       ],
       "breadth": {
-        "up": 23,
-        "down": 27,
+        "up": 28,
+        "down": 22,
         "flat": 0,
         "priced": 50,
-        "median": -0.34
+        "median": 0.04
       },
       "built": "3 spark batches"
     },
