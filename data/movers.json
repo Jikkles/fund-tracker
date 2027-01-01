@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T14:44:28+00:00",
+  "generated": "2027-01-01T09:08:22+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -8,44 +8,44 @@
       "universe": "all 100 constituents",
       "top": [
         {
-          "name": "Antofagasta plc",
-          "symbol": "ANTO",
-          "pct": 6.24
+          "name": "3i Group Plc",
+          "symbol": "III",
+          "pct": 0.0
         },
         {
-          "name": "Glencore plc",
-          "symbol": "GLEN",
-          "pct": 5.42
+          "name": "Aberdeen Group Plc",
+          "symbol": "ABDN",
+          "pct": 0.0
         },
         {
-          "name": "Anglo American Plc",
-          "symbol": "AAL",
-          "pct": 4.81
+          "name": "Admiral Group",
+          "symbol": "ADM",
+          "pct": 0.0
         }
       ],
       "bottom": [
         {
-          "name": "Land Securities Group plc",
-          "symbol": "LAND",
-          "pct": -1.71
+          "name": "WPP plc",
+          "symbol": "WPP",
+          "pct": 0.0
         },
         {
-          "name": "British Land Co plc",
-          "symbol": "BLND",
-          "pct": -1.53
+          "name": "Whitbread plc",
+          "symbol": "WTB",
+          "pct": 0.0
         },
         {
-          "name": "International Consolidated Airlines Group SA",
-          "symbol": "IAG",
-          "pct": -1.42
+          "name": "Weir plc",
+          "symbol": "WEIR",
+          "pct": 0.0
         }
       ],
       "breadth": {
-        "up": 25,
-        "down": 71,
-        "flat": 4,
+        "up": 0,
+        "down": 0,
+        "flat": 100,
         "priced": 100,
-        "median": -0.22
+        "median": 0.0
       },
       "built": "100 rows from HL's own summary pages"
     },
@@ -56,42 +56,42 @@
       "universe": "all 251 constituents",
       "top": [
         {
-          "name": "Atalaya Mining Copper SA",
-          "symbol": "ATYM",
-          "pct": 6.74
+          "name": "3i Infrastructure plc",
+          "symbol": "3IN",
+          "pct": 0.0
         },
         {
-          "name": "Seraphim Space Investment Trust plc",
-          "symbol": "SSIC",
-          "pct": 5.85
+          "name": "4imprint Group plc",
+          "symbol": "FOUR",
+          "pct": 0.0
         },
         {
-          "name": "Meridian Mining Plc",
-          "symbol": "MNO",
-          "pct": 4.73
+          "name": "Aberdeen Asia Focus Plc",
+          "symbol": "AAS",
+          "pct": 0.0
         }
       ],
       "bottom": [
         {
-          "name": "Princes Group plc",
-          "symbol": "PRN",
-          "pct": -4.01
+          "name": "Zigup Plc",
+          "symbol": "ZIG",
+          "pct": 0.0
         },
         {
-          "name": "Big Yellow Group",
-          "symbol": "BYG",
-          "pct": -3.02
+          "name": "Young & Co's Brewery Plc",
+          "symbol": "YNGA",
+          "pct": 0.0
         },
         {
-          "name": "Derwent London plc",
-          "symbol": "DLN",
-          "pct": -1.81
+          "name": "XPS Pensions Group Plc",
+          "symbol": "XPS",
+          "pct": 0.0
         }
       ],
       "breadth": {
-        "up": 111,
-        "down": 123,
-        "flat": 17,
+        "up": 0,
+        "down": 0,
+        "flat": 251,
         "priced": 251,
         "median": 0.0
       },
@@ -106,42 +106,42 @@
         {
           "name": "Freeport-McMoRan Inc.",
           "symbol": "FCX",
-          "pct": 13.771736073876575
+          "pct": 12.532481732456663
         },
         {
-          "name": "Coinbase Global, Inc.",
-          "symbol": "COIN",
-          "pct": 3.692389691469912
+          "name": "Bunge Global SA",
+          "symbol": "BG",
+          "pct": 3.732369721442879
         },
         {
           "name": "C.H. Robinson Worldwide, Inc.",
           "symbol": "CHRW",
-          "pct": 2.702522338093092
+          "pct": 3.307658932168061
         }
       ],
       "bottom": [
         {
-          "name": "United Airlines Holdings, Inc.",
-          "symbol": "UAL",
-          "pct": -4.247776691499325
-        },
-        {
           "name": "Norwegian Cruise Line Holdings Ltd.",
           "symbol": "NCLH",
-          "pct": -3.8119059104989623
+          "pct": -5.063994892508641
         },
         {
-          "name": "Carnival Corporation Ltd.",
-          "symbol": "CCL",
-          "pct": -3.5395293120307576
+          "name": "United Airlines Holdings, Inc.",
+          "symbol": "UAL",
+          "pct": -4.21139237765627
+        },
+        {
+          "name": "Carrier Global Corporation",
+          "symbol": "CARR",
+          "pct": -4.028343354249302
         }
       ],
       "breadth": {
-        "up": 59,
-        "down": 442,
+        "up": 58,
+        "down": 443,
         "flat": 2,
         "priced": 503,
-        "median": -0.63
+        "median": -0.86
       },
       "built": "26 spark batches"
     },
@@ -154,42 +154,42 @@
         {
           "name": "Strategy Inc",
           "symbol": "MSTR",
-          "pct": 6.552393603433301
+          "pct": 2.6914456175226245
         },
         {
-          "name": "Datadog, Inc.",
-          "symbol": "DDOG",
-          "pct": 2.2080622242616856
+          "name": "Autodesk, Inc.",
+          "symbol": "ADSK",
+          "pct": 1.0453741992294308
         },
         {
-          "name": "CrowdStrike Holdings, Inc.",
-          "symbol": "CRWD",
-          "pct": 1.153981646610042
+          "name": "MercadoLibre, Inc.",
+          "symbol": "MELI",
+          "pct": 0.9440114039610566
         }
       ],
       "bottom": [
         {
-          "name": "Anthropic, PBC",
+          "name": "Anthropic, PBC Class A Common Stock",
           "symbol": "ANT",
-          "pct": -4.3750353189690925
+          "pct": -5.652995008782982
         },
         {
           "name": "Medline Inc.",
           "symbol": "MDLN",
-          "pct": -3.916256680653264
+          "pct": -3.226595093171635
         },
         {
-          "name": "AppLovin Corporation",
-          "symbol": "APP",
-          "pct": -2.455871733724308
+          "name": "Rocket Lab Corporation",
+          "symbol": "RKLB",
+          "pct": -2.8245386221336077
         }
       ],
       "breadth": {
-        "up": 17,
-        "down": 83,
-        "flat": 1,
+        "up": 13,
+        "down": 88,
+        "flat": 0,
         "priced": 101,
-        "median": -0.66
+        "median": -0.99
       },
       "built": "6 spark batches"
     },
@@ -202,42 +202,42 @@
         {
           "name": "Chevron Corporation",
           "symbol": "CVX",
-          "pct": 0.2815344018686289
+          "pct": 1.29035288241625
         },
         {
           "name": "UnitedHealth Group Incorporated",
           "symbol": "UNH",
-          "pct": 0.18025890781473536
+          "pct": 0.17167556609889129
         },
         {
-          "name": "Amgen Inc.",
-          "symbol": "AMGN",
-          "pct": 0.008453980017630742
+          "name": "Merck & Co., Inc.",
+          "symbol": "MRK",
+          "pct": 0.13848574754555368
         }
       ],
       "bottom": [
         {
-          "name": "The Home Depot, Inc.",
-          "symbol": "HD",
-          "pct": -2.0000586858433946
-        },
-        {
           "name": "Honeywell International Inc.",
           "symbol": "HON",
-          "pct": -1.458604360960611
+          "pct": -2.5470615627116846
         },
         {
-          "name": "The Sherwin-Williams Company",
-          "symbol": "SHW",
-          "pct": -1.4530986686784262
+          "name": "Cisco Systems, Inc.",
+          "symbol": "CSCO",
+          "pct": -2.2346827886907694
+        },
+        {
+          "name": "International Business Machines Corporation",
+          "symbol": "IBM",
+          "pct": -2.2304685734338383
         }
       ],
       "breadth": {
-        "up": 4,
-        "down": 26,
+        "up": 3,
+        "down": 27,
         "flat": 0,
         "priced": 30,
-        "median": -0.68
+        "median": -0.83
       },
       "built": "2 spark batches"
     },
@@ -250,42 +250,42 @@
         {
           "name": "Zijin Mining Group Company Limited",
           "symbol": "2899.HK",
-          "pct": 6.865908077043634
-        },
-        {
-          "name": "WuXi Biologics (Cayman) Inc.",
-          "symbol": "2269.HK",
-          "pct": 3.9961985143804655
+          "pct": 6.542806611104482
         },
         {
           "name": "Sunny Optical Technology (Group) Company Limited",
           "symbol": "2382.HK",
-          "pct": 3.6842059372062965
+          "pct": 3.609024850945724
+        },
+        {
+          "name": "WuXi Biologics (Cayman) Inc.",
+          "symbol": "2269.HK",
+          "pct": 3.5204611145144553
         }
       ],
       "bottom": [
         {
-          "name": "Zhongsheng Group Holdings Limited",
-          "symbol": "0881.HK",
-          "pct": -3.1802090669829854
-        },
-        {
           "name": "Baidu, Inc.",
           "symbol": "9888.HK",
-          "pct": -2.489271696033396
+          "pct": -2.832620645285676
         },
         {
-          "name": "Sands China Ltd.",
-          "symbol": "1928.HK",
-          "pct": -1.6692733101234443
+          "name": "Zhongsheng Group Holdings Limited",
+          "symbol": "0881.HK",
+          "pct": -2.8268525039848758
+        },
+        {
+          "name": "Trip.com Group Limited",
+          "symbol": "9961.HK",
+          "pct": -1.9784190595810875
         }
       ],
       "breadth": {
-        "up": 45,
-        "down": 37,
-        "flat": 3,
+        "up": 35,
+        "down": 46,
+        "flat": 4,
         "priced": 85,
-        "median": 0.09
+        "median": -0.14
       },
       "built": "5 spark batches"
     },
