@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T15:10:18+00:00",
+  "generated": "2027-01-02T09:08:29+00:00",
   "indices": {
     "ftse-100": {
       "label": "FTSE 100",
@@ -169,7 +169,7 @@
       ],
       "bottom": [
         {
-          "name": "Anthropic, PBC Class A Common Stock",
+          "name": "Anthropic, PBC",
           "symbol": "ANT",
           "pct": -5.652995008782982
         },

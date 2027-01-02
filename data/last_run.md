@@ -1,6 +1,6 @@
-# Fund tracker - automated run 2027-01-01
+# Fund tracker - automated run 2027-01-02
 
-Window: 2 Dec 2026 to 1 Jan 2027
+Window: 3 Dec 2026 to 2 Jan 2027
 
 - **102** funds priced from their own published NAV
 - **0** tracker funds priced from GBP ETF proxies (no NAV series resolved for them)
@@ -11,17 +11,17 @@ Window: 2 Dec 2026 to 1 Jan 2027
 
 | Index | Change |
 |---|---|
-| FTSE 100 | +0.33% |
-| FTSE 250 | +2.10% |
-| S&P 500 | -1.83% |
-| Nasdaq 100 | -0.38% |
-| Euro STOXX 50 | +1.45% |
-| Nikkei 225 | +0.71% |
-| Hang Seng | +0.49% |
-| Gold (USD/oz) | -2.25% |
-| Brent crude | -5.24% |
+| FTSE 100 | +0.31% |
+| FTSE 250 | +1.58% |
+| S&P 500 | -1.90% |
+| Nasdaq 100 | -1.26% |
+| Euro STOXX 50 | +1.28% |
+| Nikkei 225 | -0.89% |
+| Hang Seng | +1.05% |
+| Gold (USD/oz) | -4.62% |
+| Brent crude | -2.81% |
 | US 10yr yield | +2.44% |
-| GBP/USD | -2.68% |
+| GBP/USD | -2.43% |
 
 ## Fund NAV figures (1 month)
 
@@ -84,7 +84,7 @@ Window: 2 Dec 2026 to 1 Jan 2027
 | jupiter-european | 0P0000U20D.L | +2.77% | 31 Dec 2026 |
 | jupiter-india-class-x | 0P00018LFD.L | -2.71% | 31 Dec 2026 |
 | jupiter-strategic-bond | 0P00015MD1.L | +1.05% | 31 Dec 2026 |
-| lazard-global-equity-franchise | 0P0001BM5B.L | +0.17% | 30 Dec 2026 |
+| lazard-global-equity-franchise | 0P0001BM5B.L | -0.20% | 31 Dec 2026 |
 | lg-active-global-high-yield | 0P00001SDH.L | +0.35% | 31 Dec 2026 |
 | lg-all-stocks-gilt-index | 0P000102LM.L | +0.46% | 31 Dec 2026 |
 | lg-european-index | 0P000102LY.L | +2.37% | 31 Dec 2026 |
@@ -124,10 +124,10 @@ Window: 2 Dec 2026 to 1 Jan 2027
 | trojan-fund | 0P0001CBJA.L | +0.40% | 31 Dec 2026 |
 | trojan-global-income | 0P00018VXM.L | +1.07% | 31 Dec 2026 |
 | trowe-global-value | 0P0001P4VC.L | +1.62% | 31 Dec 2026 |
-| vanguard-emerging-markets-bond-investor | 0P0001IU24.L | -0.82% | 30 Dec 2026 |
-| vanguard-global-bond-index | 0P0000KM24.L | -0.13% | 30 Dec 2026 |
-| vanguard-global-corporate-bond-index | 0P0001C5T6.L | -0.02% | 30 Dec 2026 |
-| vanguard-global-small-cap-index | 0P0000N47O.L | +1.48% | 30 Dec 2026 |
+| vanguard-emerging-markets-bond-investor | 0P0001IU24.L | -1.43% | 31 Dec 2026 |
+| vanguard-global-bond-index | 0P0000KM24.L | -0.57% | 31 Dec 2026 |
+| vanguard-global-corporate-bond-index | 0P0001C5T6.L | -0.62% | 31 Dec 2026 |
+| vanguard-global-small-cap-index | 0P0000N47O.L | +1.10% | 31 Dec 2026 |
 | ws-amati-uk-listed-smaller-companies | 0P0000GBB2.L | +2.89% | 31 Dec 2026 |
 
 ---
